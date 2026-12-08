@@ -1,0 +1,286 @@
+[
+ {
+  "id": 1,
+  "key": "hook",
+  "title": "Hook — the smiling mask and the giant",
+  "th": [
+   "ในโลกนี้ ทุกคนเกิดมาพร้อมหน้ากาก ที่ติดหน้าไปจนตาย",
+   "หน้ากากของผมยิ้มกว้าง ใครเห็นก็รัก",
+   "ส่วนของตาผม คือหน้ายักษ์ เขี้ยวงอก",
+   "ทั้งหมู่บ้านเรียกตาว่า ไอ้ยักษ์"
+  ],
+  "en": [
+   "In this world, everyone is born with a mask that stays on until they die.",
+   "Mine has a big smile. Everyone who sees it loves me.",
+   "My grandpa's is a giant's face, with fangs.",
+   "The whole village calls him \"the Giant.\""
+  ],
+  "visual": "A village market in leaf green and brick: every person wears a flat painted mask in place of a face (a sleepy one, a proud one, a pretty one). The boy (12) in a bright smiling mask; aunties pinch his cheeks, hand him a sweet. Pan to an old man in a fierce yakshi-giant mask with fangs and knotted brows; people step aside, a child hides behind her mother.",
+  "action": "Masks stay fixed while bodies move on twos; only the eyes behind the masks blink. Grandpa stands still with a basket of vegetables.",
+  "camera": "Lateral slide through the market from the boy to Grandpa; slow push on the giant mask.",
+  "look": "Leaf #6E9E5A and brick #B5563B market; masks in cream with ink features; the boy's mask with rosy cheeks; the giant mask in green and gold like a temple guardian, but simplified and not a copy of any real one.",
+  "sound": "Market chatter, light ranat-like xylophone swing; it drops to a low note on 'ไอ้ยักษ์'.",
+  "lines": [
+   0,
+   3
+  ],
+  "start": 0.4,
+  "end": 15.1
+ },
+ {
+  "id": 2,
+  "key": "rules",
+  "title": "The three rules",
+  "th": [
+   "กฎมีสามข้อ",
+   "หนึ่ง หน้ากากเลือกไม่ได้ มันโผล่มาเองตอนเกิด",
+   "สอง ทุกคนตัดสินเราจากหน้ากาก ก่อนจะได้ยินเราพูดสักคำ",
+   "สาม หน้ากากสลับกับคนอื่นได้ครั้งเดียวในชีวิต",
+   "แต่ไม่มีใครอยากได้หน้ากากที่แย่กว่า"
+  ],
+  "en": [
+   "There are three rules.",
+   "One: you can't choose your mask. It appears when you're born.",
+   "Two: everyone judges you by it before you say a word.",
+   "Three: you can swap masks with someone once in your life.",
+   "But nobody wants a worse one."
+  ],
+  "visual": "Oat card 'กฎ 3 ข้อ / THREE RULES', gold medallions stamp. 1: a newborn in a cot with a mask appearing in a puff. 2: a judge's gavel over a mask, a speech bubble still empty. 3: two masks crossing over in mid-air, then a figure shaking its head at an ugly mask.",
+  "action": "Stamps; icons animate on twos.",
+  "camera": "Iris through each medallion.",
+  "look": "Oat card, ink, gold #D8A23A medallions.",
+  "sound": "Stamp thumps; a gavel knock for rule two.",
+  "lines": [
+   4,
+   8
+  ],
+  "start": 15.1,
+  "end": 33.6
+ },
+ {
+  "id": 3,
+  "key": "arrive",
+  "title": "Moving in with the Giant",
+  "th": [
+   "ปีที่แล้ว แม่ไปทำงานต่างประเทศ ผมเลยต้องมาอยู่กับตา",
+   "ตาเสียงห้าว เด็กๆ เห็นก็วิ่งหนี ผมเองก็กลัวตา",
+   "ส่วนผม ครูให้เป็นหัวหน้าห้อง ทั้งที่ยังไม่ได้ทำอะไรเลย"
+  ],
+  "en": [
+   "Last year Mom went to work abroad, so I came to live with Grandpa.",
+   "His voice was gruff. Kids ran from him. I was scared of him too.",
+   "Me, the teacher made me class leader before I'd done anything."
+  ],
+  "visual": "A rural bus stop under a big tamarind tree; Mom (mask: kind, tired) hugging the boy goodbye with a suitcase. Grandpa waiting by an old bicycle. The boy cries behind his smiling mask (tears from the eye holes). Shop: the shopkeeper's mask frowns at Grandpa, waves him off; the boy hands over coins and gets a smile and extra sweets. School: a teacher pins a 'หัวหน้าห้อง / CLASS LEADER' badge on the boy as classmates clap.",
+  "action": "Grandpa holds out a hand; the boy shrinks behind Mom. Grandpa lowers his hand.",
+  "camera": "Wide at the bus stop; snap cuts shop / school with round call-outs on the coins and the badge.",
+  "look": "Dusty ochre road, tamarind green, the school in pale aqua.",
+  "sound": "Bus engine leaving; muffled crying; a cash-drawer ding; claps.",
+  "lines": [
+   9,
+   11
+  ],
+  "start": 33.6,
+  "end": 47.6
+ },
+ {
+  "id": 4,
+  "key": "plant",
+  "title": "No mirrors, the morning touch, the photo",
+  "th": [
+   "ในบ้านตาไม่มีกระจกสักบาน",
+   "แต่ทุกเช้า ตาจะลูบหน้ากากของผม แล้วพึมพำว่า \"ยังยิ้มอยู่ ดีแล้ว\"",
+   "ในตู้ มีรูปถ่ายใบหนึ่งคว่ำไว้ ตาห้ามผมดู"
+  ],
+  "en": [
+   "There wasn't a single mirror in Grandpa's house.",
+   "But every morning he'd stroke my mask and murmur, \"Still smiling. Good.\"",
+   "In his cabinet, a photo lay face down. He told me never to look."
+  ],
+  "visual": "Inside the wooden house: a bare wall with a pale rectangle where a mirror used to hang. Morning light: Grandpa's rough hand on the boy's smiling mask, his giant eyes soft. The wooden cabinet with glass doors; a photo frame face down on a shelf; Grandpa turns a small key.",
+  "action": "The boy stays stiff under the touch. Grandpa pockets the key.",
+  "camera": "Call-out on the pale rectangle; close two-shot on the touch; slow push on the face-down frame.",
+  "look": "Teak brown #7A5236 interior, morning gold.",
+  "sound": "Roosters, a broom outside; a key turning.",
+  "lines": [
+   12,
+   14
+  ],
+  "start": 47.6,
+  "end": 59.7
+ },
+ {
+  "id": 5,
+  "key": "rumour",
+  "title": "Misdirection — the rumour",
+  "th": [
+   "คนในหมู่บ้านเล่าว่า ตาเคยตีคนจนเลือดออก",
+   "ผมเชื่อ เพราะหน้าตาแบบนั้น จะเป็นคนดีได้ยังไง",
+   "คืนหนึ่ง ตาเอามือมาแตะหน้าผม ตอนผมนอน",
+   "ผมผลักตาออก แล้วตะโกนว่า \"อย่ามายุ่ง ไอ้ยักษ์\"",
+   "ตาเงียบ แล้วเดินออกไป"
+  ],
+  "en": [
+   "The village said Grandpa once beat a man until he bled.",
+   "I believed it. With a face like that, how could he be good?",
+   "One night, he touched my face while I was in bed.",
+   "I shoved him away and shouted, \"Leave me alone, Giant!\"",
+   "He went quiet, and walked out."
+  ],
+  "visual": "Gossip at the well: two masked villagers whisper; their thought cloud shows a giant shadow over a fallen man. The boy listening behind a jar. Night bedroom in indigo: Grandpa's silhouette with the fanged mask beside the bed, a hand reaching down. The boy's jagged balloon. Grandpa's hand stops in mid-air, then drops.",
+  "action": "The boy shoves; Grandpa takes the push without moving his feet, then turns and goes.",
+  "camera": "Two-shot at the well; low angle on Grandpa's silhouette (scary); then dead still on the empty doorway.",
+  "look": "Indigo #2E3560 night, a moon window, the giant mask lit from below.",
+  "sound": "Whispers; a tense low drone; music stops on the shout; the door closes softly.",
+  "lines": [
+   15,
+   19
+  ],
+  "start": 59.7,
+  "end": 78.0
+ },
+ {
+  "id": 6,
+  "key": "photo",
+  "title": "The photo",
+  "th": [
+   "วันรุ่งขึ้น ผมแอบพลิกรูปในตู้ขึ้นมา",
+   "เป็นรูปตอนผมเพิ่งเกิด ทารกในรูป ใส่หน้ากากยักษ์",
+   "ส่วนคนที่อุ้มอยู่ ใส่หน้ากากยิ้ม แบบเดียวกับผม",
+   "หลังรูปมีลายมือยาย \"วันที่ตาสลับหน้ากากให้หลาน\""
+  ],
+  "en": [
+   "The next day, I secretly turned the photo over.",
+   "It was me as a newborn. The baby wore a giant's mask.",
+   "And the man holding him wore a smiling mask. The same as mine.",
+   "On the back, in Grandma's writing: \"The day Grandpa swapped masks with his grandson.\""
+  ],
+  "visual": "The cabinet door creaks open; the boy's hands turn the frame. The photo fills the frame: a sepia hospital room, a baby in a tiny fanged giant mask, held by a younger Grandpa in a broad smiling mask, identical to the boy's. Flip: Grandma's looping handwriting.",
+  "action": "The boy's hands shake; he touches his own mask.",
+  "camera": "Dead still close on the photo; slow push on the baby's mask; flip to the back.",
+  "look": "Sepia photo inside the teak room; gold light from the window.",
+  "sound": "Music out entirely; a creak, a paper rustle, then silence.",
+  "lines": [
+   20,
+   23
+  ],
+  "start": 78.0,
+  "end": 94.7
+ },
+ {
+  "id": 7,
+  "key": "flip",
+  "title": "The clues flip",
+  "th": [
+   "หน้ากากยักษ์ ไม่เคยเป็นของตา มันเป็นของผม",
+   "ตาใส่มันแทน เพื่อให้ผมได้เป็นเด็กที่ทุกคนรัก",
+   "ไม่มีกระจก เพราะตาไม่อยากเห็นหน้าที่ทุกคนกลัว",
+   "ลูบหน้าผมทุกเช้า เพื่อดูว่ารอยยิ้มของตา ยังอยู่ดี",
+   "ส่วนเรื่องตีคน ความจริงคือ ตาเข้าไปห้ามคนเมา ที่กำลังทำร้ายผู้หญิง",
+   "แต่ทุกคนเห็นหน้ายักษ์ ก็เลยเชื่อว่ายักษ์เป็นคนเริ่ม"
+  ],
+  "en": [
+   "The giant's mask was never Grandpa's. It was mine.",
+   "He wore it in my place, so I could be a child everyone loved.",
+   "No mirrors, so he wouldn't see the face everyone feared.",
+   "He touched my face every morning to see his smile was still all right.",
+   "And the beating? The truth is, Grandpa stopped a drunk man hurting a woman.",
+   "But everyone saw the giant's face, and believed the giant started it."
+  ],
+  "visual": "Flip cards: the pale mirror rectangle → Grandpa turning away from his reflection in a pond; the morning touch replayed with Grandpa's eyes wet behind the fangs; the shop aunty (round mask, kindly) telling the story; the gossip cloud redrawn: Grandpa standing between a cowering woman and a staggering drunk, arms out.",
+  "action": "Cards flip on the beat; the boy runs out of the house on the last card.",
+  "camera": "Colour-block wipes; the last card slow push on Grandpa's outstretched arms.",
+  "look": "Warm gold for the truths; the gossip version in grey before it flips.",
+  "sound": "Reveal theme (piano, flute), gentle.",
+  "lines": [
+   24,
+   29
+  ],
+  "start": 94.7,
+  "end": 122.7
+ },
+ {
+  "id": 8,
+  "key": "echo",
+  "title": "Echo — the borrowed smile",
+  "th": [
+   "เย็นนั้น ผมวิ่งไปกอดตา",
+   "ทั้งปี ผมเห็นแค่หน้ายักษ์",
+   "แต่รอยยิ้มที่ทุกคนรักบนหน้าผม เป็นของตามาตั้งแต่แรก"
+  ],
+  "en": [
+   "That evening, I ran and hugged Grandpa.",
+   "All year, I'd only seen a giant's face.",
+   "But the smile everyone loves on my face was Grandpa's all along."
+  ],
+  "visual": "Sunset path between rice fields; Grandpa wheeling his bicycle; the boy runs and hugs his waist. Grandpa's hands hover, then rest on the boy's head. Close: the fanged mask from below, and for the first time we see the eyes behind it crinkle into a smile.",
+  "action": "The bicycle tips over slowly into the grass; neither of them notices.",
+  "camera": "Wide on the path, the boy running; slow push to the two-shot; dead still close on Grandpa's smiling eyes.",
+  "look": "Orange sunset, long shadows, the gold of the masks glowing.",
+  "sound": "Theme resolves; crickets come in.",
+  "lines": [
+   30,
+   32
+  ],
+  "start": 122.7,
+  "end": 132.7
+ },
+ {
+  "id": 9,
+  "key": "psych",
+  "title": "Summary — the psychology",
+  "th": [
+   "ในโลกจริง เราไม่มีหน้ากาก แต่เรามีหน้าตา",
+   "นักจิตวิทยาเรียกมันว่า ปรากฏการณ์ฮาโลและฮอร์น",
+   "คนที่ดูดี เรามักคิดว่าเขาดีไปหมด",
+   "คนที่ดูน่ากลัว เรามักคิดว่าเขาแย่ไปหมด ทั้งที่ยังไม่รู้จักเขา"
+  ],
+  "en": [
+   "In real life we don't have masks. But we have faces.",
+   "Psychologists call it the halo and horns effect.",
+   "If someone looks good, we assume they're good at everything.",
+   "If they look scary, we assume the worst, before we even know them."
+  ],
+  "visual": "Classroom card: two identical figures, one with a halo ring above, one with little horns; identical résumés below, one stamped ✓, one ✗. Title card 'ปรากฏการณ์ฮาโลและฮอร์น / The Halo and Horns Effect'.",
+  "action": "The halo and the horns swap places; the stamps swap too.",
+  "camera": "Colour-block wipes; dead still 2 s on the title.",
+  "look": "Oat card, ink, gold accent.",
+  "sound": "Warm summary music.",
+  "lines": [
+   33,
+   36
+  ],
+  "start": 132.7,
+  "end": 149.9
+ },
+ {
+  "id": 10,
+  "key": "tips",
+  "title": "Three things to do",
+  "th": [
+   "ครั้งหน้า ถ้าชอบหรือไม่ชอบใครตั้งแต่แรกเห็น ลองทำสามอย่าง",
+   "หนึ่ง แยกหน้าตา ออกจากสิ่งที่เขาทำจริงๆ",
+   "สอง ได้ยินเรื่องเล่าเกี่ยวกับใคร ถามว่าเห็นเอง หรือแค่ได้ยินมา",
+   "สาม ให้เวลาเขา มากกว่าความประทับใจแรก",
+   "บางคนที่หน้าตาน่ากลัวที่สุด อาจเคยสละรอยยิ้มของตัวเอง ให้ใครมาแล้ว"
+  ],
+  "en": [
+   "Next time you like or dislike someone at first sight, try three things.",
+   "One: separate their looks from what they actually do.",
+   "Two: when you hear a story about someone, ask: did I see it, or just hear it?",
+   "Three: give them more time than a first impression.",
+   "Some of the scariest faces may belong to people who once gave their smile away."
+  ],
+  "visual": "Three gold medallions stamp (same as the rules). 1: a split card 'หน้าตา / LOOKS' vs 'การกระทำ / ACTIONS'. 2: an eye vs an ear passing along a whisper chain. 3: an hourglass beside a first-impression snapshot. Final frame: the market again, the boy walking hand in hand with Grandpa; villagers who stepped aside now nod; iris-out on their joined hands.",
+  "action": "Stamps on the beat; final frame dead still 3 s.",
+  "camera": "Iris per medallion, dead still, iris-out.",
+  "look": "Oat card, gold medallions, warm market final.",
+  "sound": "Summary music resolves; a soft xylophone note on the iris.",
+  "lines": [
+   37,
+   41
+  ],
+  "start": 149.9,
+  "end": 174.2
+ }
+]

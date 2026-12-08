@@ -1,0 +1,292 @@
+PRODUCTION HANDOFF — ป้ายบนหลังน้อง · The Label on Her Back
+
+FORMAT: vertical 1080x1920, 24 fps (Mid-century Cartoon style runs poses on twos = 12 fps, camera at 24), ~2:55.0 depending on the recorded voice. MP4 H.264 + AAC, -14 LUFS.
+BUILDER: Lemo-Opuscar library, style "midcentury-toon" (Mid-century Cartoon). Code-built picture only: no stock images, no generated images, no copyrighted characters.
+TYPE: story. No mascot, no presenter.
+VOICE: the user's own Thai recording made in Google AI Studio from the script below (narration.wav). Align subtitles and scene starts to the real waveform (faster-whisper word timing), not to the estimates.
+MUSIC: downloaded royalty-free tracks (see CREDITS) as the bed, ducked under the voice; music drops out at the marked silences. Foley/SFX synthesized in code.
+SUBTITLES: Thai on top (larger, primary) with English directly beneath (smaller) in one caption card (paper slab, thin ink border, bottom-centre, inside the platform safe zone). Export subtitles_th.srt, subtitles_en.srt, subtitles_bilingual.srt timed to the real audio.
+FONTS: Mitr (Thai), Jost and Alfa Slab One (Latin), all OFL.
+PSYCHOLOGY: **Confirmation bias**: once we believe something about someone, we notice evidence that fits and overlook evidence against it.
+VIEWER PROMISE: "Did my sister steal Grandpa's watch?" turns into "I only looked for proof I was right", and the viewer leaves with three things to do the next time they're sure about someone.
+MISDIRECTION: Mint took the watch and is lying about where she goes.
+PLANTED DETAILS: Mint loved holding the watch to her ear to hear it tick · she comes home after dark, 'from the library' · her piggy bank is empty · she hides a small box · black oil marks on her fingertips · she still shares snacks and waits for him at dinner (evidence that doesn't fit).
+FACT NOTES: Confirmation bias is a well-established concept in cognitive psychology. No numbers, studies or quotes are cited. The labels are the story's own rule. A 13-year-old sweeping a family market stall after school is shown as small, safe chores.
+
+FULL NARRATION (verbatim):
+ในโลกนี้ ถ้าเราเชื่ออะไรเกี่ยวกับใคร คำนั้นจะไปแปะบนหลังเขา
+เป็นป้ายที่ทุกคนเห็น
+ป้ายที่ใหญ่ที่สุดในบ้านผม อยู่บนหลังน้องสาว เขียนว่า ขี้ขโมย
+คนที่แปะมัน คือผม
+
+กฎมีสามข้อ
+หนึ่ง ป้ายจะโผล่ทันทีที่เราเชื่อ ไม่ต้องพูดสักคำ
+สอง เจอเรื่องที่เข้ากับป้าย มันจะใหญ่ขึ้น
+แต่เรื่องที่ไม่เข้า ไม่เคยทำให้มันเล็กลง
+สาม ป้ายจะหลุด ต่อเมื่อคนแปะ ไปถามเจ้าตัวตรงๆ
+
+ก่อนปู่เสีย ปู่ให้นาฬิกาพกเรือนเก่าไว้กับผม
+มันหยุดเดินตั้งแต่วันงานศพ
+น้องมิ้นชอบมันมาก ชอบเอาไปแนบหู ฟังเสียงติ๊กๆ
+แล้ววันหนึ่ง นาฬิกาก็หายไป
+
+คนเดียวที่เข้าห้องผม คือมิ้น
+เช้านั้น ป้ายเล็กๆ ก็โผล่บนหลังน้อง
+
+หลังจากนั้น ผมเห็นแต่หลักฐาน
+มิ้นกลับบ้านมืดทุกวัน บอกว่าไปห้องสมุด
+แต่ห้องสมุดปิดห้าโมง ป้ายใหญ่ขึ้น
+กระปุกออมสินของน้องว่าง น้องซ่อนกล่องเล็กๆ ไว้
+ปลายนิ้วมีรอยดำเหมือนน้ำมัน ป้ายใหญ่ขึ้นอีก
+ส่วนวันที่น้องแบ่งขนมให้ผม ป้ายไม่เล็กลงเลย
+
+จนป้ายใหญ่เต็มหลัง แม่เริ่มล็อกตู้ เพื่อนน้องเลิกมาบ้าน
+มิ้นเริ่มเดินหลังค่อม เหมือนแบกอะไรหนักๆ
+
+วันเกิดผม มิ้นยื่นกล่องใบนั้นให้
+ผมถามน้องตรงๆ เป็นครั้งแรก "เอานาฬิกาปู่ไปใช่ไหม"
+น้องพยักหน้า แล้วเปิดกล่อง
+ข้างในคือนาฬิกาของปู่ ขัดจนเงา และมันกำลังเดิน
+ติ๊ก ติ๊ก ติ๊ก
+
+น้องเอามันไปร้านซ่อมที่ตลาด แต่เงินในกระปุกไม่พอ
+ลุงเจ้าของร้านเลยให้น้องกวาดร้าน เช็ดน้ำมันทุกเย็น จนครบค่าซ่อม
+กลับมืด เพราะทำงาน กระปุกว่าง เพราะจ่ายค่าซ่อม
+นิ้วดำ เพราะน้ำมันนาฬิกา
+"มิ้นอยากให้พี่ได้ยินเสียงปู่อีกครั้ง"
+
+ป้ายบนหลังน้องหลุดลงพื้น ตอนที่ผมถาม
+สามอาทิตย์ หลุดด้วยประโยคเดียว
+คืนนั้น ผมแปะป้ายใหม่บนหลังน้องเอง เขียนว่า น้องที่ดีที่สุด
+
+ในโลกจริง ป้ายพวกนี้มองไม่เห็น แต่มันอยู่ในหัวเรา
+นักจิตวิทยาเรียกมันว่า อคติยืนยันความเชื่อ
+พอเราเชื่ออะไรแล้ว สมองจะหาแต่หลักฐานที่เข้ากับมัน
+และมองข้ามสิ่งที่ค้าน
+
+ครั้งหน้า ถ้าแน่ใจว่าใครเป็นคนแบบไหน ลองทำสามอย่าง
+หนึ่ง ถามตัวเองว่า มีอะไรบอกว่าเราอาจคิดผิด
+สอง แยกสิ่งที่เห็นจริง ออกจากสิ่งที่เดาเอง
+สาม ถามเจ้าตัวตรงๆ ด้วยความอยากรู้ ไม่ใช่ตัดสินไปแล้ว
+ป้ายที่เราแปะให้ใคร เขาต้องแบกไว้ โดยไม่รู้ว่ามันมาจากเรา
+
+VOICE DIRECTION:
+Thai, male, 16-18. Persona: an older brother admitting something he's ashamed of, close to the mic, honest.
+Hook: low; a pause before "คือผม".
+Rules: clear and a little brisk.
+Grandpa's watch: tender; soft on "ฟังเสียงติ๊กๆ"; flat and sudden on "นาฬิกาก็หายไป".
+The label and the evidence: suspicious, a little self-righteous, quicker with each clue; each "ป้ายใหญ่ขึ้น" a little heavier.
+What it costs: slower, starting to feel it.
+The birthday: hushed; the question blunt. Pause before "และมันกำลังเดิน". Say "ติ๊ก ติ๊ก ติ๊ก" softly, in time.
+The flip: slower; voice catching on Mint's line, which is read gently, like a young girl.
+Echo: quiet and warm, a breath before "น้องที่ดีที่สุด".
+Summary: calm, kind teacher speaking to the viewer; numbers clear; last line slow.
+Natural breathing, not a news-reader tone, keep the overall pace brisk.
+Pronounce clearly: "อคติยืนยันความเชื่อ", "นาฬิกาพก", "น้ำมันนาฬิกา".
+
+CHARACTERS AND PROPS:
+- ผม — narrator: Boy of 16, long rectangle head, messy black hair as one flat shape, white school shirt, dark navy shorts, a lemon roll of tape in early scenes.
+- มิ้น — Mint: Girl of 13, round head, two short pigtails with yellow clips, white school blouse, navy skirt, a mint-green backpack. Label on her back grows from palm-size to bigger than her body; posture hunches as it grows.
+- ปู่ — Grandpa: Only in the flashback: long face, white moustache, brown cardigan, the brass pocket watch on a chain.
+- ลุงช่างนาฬิกา — the repairman: Old man, bald, round glasses with a loupe on one eye, striped apron, a tiny clock stall at the market.
+- Labels: Cream paper slips with ink lettering, held on with lemon #F2C94C tape (the film's one constant colour).
+- Props and places: Brass #C9A34A pocket watch stopped at 3:15; empty pink pig bank; small kraft box; mint #8FC1A9 street; mint-and-cream kitchen; the clock stall full of ticking clocks; oat cards for rules and summary. Paper #F2E4C8, ink #2A211C.
+
+SCENES:
+SCENE 1 — Hook — the biggest label in the house (0:00.4–0:15.7)
+  Narration: ในโลกนี้ ถ้าเราเชื่ออะไรเกี่ยวกับใคร คำนั้นจะไปแปะบนหลังเขา เป็นป้ายที่ทุกคนเห็น ป้ายที่ใหญ่ที่สุดในบ้านผม อยู่บนหลังน้องสาว เขียนว่า ขี้ขโมย คนที่แปะมัน คือผม
+  Subtitles:
+    TH: ในโลกนี้ ถ้าเราเชื่ออะไรเกี่ยวกับใคร คำนั้นจะไปแปะบนหลังเขา
+    EN: In this world, if you believe something about someone, the word sticks to their back,
+    TH: เป็นป้ายที่ทุกคนเห็น
+    EN: as a label everyone can see.
+    TH: ป้ายที่ใหญ่ที่สุดในบ้านผม อยู่บนหลังน้องสาว เขียนว่า ขี้ขโมย
+    EN: The biggest label in my house is on my little sister's back. It says THIEF.
+    TH: คนที่แปะมัน คือผม
+    EN: And I'm the one who stuck it there.
+  Visual: Mint-green street plane. People walk past with paper labels on their backs: ขี้เกียจ / LAZY, เก่ง / SMART, ใจดี / KIND. Inside a house: a girl of 13 walks away from camera with a label as big as her whole back: ขี้ขโมย / THIEF. Reverse: her brother (16) at the doorway, a roll of tape in his hand.
+  Action: Labels flutter on twos. The sister's shoulders are hunched. The brother looks down at the tape.
+  Camera: Lateral slide along the street; cut inside; slow push on the big label; snap to the brother's hand.
+  Look: Mint #8FC1A9 street, cream labels with ink lettering, lemon-yellow #F2C94C tape (the film's constant colour).
+  Sound: Light swing on brushes; tape-rip sound on 'คนที่แปะมัน'; music stops on 'คือผม'.
+
+SCENE 2 — The three rules (0:15.7–0:33.9)
+  Narration: กฎมีสามข้อ หนึ่ง ป้ายจะโผล่ทันทีที่เราเชื่อ ไม่ต้องพูดสักคำ สอง เจอเรื่องที่เข้ากับป้าย มันจะใหญ่ขึ้น แต่เรื่องที่ไม่เข้า ไม่เคยทำให้มันเล็กลง สาม ป้ายจะหลุด ต่อเมื่อคนแปะ ไปถามเจ้าตัวตรงๆ
+  Subtitles:
+    TH: กฎมีสามข้อ
+    EN: There are three rules.
+    TH: หนึ่ง ป้ายจะโผล่ทันทีที่เราเชื่อ ไม่ต้องพูดสักคำ
+    EN: One: a label appears the moment you believe it. No words needed.
+    TH: สอง เจอเรื่องที่เข้ากับป้าย มันจะใหญ่ขึ้น
+    EN: Two: things that fit make it grow.
+    TH: แต่เรื่องที่ไม่เข้า ไม่เคยทำให้มันเล็กลง
+    EN: Things that don't fit never make it smaller.
+    TH: สาม ป้ายจะหลุด ต่อเมื่อคนแปะ ไปถามเจ้าตัวตรงๆ
+    EN: Three: it only falls off when the one who stuck it asks them directly.
+  Visual: Oat card 'กฎ 3 ข้อ / THREE RULES', lemon medallions stamp. 1: a thought bubble turns into a label that flies onto a back. 2: a balance — a 'fits' coin drops and the label grows; a 'doesn't fit' coin bounces off. 3: one figure taps another's shoulder with a speech bubble '?', the label peels off.
+  Action: Stamps; icons animate on twos.
+  Camera: Iris through each medallion.
+  Look: Oat card, ink, lemon medallions.
+  Sound: Stamp thumps; a coin clink for 'fits', a dull bounce for 'doesn't fit'.
+
+SCENE 3 — Grandpa's watch (0:33.9–0:48.0)
+  Narration: ก่อนปู่เสีย ปู่ให้นาฬิกาพกเรือนเก่าไว้กับผม มันหยุดเดินตั้งแต่วันงานศพ น้องมิ้นชอบมันมาก ชอบเอาไปแนบหู ฟังเสียงติ๊กๆ แล้ววันหนึ่ง นาฬิกาก็หายไป
+  Subtitles:
+    TH: ก่อนปู่เสีย ปู่ให้นาฬิกาพกเรือนเก่าไว้กับผม
+    EN: Before Grandpa died, he gave me his old pocket watch.
+    TH: มันหยุดเดินตั้งแต่วันงานศพ
+    EN: It stopped the day of his funeral.
+    TH: น้องมิ้นชอบมันมาก ชอบเอาไปแนบหู ฟังเสียงติ๊กๆ
+    EN: My sister Mint loved it. She'd hold it to her ear to hear it tick.
+    TH: แล้ววันหนึ่ง นาฬิกาก็หายไป
+    EN: Then one day, it was gone.
+  Visual: Flashback in sepia-lemon: Grandpa in a cardigan, little Mint (7) with the brass watch to her ear, eyes closed. Present: the bedside shelf, the stopped watch at 3:15. Next shot: the same shelf, an empty dust circle.
+  Action: Little Mint giggles at each tick. The brother picks up the stopped watch and turns it over. Morning: his hand reaches for it and finds nothing.
+  Camera: Iris into the flashback; call-out on the watch face 3:15; dead still on the empty circle.
+  Look: Brass #C9A34A watch, sepia flashback, cool grey morning.
+  Sound: Soft ticking in the flashback that stops dead on the cut to present.
+
+SCENE 4 — The label appears (0:48.0–0:54.4)
+  Narration: คนเดียวที่เข้าห้องผม คือมิ้น เช้านั้น ป้ายเล็กๆ ก็โผล่บนหลังน้อง
+  Subtitles:
+    TH: คนเดียวที่เข้าห้องผม คือมิ้น
+    EN: The only one who came into my room was Mint.
+    TH: เช้านั้น ป้ายเล็กๆ ก็โผล่บนหลังน้อง
+    EN: That morning, a small label appeared on her back.
+  Visual: Breakfast table, kitchen in mint and cream. Mint (13, two short pigtails, school uniform, yellow hair clips) eats rice soup. The brother stares at her. A small label slides onto her back from his direction.
+  Action: Mint doesn't notice; she offers him the soy sauce. He doesn't take it.
+  Camera: Two-shot across the table; call-out as the label lands.
+  Look: Mint kitchen, warm morning light.
+  Sound: Spoon clinks; a soft paper 'slap' as the label lands.
+
+SCENE 5 — Misdirection — evidence everywhere (0:54.4–1:17.3)
+  Narration: หลังจากนั้น ผมเห็นแต่หลักฐาน มิ้นกลับบ้านมืดทุกวัน บอกว่าไปห้องสมุด แต่ห้องสมุดปิดห้าโมง ป้ายใหญ่ขึ้น กระปุกออมสินของน้องว่าง น้องซ่อนกล่องเล็กๆ ไว้ ปลายนิ้วมีรอยดำเหมือนน้ำมัน ป้ายใหญ่ขึ้นอีก ส่วนวันที่น้องแบ่งขนมให้ผม ป้ายไม่เล็กลงเลย
+  Subtitles:
+    TH: หลังจากนั้น ผมเห็นแต่หลักฐาน
+    EN: After that, all I saw was evidence.
+    TH: มิ้นกลับบ้านมืดทุกวัน บอกว่าไปห้องสมุด
+    EN: Mint came home after dark every day. She said she was at the library.
+    TH: แต่ห้องสมุดปิดห้าโมง ป้ายใหญ่ขึ้น
+    EN: But the library closes at five. The label grew.
+    TH: กระปุกออมสินของน้องว่าง น้องซ่อนกล่องเล็กๆ ไว้
+    EN: Her piggy bank was empty. She hid a little box.
+    TH: ปลายนิ้วมีรอยดำเหมือนน้ำมัน ป้ายใหญ่ขึ้นอีก
+    EN: Her fingertips had black marks, like oil. It grew again.
+    TH: ส่วนวันที่น้องแบ่งขนมให้ผม ป้ายไม่เล็กลงเลย
+    EN: The days she shared her snacks with me, it didn't shrink at all.
+  Visual: A held detective board: each clue pops in as a card — the front door at night with a clock 18:30, a sign 'ห้องสมุด ปิด 17:00 / LIBRARY CLOSES 5 PM'; an empty pink pig bank; a small kraft box in her bag; her black fingertips under the tap. With each card the label on her back grows. Counter-cards (a shared snack, Mint waiting at the table) bounce off and fall.
+  Action: Label grows in jumps on the beat; counter-cards bounce off the board.
+  Camera: Push in a little on each clue; tilt to the label growing.
+  Look: Mint and cream, lemon label tape, clue cards on oat.
+  Sound: A pin-tap for each clue; a dull bounce for the counter-cards.
+
+SCENE 6 — What a label costs (1:17.3–1:26.3)
+  Narration: จนป้ายใหญ่เต็มหลัง แม่เริ่มล็อกตู้ เพื่อนน้องเลิกมาบ้าน มิ้นเริ่มเดินหลังค่อม เหมือนแบกอะไรหนักๆ
+  Subtitles:
+    TH: จนป้ายใหญ่เต็มหลัง แม่เริ่มล็อกตู้ เพื่อนน้องเลิกมาบ้าน
+    EN: Until it covered her whole back. Mom started locking the cupboard. Her friends stopped coming.
+    TH: มิ้นเริ่มเดินหลังค่อม เหมือนแบกอะไรหนักๆ
+    EN: Mint began to walk hunched, like she was carrying something heavy.
+  Visual: Mint walking down the mint street with a label bigger than her body, people turning. Mom's hand turning a key in a cupboard. A doorbell nobody rings. Mint, smaller, bent under the label.
+  Action: Mint grips her bag straps; her pigtails droop.
+  Camera: Lateral slide with her walking; dead still on the bent figure.
+  Look: The mint street goes grey-green; the label stays bright cream.
+  Sound: Music thins; footsteps only.
+
+SCENE 7 — The birthday — he asks (1:26.3–1:42.9)
+  Narration: วันเกิดผม มิ้นยื่นกล่องใบนั้นให้ ผมถามน้องตรงๆ เป็นครั้งแรก "เอานาฬิกาปู่ไปใช่ไหม" น้องพยักหน้า แล้วเปิดกล่อง ข้างในคือนาฬิกาของปู่ ขัดจนเงา และมันกำลังเดิน ติ๊ก ติ๊ก ติ๊ก
+  Subtitles:
+    TH: วันเกิดผม มิ้นยื่นกล่องใบนั้นให้
+    EN: On my birthday, Mint held out that little box.
+    TH: ผมถามน้องตรงๆ เป็นครั้งแรก "เอานาฬิกาปู่ไปใช่ไหม"
+    EN: For the first time, I asked her straight: "You took Grandpa's watch, didn't you?"
+    TH: น้องพยักหน้า แล้วเปิดกล่อง
+    EN: She nodded, and opened the box.
+    TH: ข้างในคือนาฬิกาของปู่ ขัดจนเงา และมันกำลังเดิน
+    EN: Inside was Grandpa's watch, polished bright. And it was ticking.
+    TH: ติ๊ก ติ๊ก ติ๊ก
+    EN: Tick. Tick. Tick.
+  Visual: Living room with a small cake and one candle. Mint holds out the kraft box with both hands. The brother's jagged balloon with his question. She opens the lid: the brass watch shining, second hand moving.
+  Action: Mint nods without looking up. The lid opens slowly. The second hand moves.
+  Camera: Two-shot; snap to close on the box; dead still on the watch as it ticks.
+  Look: Warm lamp light, brass glowing.
+  Sound: Music cuts out before the lid opens. Three real ticks in silence.
+
+SCENE 8 — The clues flip (1:42.9–2:03.9)
+  Narration: น้องเอามันไปร้านซ่อมที่ตลาด แต่เงินในกระปุกไม่พอ ลุงเจ้าของร้านเลยให้น้องกวาดร้าน เช็ดน้ำมันทุกเย็น จนครบค่าซ่อม กลับมืด เพราะทำงาน กระปุกว่าง เพราะจ่ายค่าซ่อม นิ้วดำ เพราะน้ำมันนาฬิกา "มิ้นอยากให้พี่ได้ยินเสียงปู่อีกครั้ง"
+  Subtitles:
+    TH: น้องเอามันไปร้านซ่อมที่ตลาด แต่เงินในกระปุกไม่พอ
+    EN: She'd taken it to the repair shop at the market, but her savings weren't enough.
+    TH: ลุงเจ้าของร้านเลยให้น้องกวาดร้าน เช็ดน้ำมันทุกเย็น จนครบค่าซ่อม
+    EN: So the owner let her sweep and wipe oil every evening until it was paid off.
+    TH: กลับมืด เพราะทำงาน กระปุกว่าง เพราะจ่ายค่าซ่อม
+    EN: Home late, from work. An empty bank, from paying.
+    TH: นิ้วดำ เพราะน้ำมันนาฬิกา
+    EN: Black fingers, from watch oil.
+    TH: "มิ้นอยากให้พี่ได้ยินเสียงปู่อีกครั้ง"
+    EN: "I wanted you to hear Grandpa again."
+  Visual: Iris through the watch face into the repair shop: a tiny market stall full of clocks; Mint sweeping, wiping oil with a rag, the old repairman with a loupe. Then the detective board again: each clue card flips over to its true side (clock 18:30 → Mint sweeping; empty pig → coins on the repair counter; black fingertips → oil rag). Back to the living room: Mint's soft balloon with her line.
+  Action: Cards flip on the beat. Mint finally looks up, eyes wet.
+  Camera: Iris in; colour-block wipes per card; close on Mint.
+  Look: Lemon and brass in the shop, warm; the board in oat.
+  Sound: Reveal theme on piano, a clock-shop of soft ticks underneath.
+
+SCENE 9 — Echo — the new label (2:03.9–2:16.0)
+  Narration: ป้ายบนหลังน้องหลุดลงพื้น ตอนที่ผมถาม สามอาทิตย์ หลุดด้วยประโยคเดียว คืนนั้น ผมแปะป้ายใหม่บนหลังน้องเอง เขียนว่า น้องที่ดีที่สุด
+  Subtitles:
+    TH: ป้ายบนหลังน้องหลุดลงพื้น ตอนที่ผมถาม
+    EN: The label fell off the moment I asked.
+    TH: สามอาทิตย์ หลุดด้วยประโยคเดียว
+    EN: Three weeks, gone with one question.
+    TH: คืนนั้น ผมแปะป้ายใหม่บนหลังน้องเอง เขียนว่า น้องที่ดีที่สุด
+    EN: That night, I stuck a new label on her back myself. It says: BEST SISTER.
+  Visual: The big THIEF label drifts down to the floor like a leaf. Mint straightens up. Night: Mint asleep at her desk; a small lemon-taped label floats onto her back: น้องที่ดีที่สุด / BEST SISTER. The watch ticking on the brother's bedside.
+  Action: The label falls slowly, rocking. The brother gently puts a blanket on her.
+  Camera: Tilt down with the falling label; dead still on the new label.
+  Look: Night blue with lamp warmth; the new label in lemon.
+  Sound: Theme resolves; one soft tick at the end.
+
+SCENE 10 — Summary — the psychology (2:16.0–2:32.0)
+  Narration: ในโลกจริง ป้ายพวกนี้มองไม่เห็น แต่มันอยู่ในหัวเรา นักจิตวิทยาเรียกมันว่า อคติยืนยันความเชื่อ พอเราเชื่ออะไรแล้ว สมองจะหาแต่หลักฐานที่เข้ากับมัน และมองข้ามสิ่งที่ค้าน
+  Subtitles:
+    TH: ในโลกจริง ป้ายพวกนี้มองไม่เห็น แต่มันอยู่ในหัวเรา
+    EN: In real life these labels are invisible, but they live in our heads.
+    TH: นักจิตวิทยาเรียกมันว่า อคติยืนยันความเชื่อ
+    EN: Psychologists call it confirmation bias.
+    TH: พอเราเชื่ออะไรแล้ว สมองจะหาแต่หลักฐานที่เข้ากับมัน
+    EN: Once we believe something, our brain looks for evidence that fits,
+    TH: และมองข้ามสิ่งที่ค้าน
+    EN: and overlooks what doesn't.
+  Visual: Classroom card: a head in profile with a label inside it. Title card 'อคติยืนยันความเชื่อ / Confirmation Bias'. A magnifying glass that only lights up the 'fits' cards while 'doesn't fit' cards sit in shadow.
+  Action: The glass sweeps; only matching cards glow.
+  Camera: Colour-block wipes; dead still 2 s on the title.
+  Look: Oat card, ink, lemon accent.
+  Sound: Warm summary music.
+
+SCENE 11 — Three things to do (2:32.0–2:55.0)
+  Narration: ครั้งหน้า ถ้าแน่ใจว่าใครเป็นคนแบบไหน ลองทำสามอย่าง หนึ่ง ถามตัวเองว่า มีอะไรบอกว่าเราอาจคิดผิด สอง แยกสิ่งที่เห็นจริง ออกจากสิ่งที่เดาเอง สาม ถามเจ้าตัวตรงๆ ด้วยความอยากรู้ ไม่ใช่ตัดสินไปแล้ว ป้ายที่เราแปะให้ใคร เขาต้องแบกไว้ โดยไม่รู้ว่ามันมาจากเรา
+  Subtitles:
+    TH: ครั้งหน้า ถ้าแน่ใจว่าใครเป็นคนแบบไหน ลองทำสามอย่าง
+    EN: Next time you're sure about someone, try three things.
+    TH: หนึ่ง ถามตัวเองว่า มีอะไรบอกว่าเราอาจคิดผิด
+    EN: One: ask what tells you that you might be wrong.
+    TH: สอง แยกสิ่งที่เห็นจริง ออกจากสิ่งที่เดาเอง
+    EN: Two: separate what you saw from what you guessed.
+    TH: สาม ถามเจ้าตัวตรงๆ ด้วยความอยากรู้ ไม่ใช่ตัดสินไปแล้ว
+    EN: Three: ask them directly, wanting to know, not having decided.
+    TH: ป้ายที่เราแปะให้ใคร เขาต้องแบกไว้ โดยไม่รู้ว่ามันมาจากเรา
+    EN: The labels we stick on others, they carry, never knowing they came from us.
+  Visual: Three lemon medallions stamp (same as the rules). 1: the 'doesn't fit' cards lit up. 2: a split card 'เห็นจริง / SAW' vs 'เดาเอง / GUESSED'. 3: a shoulder tap with a '?'. Final frame: Mint from behind, no label, walking upright down the mint street, the brother beside her; iris-out on her back.
+  Action: Stamps on the beat; final frame dead still 3 s.
+  Camera: Iris per medallion, dead still, iris-out.
+  Look: Oat card, lemon medallions, the mint street restored to full colour.
+  Sound: Summary music resolves; one last tick on the iris.
+
+POST CAPTIONS:
+TH: ผมแปะป้ายว่า "ขี้ขโมย" ไว้บนหลังน้องสาวตัวเอง… จนได้ยินเสียงติ๊กๆ ในกล่องใบนั้น 🥲 ก่อนตัดสินใคร ลองหาหลักฐานที่บอกว่าเราอาจคิดผิด
+EN: I labelled my own sister a thief… until I heard the ticking inside that little box. 🥲 Before you judge, look for evidence you might be wrong.
+Shorts title: I was sure my sister stole Grandpa's watch
+Description: A story about confirmation bias: once we believe, we only see proof.
+Comment prompt: เคยมีครั้งไหนไหม ที่คุณแน่ใจในตัวใครมาก แล้วสุดท้ายคิดผิด?
+Hashtags: #เล่าเรื่อง #จิตวิทยา #ข้อคิดดีๆ #พี่น้อง #story #psychology #fyp #ฟีดดดシ
+Note: the story is fiction; the psychology concept is real. Don't caption it as a true event.

@@ -1,0 +1,13 @@
+CREDITS — third-party material in "เลขบนหัวลุงคนนั้น / The Number Above His Head"
+
+Narration: the user's own recording, made in Google AI Studio (Gemini TTS) from the script block in director.md and supplied by the user.
+Music (Pixabay Content License, not Content ID registered, checked 2026-12-03; labelled "AI generated" on Pixabay):
+  - "Cool jazz session 7" by officemikado — https://pixabay.com/music/traditional-jazz-cool-jazz-session-7-242827/
+  - "Evening On Your Shoulder 1" by Icsilviu — https://pixabay.com/music/modern-jazz-evening-on-your-shoulder-1-493873/
+  - "Cool jazz session 8" by officemikado — https://pixabay.com/music/traditional-jazz-cool-jazz-session-8-242828/
+Fonts: Mitr (Cadson Demak), Jost (Owen Earl), Alfa Slab One (JM Solé) — SIL Open Font License 1.1 (OFL-*.txt in fonts/).
+Render, sampler, foley and mux tools: Lemo-Opuscar core (MIT) — github.com/lemomo-ai/lemo-opuscar. No 3D engine used.
+Line timing: faster-whisper (MIT) with the Whisper 'small' model (MIT).
+Sampled instrument (shop bell / pings): Versilian Community Sample Library (CC0), via the Lemo-Opuscar sampler.
+All characters, sets, props and the sound effects were drawn or synthesized in code for this film; no stock footage, images or generated images.
+The psychology term (fundamental attribution error, negativity bias) is general knowledge; the story and characters are fiction.

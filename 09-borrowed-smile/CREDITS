@@ -1,0 +1,13 @@
+CREDITS — third-party material in "รอยยิ้มที่ยืมมา / The Borrowed Smile"
+
+Narration: the user's own recording, made in Google AI Studio (Gemini TTS) from the script block in director.md and supplied by the user.
+Music (Pixabay Content License, not Content ID registered, checked 2026-12-04):
+  - "Atlas Thailand" by vadim_makes_sound — https://pixabay.com/music/meditationspiritual-atlas-thailand-562340/ (labelled "AI generated" on Pixabay)
+  - "Gentle Sadness Stringed Plucked Instrument Nostalgia" (Pixabay user 38534292) — https://pixabay.com/music/world-gentle-sadness-stringed-plucked-instrument-nostalgia-165947/
+  - "Ukulele By The Beach" by ermirk — https://pixabay.com/music/acoustic-group-ukulele-by-the-beach-376265/
+Fonts: Mitr (Cadson Demak), Jost (Owen Earl), Alfa Slab One (JM Solé) — SIL Open Font License 1.1 (OFL-*.txt in fonts/).
+Render, sampler, foley and mux tools: Lemo-Opuscar core (MIT) — github.com/lemomo-ai/lemo-opuscar. No 3D engine used.
+Line timing: faster-whisper (MIT) with the Whisper 'small' model (MIT).
+Sampled instrument (chimes): Versilian Community Sample Library (CC0), via the Lemo-Opuscar sampler.
+All characters, sets, props and the sound effects were drawn or synthesized in code for this film; no stock footage, images or generated images.
+The psychology concept (halo and horns effect) is general knowledge; the story and characters are fiction.

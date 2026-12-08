@@ -1,0 +1,310 @@
+[
+ {
+  "id": 1,
+  "key": "hook",
+  "title": "Hook — the pot that never blooms",
+  "th": [
+   "ในโลกนี้ ทุกครั้งที่มีคนอ่านข้อความของเรา จะมีดอกไม้บานบนโต๊ะเราหนึ่งดอก",
+   "โต๊ะของฉันมีดอกไม้เต็มไปหมด",
+   "ยกเว้นกระถางของพ่อ ที่ไม่เคยบานเลย มาเป็นปีแล้ว"
+  ],
+  "en": [
+   "In this world, every time someone reads your message, a flower blooms on your desk.",
+   "My desk is full of flowers.",
+   "Except Dad's pot. It hasn't bloomed once in a year."
+  ],
+  "visual": "Teal office colour plane, a long desk band. A phone buzzes, a speech bubble flies off it; on the desk a tangerine flower pops open in a little pot. Pull back: rows of pots, all blooming. At the end of the row, one clay pot labelled พ่อ / DAD: bare green stem, a closed bud.",
+  "action": "Flowers open on twos with a squash-and-stretch. The narrator's hand hovers by Dad's pot, then pulls back.",
+  "camera": "Insert on one bloom, then lateral slide along the row; stop and slow push on Dad's bud. Round call-out on the label.",
+  "look": "Teal #3E8E8A office, cream desk, tangerine #E8833A flowers (the film's one constant colour). Off-register cels, paper grain.",
+  "sound": "Soft vibraphone and brushes; each bloom a tiny pop. On 'กระถางของพ่อ' the music drops to one low note.",
+  "lines": [
+   0,
+   2
+  ],
+  "start": 0.4,
+  "end": 14.3
+ },
+ {
+  "id": 2,
+  "key": "rules",
+  "title": "The three rules",
+  "th": [
+   "กฎมีสามข้อ",
+   "หนึ่ง ดอกไม้จะบาน ก็ต่อเมื่อคนรับ อ่านด้วยตาของตัวเอง",
+   "สอง ถ้าคนอื่นอ่านแทน ดอกไม้จะไม่บาน",
+   "สาม ดอกไม้ทุกดอก จะเหี่ยวก่อนเช้า"
+  ],
+  "en": [
+   "There are three rules.",
+   "One: a flower only blooms when the person reads it with their own eyes.",
+   "Two: if someone else reads it for them, nothing blooms.",
+   "Three: every flower wilts before morning."
+  ],
+  "visual": "Oat card with header 'กฎ 3 ข้อ / THREE RULES'. Numbered medallions stamp in one by one. 1: an eye icon over a phone, a flower blooms. 2: a second figure reading the phone aloud to the first; the pot stays shut, a small grey X. 3: a moon rises over a pot, the bloom droops and petals fall.",
+  "action": "Medallions stamp with a thump; each icon animates on twos.",
+  "camera": "Iris through each medallion; held medium.",
+  "look": "Oat #E9DCC2 card, ink #2A211C, tangerine medallions, dusk blue for rule 3.",
+  "sound": "Rubber-stamp thump on each number; brushes keep time.",
+  "lines": [
+   3,
+   6
+  ],
+  "start": 14.3,
+  "end": 27.5
+ },
+ {
+  "id": 3,
+  "key": "bus",
+  "title": "The bus — 'Don't come back too often'",
+  "th": [
+   "ปีที่แล้ว ฉันย้ายมาทำงานในเมือง",
+   "วันที่ฉันขึ้นรถทัวร์ พ่อพูดแค่ว่า \"ไปเลย ไม่ต้องกลับมาบ่อยด้วย\"",
+   "แล้วพ่อก็หันหลังเข้าบ้าน ไม่โบกมือ"
+  ],
+  "en": [
+   "Last year I moved to the city for work.",
+   "The day I got on the bus, Dad only said: \"Go. And don't come back too often.\"",
+   "Then he turned and went inside. He didn't wave."
+  ],
+  "visual": "Village dusk: ochre rice-field band, a wooden stilt house, a blue long-distance bus. Dad in a faded indigo farmer's shirt and straw hat, thick round glasses. The narrator with a suitcase at the bus door. Dad's jagged balloon with the line. He turns his back; the bus pulls away; the narrator's face in the bus window.",
+  "action": "Dad's hands stay at his sides. He turns slowly, one hand touching the doorframe as he goes in (plant: he feels his way). The narrator waves; nobody waves back.",
+  "camera": "Wide, static; then a slow lateral slide with the bus; call-out on Dad's hand on the doorframe.",
+  "look": "Ochre #D9A441 fields, dusk mauve sky, indigo #3D4F7C shirt.",
+  "sound": "Bus engine, cicadas; music thins to a lone flute.",
+  "lines": [
+   7,
+   9
+  ],
+  "start": 27.5,
+  "end": 39.7
+ },
+ {
+  "id": 4,
+  "key": "texts",
+  "title": "Every morning a message",
+  "th": [
+   "ทุกเช้า ฉันส่งข้อความหาพ่อ",
+   "\"กินข้าวหรือยัง\" \"วันนี้ฝนตกไหม\" \"หนูได้ขึ้นเงินเดือนแล้วนะ\"",
+   "กระถางของพ่อ ก็ยังเงียบ"
+  ],
+  "en": [
+   "Every morning, I texted Dad.",
+   "\"Have you eaten?\" \"Is it raining?\" \"I got a raise!\"",
+   "Dad's pot stayed silent."
+  ],
+  "visual": "The narrator at her desk, phone in both hands. Message bubbles float up one by one. Split frame: left, a friend's pot blooming; right, Dad's pot, the bud still shut.",
+  "action": "She taps send, glances at the pot, waits. Her face falls a little more each time.",
+  "camera": "Medium; snap to split frame; slow push on the bud.",
+  "look": "Teal office, cream bubbles, tangerine blooms left, grey-green bud right.",
+  "sound": "A soft 'send' whoosh per message; a bloom pop on the left, nothing on the right.",
+  "lines": [
+   10,
+   12
+  ],
+  "start": 39.7,
+  "end": 50.0
+ },
+ {
+  "id": 5,
+  "key": "calls",
+  "title": "8 p.m. — he repeats every word",
+  "th": [
+   "แต่ทุกคืนสองทุ่ม พ่อจะโทรมา",
+   "แล้วพูดเรื่องที่ฉันเขียนไว้ เกือบทุกคำ",
+   "ข้างหลังพ่อ มีเสียงน้องต้น ลูกบ้านข้างๆ หัวเราะอยู่",
+   "พ่อบอกว่า \"ต้นมันมาขอใช้ไวไฟ\""
+  ],
+  "en": [
+   "But every night at eight, Dad called.",
+   "And he talked about what I'd written, almost word for word.",
+   "Behind him, I could hear Ton, the neighbour's boy, laughing.",
+   "Dad said, \"Ton comes over for the wifi.\""
+  ],
+  "visual": "Split frame, night: left, the narrator's tiny apartment, phone at her ear; right, the stilt-house porch under a bare bulb, Dad on a bamboo bench with the phone, Ton (12, buzz cut, red football shirt) sitting beside him holding a second phone. A wall clock: 20:00.",
+  "action": "Dad speaks with his eyes almost closed. Ton grins and mouths words along. The narrator frowns, suspicious.",
+  "camera": "Split frame static; call-out on the clock; call-out on Ton holding a phone.",
+  "look": "Night indigo, warm bulb yellow on the porch, cool blue in the city.",
+  "sound": "Phone ring, crickets on the village side, traffic hum on the city side; Ton's small laugh.",
+  "lines": [
+   13,
+   16
+  ],
+  "start": 50.0,
+  "end": 64.2
+ },
+ {
+  "id": 6,
+  "key": "doubt",
+  "title": "Misdirection — 'He never reads them'",
+  "th": [
+   "ฉันเริ่มคิดว่า พ่อไม่เคยอ่านเลย",
+   "พ่อคงยังโกรธที่ฉันทิ้งบ้าน",
+   "แค่ให้ต้นสรุปให้ฟัง แล้วโทรมาทำทีเป็นสนใจ",
+   "ฉันเลยเลิกส่งข้อความไปหนึ่งอาทิตย์",
+   "พ่อโทรมาสามครั้ง ฉันไม่รับเลย"
+  ],
+  "en": [
+   "I started to think Dad never read them at all.",
+   "He must still be angry that I left home.",
+   "He just had Ton sum them up, then called to pretend he cared.",
+   "So I stopped texting for a week.",
+   "Dad called three times. I didn't pick up."
+  ],
+  "visual": "The narrator alone with Dad's pot under a desk lamp. A thought bubble shows Dad with his back turned, arms crossed. The bud's shadow stretches. Day cards flip; the message list stays empty. Phone on the table lights up 'พ่อ' three times.",
+  "action": "She turns the pot to face the wall. On the calls, she watches the phone and does not move.",
+  "camera": "Slow push on her face; dead still on the ringing phone; three call-outs '1', '2', '3'.",
+  "look": "Teal goes cold blue-grey; the lamp the only warm colour.",
+  "sound": "Music drains; three phone buzzes in silence.",
+  "lines": [
+   17,
+   21
+  ],
+  "start": 64.2,
+  "end": 80.9
+ },
+ {
+  "id": 7,
+  "key": "home",
+  "title": "Going home — Ton reads aloud",
+  "th": [
+   "วันศุกร์ ฉันกลับบ้านแบบไม่บอกใคร",
+   "พ่อนั่งหลับตาอยู่ที่แคร่หน้าบ้าน",
+   "ข้างๆ คือต้น ถือโทรศัพท์ของพ่อ อ่านออกเสียงช้าๆ",
+   "\"วันนี้ฝนตกไหม หนูคิดถึงกลิ่นนาตอนฝนตก\"",
+   "พ่อลืมตาขึ้นมามองฉัน ตาพ่อขุ่นเป็นสีเทา"
+  ],
+  "en": [
+   "On Friday, I went home without telling anyone.",
+   "Dad sat on the bench out front with his eyes closed.",
+   "Beside him, Ton held Dad's phone and read out loud, slowly.",
+   "\"Is it raining today? I miss the smell of the fields in the rain.\"",
+   "Dad opened his eyes and looked at me. They were cloudy grey."
+  ],
+  "visual": "Late-afternoon village, the narrator with her suitcase at the gate. Porch: Dad eyes closed, smiling; Ton scrolling up and reading. Ton's speech bubble holds her message. Scroll bar on the phone shows a year of messages. Close on Dad's eyes opening: pale grey clouded irises behind thick glasses.",
+  "action": "Ton scrolls back to the top and starts again. Dad mouths the words with him. The narrator's suitcase slips from her hand.",
+  "camera": "Wide from the gate, slow push to the porch; call-out on the phone scroll; dead still close on Dad's eyes.",
+  "look": "Warm ochre light, long shadows; Dad's eyes in soft grey #B9B6AE.",
+  "sound": "Music out. Only cicadas and Ton's slow reading voice (implied); a suitcase thud.",
+  "lines": [
+   22,
+   26
+  ],
+  "start": 80.9,
+  "end": 99.5
+ },
+ {
+  "id": 8,
+  "key": "flip",
+  "title": "The clues flip",
+  "th": [
+   "\"ลูกมาเหรอ พ่อมองไม่ค่อยชัดแล้ว ตาเป็นต้อ มาตั้งแต่ก่อนลูกไป\"",
+   "ไม่ต้องกลับมาบ่อย เพราะพ่อกลัวฉันทิ้งงาน กลับมาดูแลพ่อ",
+   "ไม่โบกมือ เพราะพ่อมองไม่เห็นรถแล้ว",
+   "โทรตอนสองทุ่ม เพราะต้องรอต้นมาอ่านให้ฟังก่อน",
+   "ดอกไม้ไม่เคยบาน ไม่ใช่เพราะพ่อไม่อ่าน",
+   "แต่เพราะพ่อ อ่านด้วยตาตัวเองไม่ได้อีกแล้ว"
+  ],
+  "en": [
+   "\"Is that you? I can't see well anymore. Cataracts. Since before you left.\"",
+   "\"Don't come back too often\": he was afraid I'd quit my job to look after him.",
+   "No wave, because he couldn't see the bus.",
+   "Calling at eight, because he had to wait for Ton to read to him.",
+   "The flower never bloomed, not because he didn't read.",
+   "But because he couldn't read with his own eyes anymore."
+  ],
+  "visual": "Dad's soft round balloon with his line. Then the clue montage, each a card that flips from the earlier scene to its truth: the bus scene blurred as Dad would see it; Dad's hand feeling the doorframe; clock 20:00 next to Ton's school bag; Dad's pot with the rule-1 eye icon crossed by a cloud.",
+  "action": "Each card flips on the beat. Dad reaches out, finds her sleeve by touch.",
+  "camera": "Colour-block wipes between cards; the last card slow push.",
+  "look": "Warm ochre for Dad, the flipped scenes desaturated as if seen through clouded glass.",
+  "sound": "The reveal theme enters (piano and flute), gentle.",
+  "lines": [
+   27,
+   32
+  ],
+  "start": 99.5,
+  "end": 125.3
+ },
+ {
+  "id": 9,
+  "key": "echo",
+  "title": "Echo — the first bloom",
+  "th": [
+   "หลังพ่อผ่าตัดตา ฉันส่งข้อความไปคำเดียว \"รักพ่อ\"",
+   "แล้วกระถางที่เงียบมาทั้งปี ก็บานเป็นครั้งแรก"
+  ],
+  "en": [
+   "After Dad's eye surgery, I sent one message: \"Love you, Dad.\"",
+   "And the pot that had been silent all year bloomed for the first time."
+  ],
+  "visual": "A small clinic window, Dad with one eye patch, the narrator holding his hand. Cut to her desk at dawn: she sends a bubble 'รักพ่อ'. Dad's pot: the bud trembles and opens into the biggest tangerine flower of the film. Split: Dad on the porch, phone close to his face, reading by himself, smiling.",
+  "action": "The bloom opens slowly, petal by petal; she covers her mouth.",
+  "camera": "Dead still on the bud, then a slow crane up as it opens; split frame to Dad.",
+  "look": "Dawn peach light; the tangerine flower glowing.",
+  "sound": "One held note, then the bloom pop and the theme resolves.",
+  "lines": [
+   33,
+   34
+  ],
+  "start": 125.3,
+  "end": 133.9
+ },
+ {
+  "id": 10,
+  "key": "psych",
+  "title": "Summary — the psychology",
+  "th": [
+   "ในโลกจริง ไม่มีดอกไม้บอกเรา",
+   "มีแค่ความเงียบ หรืออ่านแล้วไม่ตอบ",
+   "นักจิตวิทยาเรียกสิ่งที่ฉันทำว่า อคติตีความว่าเป็นเจตนาร้าย",
+   "เวลาข้อมูลไม่ชัด สมองเรามักเติมช่องว่าง ด้วยเรื่องที่แย่ที่สุด"
+  ],
+  "en": [
+   "In real life, there are no flowers.",
+   "Just silence, or \"seen\" with no reply.",
+   "Psychologists call what I did the hostile attribution bias.",
+   "When things are unclear, our brain fills the gap with the worst story."
+  ],
+  "visual": "Classroom card: a real chat screen with 'อ่านแล้ว / Seen' and no reply. Title card 'อคติตีความว่าเป็นเจตนาร้าย / Hostile Attribution Bias'. A gap in a sentence filled by a grumpy thought cloud.",
+  "action": "A pointing glove taps the gap; the cloud swells.",
+  "camera": "Colour-block wipes; dead still 2 s on the title.",
+  "look": "Oat card, ink, one tangerine accent.",
+  "sound": "Warm summary music, brushes.",
+  "lines": [
+   35,
+   38
+  ],
+  "start": 133.9,
+  "end": 151.3
+ },
+ {
+  "id": 11,
+  "key": "tips",
+  "title": "Three things to do",
+  "th": [
+   "ครั้งหน้า ถ้ามีใครเงียบไป ลองทำสามอย่าง",
+   "หนึ่ง คิดเหตุผลอื่นอีกสามข้อ ก่อนเชื่อข้อที่แย่ที่สุด",
+   "สอง ถามตรงๆ ด้วยความเป็นห่วง ไม่ใช่คำต่อว่า",
+   "สาม อย่าเงียบใส่เขากลับ",
+   "ความเงียบของบางคน อาจเป็นความรัก ที่บอกออกมาไม่ได้"
+  ],
+  "en": [
+   "Next time someone goes quiet, try three things.",
+   "One: think of three other reasons before you believe the worst.",
+   "Two: ask directly, out of care, not blame.",
+   "Three: don't answer silence with silence.",
+   "Some people's silence may be love they can't put into words."
+  ],
+  "visual": "Three tangerine medallions stamp (same as the rules). 1: three small thought clouds (busy, phone broken, tired) beside one grumpy cloud. 2: a speech bubble with a heart. 3: two phones, one reaching out. Final frame: Dad's pot in full bloom on the desk, iris-out on the flower.",
+  "action": "Stamps on the beat; final frame dead still 3 s.",
+  "camera": "Iris per medallion, dead still, iris-out.",
+  "look": "Oat card, tangerine medallions, dawn peach final frame.",
+  "sound": "Summary music resolves; a last soft bloom pop on the iris.",
+  "lines": [
+   39,
+   43
+  ],
+  "start": 151.3,
+  "end": 171.3
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "id": 1,
+  "key": "hook",
+  "title": "Hook — the biggest label in the house",
+  "th": [
+   "ในโลกนี้ ถ้าเราเชื่ออะไรเกี่ยวกับใคร คำนั้นจะไปแปะบนหลังเขา",
+   "เป็นป้ายที่ทุกคนเห็น",
+   "ป้ายที่ใหญ่ที่สุดในบ้านผม อยู่บนหลังน้องสาว เขียนว่า ขี้ขโมย",
+   "คนที่แปะมัน คือผม"
+  ],
+  "en": [
+   "In this world, if you believe something about someone, the word sticks to their back,",
+   "as a label everyone can see.",
+   "The biggest label in my house is on my little sister's back. It says THIEF.",
+   "And I'm the one who stuck it there."
+  ],
+  "visual": "Mint-green street plane. People walk past with paper labels on their backs: ขี้เกียจ / LAZY, เก่ง / SMART, ใจดี / KIND. Inside a house: a girl of 13 walks away from camera with a label as big as her whole back: ขี้ขโมย / THIEF. Reverse: her brother (16) at the doorway, a roll of tape in his hand.",
+  "action": "Labels flutter on twos. The sister's shoulders are hunched. The brother looks down at the tape.",
+  "camera": "Lateral slide along the street; cut inside; slow push on the big label; snap to the brother's hand.",
+  "look": "Mint #8FC1A9 street, cream labels with ink lettering, lemon-yellow #F2C94C tape (the film's constant colour).",
+  "sound": "Light swing on brushes; tape-rip sound on 'คนที่แปะมัน'; music stops on 'คือผม'.",
+  "lines": [
+   0,
+   3
+  ],
+  "start": 0.4,
+  "end": 15.7
+ },
+ {
+  "id": 2,
+  "key": "rules",
+  "title": "The three rules",
+  "th": [
+   "กฎมีสามข้อ",
+   "หนึ่ง ป้ายจะโผล่ทันทีที่เราเชื่อ ไม่ต้องพูดสักคำ",
+   "สอง เจอเรื่องที่เข้ากับป้าย มันจะใหญ่ขึ้น",
+   "แต่เรื่องที่ไม่เข้า ไม่เคยทำให้มันเล็กลง",
+   "สาม ป้ายจะหลุด ต่อเมื่อคนแปะ ไปถามเจ้าตัวตรงๆ"
+  ],
+  "en": [
+   "There are three rules.",
+   "One: a label appears the moment you believe it. No words needed.",
+   "Two: things that fit make it grow.",
+   "Things that don't fit never make it smaller.",
+   "Three: it only falls off when the one who stuck it asks them directly."
+  ],
+  "visual": "Oat card 'กฎ 3 ข้อ / THREE RULES', lemon medallions stamp. 1: a thought bubble turns into a label that flies onto a back. 2: a balance — a 'fits' coin drops and the label grows; a 'doesn't fit' coin bounces off. 3: one figure taps another's shoulder with a speech bubble '?', the label peels off.",
+  "action": "Stamps; icons animate on twos.",
+  "camera": "Iris through each medallion.",
+  "look": "Oat card, ink, lemon medallions.",
+  "sound": "Stamp thumps; a coin clink for 'fits', a dull bounce for 'doesn't fit'.",
+  "lines": [
+   4,
+   8
+  ],
+  "start": 15.7,
+  "end": 33.9
+ },
+ {
+  "id": 3,
+  "key": "watch",
+  "title": "Grandpa's watch",
+  "th": [
+   "ก่อนปู่เสีย ปู่ให้นาฬิกาพกเรือนเก่าไว้กับผม",
+   "มันหยุดเดินตั้งแต่วันงานศพ",
+   "น้องมิ้นชอบมันมาก ชอบเอาไปแนบหู ฟังเสียงติ๊กๆ",
+   "แล้ววันหนึ่ง นาฬิกาก็หายไป"
+  ],
+  "en": [
+   "Before Grandpa died, he gave me his old pocket watch.",
+   "It stopped the day of his funeral.",
+   "My sister Mint loved it. She'd hold it to her ear to hear it tick.",
+   "Then one day, it was gone."
+  ],
+  "visual": "Flashback in sepia-lemon: Grandpa in a cardigan, little Mint (7) with the brass watch to her ear, eyes closed. Present: the bedside shelf, the stopped watch at 3:15. Next shot: the same shelf, an empty dust circle.",
+  "action": "Little Mint giggles at each tick. The brother picks up the stopped watch and turns it over. Morning: his hand reaches for it and finds nothing.",
+  "camera": "Iris into the flashback; call-out on the watch face 3:15; dead still on the empty circle.",
+  "look": "Brass #C9A34A watch, sepia flashback, cool grey morning.",
+  "sound": "Soft ticking in the flashback that stops dead on the cut to present.",
+  "lines": [
+   9,
+   12
+  ],
+  "start": 33.9,
+  "end": 48.0
+ },
+ {
+  "id": 4,
+  "key": "label",
+  "title": "The label appears",
+  "th": [
+   "คนเดียวที่เข้าห้องผม คือมิ้น",
+   "เช้านั้น ป้ายเล็กๆ ก็โผล่บนหลังน้อง"
+  ],
+  "en": [
+   "The only one who came into my room was Mint.",
+   "That morning, a small label appeared on her back."
+  ],
+  "visual": "Breakfast table, kitchen in mint and cream. Mint (13, two short pigtails, school uniform, yellow hair clips) eats rice soup. The brother stares at her. A small label slides onto her back from his direction.",
+  "action": "Mint doesn't notice; she offers him the soy sauce. He doesn't take it.",
+  "camera": "Two-shot across the table; call-out as the label lands.",
+  "look": "Mint kitchen, warm morning light.",
+  "sound": "Spoon clinks; a soft paper 'slap' as the label lands.",
+  "lines": [
+   13,
+   14
+  ],
+  "start": 48.0,
+  "end": 54.4
+ },
+ {
+  "id": 5,
+  "key": "evidence",
+  "title": "Misdirection — evidence everywhere",
+  "th": [
+   "หลังจากนั้น ผมเห็นแต่หลักฐาน",
+   "มิ้นกลับบ้านมืดทุกวัน บอกว่าไปห้องสมุด",
+   "แต่ห้องสมุดปิดห้าโมง ป้ายใหญ่ขึ้น",
+   "กระปุกออมสินของน้องว่าง น้องซ่อนกล่องเล็กๆ ไว้",
+   "ปลายนิ้วมีรอยดำเหมือนน้ำมัน ป้ายใหญ่ขึ้นอีก",
+   "ส่วนวันที่น้องแบ่งขนมให้ผม ป้ายไม่เล็กลงเลย"
+  ],
+  "en": [
+   "After that, all I saw was evidence.",
+   "Mint came home after dark every day. She said she was at the library.",
+   "But the library closes at five. The label grew.",
+   "Her piggy bank was empty. She hid a little box.",
+   "Her fingertips had black marks, like oil. It grew again.",
+   "The days she shared her snacks with me, it didn't shrink at all."
+  ],
+  "visual": "A held detective board: each clue pops in as a card — the front door at night with a clock 18:30, a sign 'ห้องสมุด ปิด 17:00 / LIBRARY CLOSES 5 PM'; an empty pink pig bank; a small kraft box in her bag; her black fingertips under the tap. With each card the label on her back grows. Counter-cards (a shared snack, Mint waiting at the table) bounce off and fall.",
+  "action": "Label grows in jumps on the beat; counter-cards bounce off the board.",
+  "camera": "Push in a little on each clue; tilt to the label growing.",
+  "look": "Mint and cream, lemon label tape, clue cards on oat.",
+  "sound": "A pin-tap for each clue; a dull bounce for the counter-cards.",
+  "lines": [
+   15,
+   20
+  ],
+  "start": 54.4,
+  "end": 77.3
+ },
+ {
+  "id": 6,
+  "key": "weight",
+  "title": "What a label costs",
+  "th": [
+   "จนป้ายใหญ่เต็มหลัง แม่เริ่มล็อกตู้ เพื่อนน้องเลิกมาบ้าน",
+   "มิ้นเริ่มเดินหลังค่อม เหมือนแบกอะไรหนักๆ"
+  ],
+  "en": [
+   "Until it covered her whole back. Mom started locking the cupboard. Her friends stopped coming.",
+   "Mint began to walk hunched, like she was carrying something heavy."
+  ],
+  "visual": "Mint walking down the mint street with a label bigger than her body, people turning. Mom's hand turning a key in a cupboard. A doorbell nobody rings. Mint, smaller, bent under the label.",
+  "action": "Mint grips her bag straps; her pigtails droop.",
+  "camera": "Lateral slide with her walking; dead still on the bent figure.",
+  "look": "The mint street goes grey-green; the label stays bright cream.",
+  "sound": "Music thins; footsteps only.",
+  "lines": [
+   21,
+   22
+  ],
+  "start": 77.3,
+  "end": 86.3
+ },
+ {
+  "id": 7,
+  "key": "ask",
+  "title": "The birthday — he asks",
+  "th": [
+   "วันเกิดผม มิ้นยื่นกล่องใบนั้นให้",
+   "ผมถามน้องตรงๆ เป็นครั้งแรก \"เอานาฬิกาปู่ไปใช่ไหม\"",
+   "น้องพยักหน้า แล้วเปิดกล่อง",
+   "ข้างในคือนาฬิกาของปู่ ขัดจนเงา และมันกำลังเดิน",
+   "ติ๊ก ติ๊ก ติ๊ก"
+  ],
+  "en": [
+   "On my birthday, Mint held out that little box.",
+   "For the first time, I asked her straight: \"You took Grandpa's watch, didn't you?\"",
+   "She nodded, and opened the box.",
+   "Inside was Grandpa's watch, polished bright. And it was ticking.",
+   "Tick. Tick. Tick."
+  ],
+  "visual": "Living room with a small cake and one candle. Mint holds out the kraft box with both hands. The brother's jagged balloon with his question. She opens the lid: the brass watch shining, second hand moving.",
+  "action": "Mint nods without looking up. The lid opens slowly. The second hand moves.",
+  "camera": "Two-shot; snap to close on the box; dead still on the watch as it ticks.",
+  "look": "Warm lamp light, brass glowing.",
+  "sound": "Music cuts out before the lid opens. Three real ticks in silence.",
+  "lines": [
+   23,
+   27
+  ],
+  "start": 86.3,
+  "end": 102.9
+ },
+ {
+  "id": 8,
+  "key": "flip",
+  "title": "The clues flip",
+  "th": [
+   "น้องเอามันไปร้านซ่อมที่ตลาด แต่เงินในกระปุกไม่พอ",
+   "ลุงเจ้าของร้านเลยให้น้องกวาดร้าน เช็ดน้ำมันทุกเย็น จนครบค่าซ่อม",
+   "กลับมืด เพราะทำงาน กระปุกว่าง เพราะจ่ายค่าซ่อม",
+   "นิ้วดำ เพราะน้ำมันนาฬิกา",
+   "\"มิ้นอยากให้พี่ได้ยินเสียงปู่อีกครั้ง\""
+  ],
+  "en": [
+   "She'd taken it to the repair shop at the market, but her savings weren't enough.",
+   "So the owner let her sweep and wipe oil every evening until it was paid off.",
+   "Home late, from work. An empty bank, from paying.",
+   "Black fingers, from watch oil.",
+   "\"I wanted you to hear Grandpa again.\""
+  ],
+  "visual": "Iris through the watch face into the repair shop: a tiny market stall full of clocks; Mint sweeping, wiping oil with a rag, the old repairman with a loupe. Then the detective board again: each clue card flips over to its true side (clock 18:30 → Mint sweeping; empty pig → coins on the repair counter; black fingertips → oil rag). Back to the living room: Mint's soft balloon with her line.",
+  "action": "Cards flip on the beat. Mint finally looks up, eyes wet.",
+  "camera": "Iris in; colour-block wipes per card; close on Mint.",
+  "look": "Lemon and brass in the shop, warm; the board in oat.",
+  "sound": "Reveal theme on piano, a clock-shop of soft ticks underneath.",
+  "lines": [
+   28,
+   32
+  ],
+  "start": 102.9,
+  "end": 123.9
+ },
+ {
+  "id": 9,
+  "key": "echo",
+  "title": "Echo — the new label",
+  "th": [
+   "ป้ายบนหลังน้องหลุดลงพื้น ตอนที่ผมถาม",
+   "สามอาทิตย์ หลุดด้วยประโยคเดียว",
+   "คืนนั้น ผมแปะป้ายใหม่บนหลังน้องเอง เขียนว่า น้องที่ดีที่สุด"
+  ],
+  "en": [
+   "The label fell off the moment I asked.",
+   "Three weeks, gone with one question.",
+   "That night, I stuck a new label on her back myself. It says: BEST SISTER."
+  ],
+  "visual": "The big THIEF label drifts down to the floor like a leaf. Mint straightens up. Night: Mint asleep at her desk; a small lemon-taped label floats onto her back: น้องที่ดีที่สุด / BEST SISTER. The watch ticking on the brother's bedside.",
+  "action": "The label falls slowly, rocking. The brother gently puts a blanket on her.",
+  "camera": "Tilt down with the falling label; dead still on the new label.",
+  "look": "Night blue with lamp warmth; the new label in lemon.",
+  "sound": "Theme resolves; one soft tick at the end.",
+  "lines": [
+   33,
+   35
+  ],
+  "start": 123.9,
+  "end": 136.0
+ },
+ {
+  "id": 10,
+  "key": "psych",
+  "title": "Summary — the psychology",
+  "th": [
+   "ในโลกจริง ป้ายพวกนี้มองไม่เห็น แต่มันอยู่ในหัวเรา",
+   "นักจิตวิทยาเรียกมันว่า อคติยืนยันความเชื่อ",
+   "พอเราเชื่ออะไรแล้ว สมองจะหาแต่หลักฐานที่เข้ากับมัน",
+   "และมองข้ามสิ่งที่ค้าน"
+  ],
+  "en": [
+   "In real life these labels are invisible, but they live in our heads.",
+   "Psychologists call it confirmation bias.",
+   "Once we believe something, our brain looks for evidence that fits,",
+   "and overlooks what doesn't."
+  ],
+  "visual": "Classroom card: a head in profile with a label inside it. Title card 'อคติยืนยันความเชื่อ / Confirmation Bias'. A magnifying glass that only lights up the 'fits' cards while 'doesn't fit' cards sit in shadow.",
+  "action": "The glass sweeps; only matching cards glow.",
+  "camera": "Colour-block wipes; dead still 2 s on the title.",
+  "look": "Oat card, ink, lemon accent.",
+  "sound": "Warm summary music.",
+  "lines": [
+   36,
+   39
+  ],
+  "start": 136.0,
+  "end": 152.0
+ },
+ {
+  "id": 11,
+  "key": "tips",
+  "title": "Three things to do",
+  "th": [
+   "ครั้งหน้า ถ้าแน่ใจว่าใครเป็นคนแบบไหน ลองทำสามอย่าง",
+   "หนึ่ง ถามตัวเองว่า มีอะไรบอกว่าเราอาจคิดผิด",
+   "สอง แยกสิ่งที่เห็นจริง ออกจากสิ่งที่เดาเอง",
+   "สาม ถามเจ้าตัวตรงๆ ด้วยความอยากรู้ ไม่ใช่ตัดสินไปแล้ว",
+   "ป้ายที่เราแปะให้ใคร เขาต้องแบกไว้ โดยไม่รู้ว่ามันมาจากเรา"
+  ],
+  "en": [
+   "Next time you're sure about someone, try three things.",
+   "One: ask what tells you that you might be wrong.",
+   "Two: separate what you saw from what you guessed.",
+   "Three: ask them directly, wanting to know, not having decided.",
+   "The labels we stick on others, they carry, never knowing they came from us."
+  ],
+  "visual": "Three lemon medallions stamp (same as the rules). 1: the 'doesn't fit' cards lit up. 2: a split card 'เห็นจริง / SAW' vs 'เดาเอง / GUESSED'. 3: a shoulder tap with a '?'. Final frame: Mint from behind, no label, walking upright down the mint street, the brother beside her; iris-out on her back.",
+  "action": "Stamps on the beat; final frame dead still 3 s.",
+  "camera": "Iris per medallion, dead still, iris-out.",
+  "look": "Oat card, lemon medallions, the mint street restored to full colour.",
+  "sound": "Summary music resolves; one last tick on the iris.",
+  "lines": [
+   40,
+   44
+  ],
+  "start": 152.0,
+  "end": 175.0
+ }
+]

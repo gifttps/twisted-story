@@ -1,0 +1,13 @@
+CREDITS — third-party material in "ป้ายบนหลังน้อง / The Label on Her Back"
+
+Narration: the user's own recording, made in Google AI Studio (Gemini TTS) from the script block in director.md and supplied by the user.
+Music (Pixabay Content License, not Content ID registered, checked 2026-12-04):
+  - "Midnight Tiptoe" by vitmatnotes — https://pixabay.com/music/cartoons-midnight-tiptoe-532222/
+  - "Tender" by electroanimals — https://pixabay.com/music/drama-scene-tender-591281/
+  - "Ukulele By The Beach" by ermirk — https://pixabay.com/music/acoustic-group-ukulele-by-the-beach-376265/
+Fonts: Mitr (Cadson Demak), Jost (Owen Earl), Alfa Slab One (JM Solé) — SIL Open Font License 1.1 (OFL-*.txt in fonts/).
+Render, sampler, foley and mux tools: Lemo-Opuscar core (MIT) — github.com/lemomo-ai/lemo-opuscar. No 3D engine used.
+Line timing: faster-whisper (MIT) with the Whisper 'small' model (MIT).
+Sampled instrument (chimes): Versilian Community Sample Library (CC0), via the Lemo-Opuscar sampler.
+All characters, sets, props and the sound effects were drawn or synthesized in code for this film; no stock footage, images or generated images.
+The psychology concept (confirmation bias) is general knowledge; the story and characters are fiction.

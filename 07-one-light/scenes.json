@@ -1,0 +1,304 @@
+[
+ {
+  "id": 1,
+  "key": "hook",
+  "title": "Hook — a thousand lights, or one?",
+  "th": [
+   "ในโลกนี้ ทุกสายตาที่มองเรา จะทิ้งจุดแสงเล็กๆ ไว้บนตัวเรา",
+   "หลังวันที่ฉันร้องเพลงเสียงหลงกลางหอประชุม",
+   "ฉันรู้สึกเหมือนมีเป็นพันจุด ร้อนไปทั้งตัว",
+   "แต่น้องชายฉันนับได้ แค่จุดเดียว"
+  ],
+  "en": [
+   "In this world, every look someone gives you leaves a little dot of light on you.",
+   "After my voice cracked in front of the whole school,",
+   "I felt like I had a thousand. Burning all over.",
+   "But my little brother counted just one."
+  ],
+  "visual": "Night-blue school corridor plane. Students walk by; where they glance at each other, small warm-white dots land on sleeves and shoulders. The narrator (15) in a hoodie, hood up, glowing hot red-orange at the edges as if covered in dots. Hard cut: her little brother (7) pointing one finger: '1'.",
+  "action": "Dots land with a twinkle on twos. The narrator pulls the hood tighter. The brother's finger goes up.",
+  "camera": "Lateral slide down the corridor; push on the narrator; snap cut to the brother's finger.",
+  "look": "Night blue #2F3B66 plane, warm white #FFF1C9 dots (the film's one constant), heat as a red-orange #E8663A halo.",
+  "sound": "Muted trumpet and brushes; a tiny chime per dot; silence on 'แค่จุดเดียว' and one clear chime.",
+  "lines": [
+   0,
+   3
+  ],
+  "start": 0.4,
+  "end": 16.9
+ },
+ {
+  "id": 2,
+  "key": "rules",
+  "title": "The three rules",
+  "th": [
+   "กฎมีสามข้อ",
+   "หนึ่ง ใครมองเราอย่างตั้งใจ จะมีจุดแสงติดตัวเรา จนพระอาทิตย์ตก",
+   "สอง เราเห็นจุดบนตัวคนอื่น แต่ไม่เห็นของตัวเอง",
+   "สาม จุดแสงอุ่นๆ ยิ่งมีมาก ก็ยิ่งร้อน"
+  ],
+  "en": [
+   "There are three rules.",
+   "One: when someone really looks at you, a dot sticks to you until sunset.",
+   "Two: you can see other people's dots, never your own.",
+   "Three: dots are warm. The more you have, the hotter you feel."
+  ],
+  "visual": "Oat card 'กฎ 3 ข้อ / THREE RULES', star-white medallions stamp. 1: an eye beams a dot onto a figure; a sunset wipes it away. 2: a figure at a mirror: the reflection shows no dots while a friend beside her is dotted. 3: a thermometer rising as dots pile on.",
+  "action": "Stamps; icons animate on twos.",
+  "camera": "Iris through each medallion.",
+  "look": "Oat card, ink, warm-white medallions with a gold rim.",
+  "sound": "Stamp thumps; a soft rising whistle for the thermometer.",
+  "lines": [
+   4,
+   7
+  ],
+  "start": 16.9,
+  "end": 31.7
+ },
+ {
+  "id": 3,
+  "key": "ploy",
+  "title": "Ploy, always behind me",
+  "th": [
+   "พลอยเป็นเพื่อนสนิทฉัน ตั้งแต่อนุบาล",
+   "เงียบ ตัวเล็ก ชอบนั่งโต๊ะหลังฉันเสมอ",
+   "บนตัวพลอยแทบไม่มีจุดแสง เพราะไม่ค่อยมีใครมอง",
+   "ส่วนฉันเป็นนักร้องนำวงโรงเรียน ตัวอุ่นทุกวัน และฉันชอบมัน"
+  ],
+  "en": [
+   "Ploy has been my best friend since kindergarten.",
+   "Quiet, small, always at the desk behind mine.",
+   "Ploy hardly ever has dots, because hardly anyone looks at her.",
+   "Me, I'm the band's lead singer. Warm every day, and I love it."
+  ],
+  "visual": "Classroom in sky blue: two desks, the narrator in front with a guitar sticker on her bag, sprinkled with dots; Ploy behind her (small, glasses, a long plait, oversized cardigan), no dots at all. Flash: the narrator on a small stage with a mic, covered in dots, smiling.",
+  "action": "Ploy watches the back of the narrator's head and smiles to herself. The narrator laughs with others, back to Ploy.",
+  "camera": "Two-shot from the side; call-out on Ploy's dotless sleeve; quick iris to the stage.",
+  "look": "Sky blue #9EC7E0 classroom, warm-white dots, Ploy in dusty lilac #B7A6C9.",
+  "sound": "Band riff snippet on the stage flash.",
+  "lines": [
+   8,
+   11
+  ],
+  "start": 31.7,
+  "end": 48.3
+ },
+ {
+  "id": 4,
+  "key": "crack",
+  "title": "The crack",
+  "th": [
+   "จนวันงานโรงเรียน ท่อนสูงท่อนเดียว เสียงฉันแตก ไมค์หอน",
+   "มีคนหัวเราะ",
+   "ตัวฉันร้อนวูบ ร้อนไปทั้งวัน",
+   "ฉันมั่นใจว่า ทั้งโรงเรียนจ้องฉันอยู่"
+  ],
+  "en": [
+   "Then, on school day, one high note. My voice cracked. The mic screeched.",
+   "Someone laughed.",
+   "I burned all over, all day.",
+   "I was sure the whole school was staring at me."
+  ],
+  "visual": "Big hall in deep blue, rows of round heads, a spotlight cone on the narrator. On the high note: a jagged crack line across the frame, a mic feedback zigzag. One small 'ฮ่า' balloon from the crowd. The narrator's red-orange heat halo explodes outward; in her imagination every head in the hall turns to her, hundreds of eyes.",
+  "action": "Her mouth freezes open; her hands clutch the mic stand. Imagined eyes pop open row by row.",
+  "camera": "Wide on the hall; snap close on her face; crash zoom out to the imagined staring hall.",
+  "look": "Deep blue hall, cream spotlight, heat red-orange flooding the frame.",
+  "sound": "Music stops dead on the crack; a feedback squeal; one small laugh; then a hot rushing hum.",
+  "lines": [
+   12,
+   15
+  ],
+  "start": 48.3,
+  "end": 61.3
+ },
+ {
+  "id": 5,
+  "key": "hide",
+  "title": "Misdirection — hiding, and Ploy behind",
+  "th": [
+   "หลังจากนั้น ฉันใส่ฮู้ดคลุมหัว เดินก้มหน้า ลาออกจากวง",
+   "พลอยบอกซ้ำๆ ว่า \"ไม่มีใครมองแกหรอก จริงๆ นะ\"",
+   "ฉันคิดว่าพลอยโกหก และอายที่ต้องเดินกับฉัน",
+   "เพราะพลอยไม่เคยเดินข้างฉัน ชอบเดินตามหลังตลอด"
+  ],
+  "en": [
+   "After that I wore my hood up, kept my head down, and quit the band.",
+   "Ploy kept saying, \"Nobody's looking at you. Really.\"",
+   "I thought she was lying, and ashamed to be seen with me.",
+   "She never walked beside me. Always behind."
+  ],
+  "visual": "Montage held on the corridor: the narrator in the hood, head down; a guitar case left by the band-room door; eating alone on a stairwell. Ploy two steps behind her in every shot. Ploy's small round balloon with her line. The narrator's thought cloud: Ploy turning away, hand over face.",
+  "action": "The narrator glances back; Ploy stops and smiles; the narrator turns away hurt.",
+  "camera": "Lateral tracking walk; over-the-shoulder looking back at Ploy; dead still on the thought cloud.",
+  "look": "Cold blue-grey corridor; the narrator's halo dull orange; Ploy in lilac.",
+  "sound": "Thin lonely trumpet; footsteps doubled (hers and Ploy's).",
+  "lines": [
+   16,
+   19
+  ],
+  "start": 61.3,
+  "end": 78.3
+ },
+ {
+  "id": 6,
+  "key": "count",
+  "title": "The count — just one",
+  "th": [
+   "เย็นหนึ่ง ฉันให้น้องภูมิ ช่วยนับจุดแสงบนตัว",
+   "น้องเดินวนสองรอบ แล้วบอกว่า \"พี่มีจุดเดียว อยู่ที่หลัง\"",
+   "ความร้อนทั้งเดือน ไม่ใช่สายตาใครเลย มันคือความอายของฉันเอง"
+  ],
+  "en": [
+   "One evening I asked my little brother Phum to count my dots.",
+   "He walked around me twice and said, \"You've got one. On your back.\"",
+   "A month of heat wasn't anyone's eyes. It was my own embarrassment."
+  ],
+  "visual": "Home at sunset, peach light. Phum (7, round head, missing front tooth, dinosaur T-shirt) circles her with a finger counting. Close on the narrator's back: one warm dot between her shoulder blades. Then the red-orange halo around her fades to nothing.",
+  "action": "Phum walks round twice, frowning hard, then shows one finger. The narrator slowly lowers her hood.",
+  "camera": "Circle around her with Phum; call-out on the single dot; dead still as the halo fades.",
+  "look": "Peach #F2B98F sunset, warm-white dot, the halo dissolving.",
+  "sound": "Music out; Phum's footsteps; one clear chime on 'จุดเดียว'.",
+  "lines": [
+   20,
+   22
+  ],
+  "start": 78.3,
+  "end": 92.7
+ },
+ {
+  "id": 7,
+  "key": "canteen",
+  "title": "Everyone under their own spotlight",
+  "th": [
+   "วันรุ่งขึ้น ฉันมองไปรอบๆ โรงอาหาร",
+   "ทุกคนก้มหน้า กังวลเรื่องของตัวเอง",
+   "ไม่มีใครจำเรื่องเสียงแตกของฉันได้ ยกเว้นคนเดียว"
+  ],
+  "en": [
+   "The next day, I looked around the canteen.",
+   "Everyone had their head down, worrying about their own things.",
+   "No one remembered my voice cracking. Except one person."
+  ],
+  "visual": "Canteen in mustard and blue: every student sits under their own small spotlight cone with a worry icon above (a pimple, a test paper with D, a speech bubble with a crack). Nobody looks up. The narrator, hood down, looks around. The camera finds Ploy at the end of the row, looking only at her.",
+  "action": "Students poke at food, absorbed. Ploy gives a small wave.",
+  "camera": "Slow lateral slide along the tables; stop on Ploy.",
+  "look": "Each student lit in their own cone; the room around dim.",
+  "sound": "Canteen murmur, cutlery; music gently returns on 'ยกเว้นคนเดียว'.",
+  "lines": [
+   23,
+   25
+  ],
+  "start": 92.7,
+  "end": 103.8
+ },
+ {
+  "id": 8,
+  "key": "flip",
+  "title": "The flip — one dot, from behind",
+  "th": [
+   "จุดเดียวบนหลังฉัน มาจากคนที่เดินตามหลังฉันทุกวัน",
+   "พลอยไม่ได้อาย พลอยแค่คอยดูว่าฉันจะไหวไหม มาตลอดเดือน",
+   "แล้วฉันก็เพิ่งเห็นว่า บนตัวพลอย ไม่มีจุดแสงเลย",
+   "สิบปีที่เป็นเพื่อนกัน ฉันไม่เคยมองพลอยจริงๆ เลย"
+  ],
+  "en": [
+   "The one dot on my back came from the person who walked behind me every day.",
+   "Ploy wasn't ashamed. She was watching to see if I was okay. All month.",
+   "And only then did I see Ploy didn't have a single dot.",
+   "Ten years of friendship, and I had never really looked at her."
+  ],
+  "visual": "Flip cards replaying the walking montage from Ploy's side: in every shot a thin warm beam runs from Ploy's eyes to the narrator's back. Then Ploy alone: lilac, dotless, smiling shyly.",
+  "action": "Cards flip on the beat; the beam lights up in each.",
+  "camera": "Colour-block wipes; slow push on dotless Ploy.",
+  "look": "Lilac and warm white; the beams gold.",
+  "sound": "Reveal theme (piano, flute).",
+  "lines": [
+   26,
+   29
+  ],
+  "start": 103.8,
+  "end": 122.1
+ },
+ {
+  "id": 9,
+  "key": "echo",
+  "title": "Echo — her first dot from me",
+  "th": [
+   "วันนั้น ฉันหันไปมองพลอย นานๆ",
+   "และเป็นครั้งแรก ที่มีจุดแสงบนตัวพลอย ที่มาจากฉัน"
+  ],
+  "en": [
+   "That day, I turned and looked at Ploy. For a long time.",
+   "And for the first time, there was a dot on Ploy that came from me."
+  ],
+  "visual": "The two girls side by side on the stairs. The narrator turns and looks; a warm dot travels from her eyes and lands on Ploy's cheek, glowing. Ploy touches it, surprised.",
+  "action": "Ploy laughs; the narrator laughs too, for the first time in the film.",
+  "camera": "Two-shot, slow push; dead still on the dot.",
+  "look": "Golden afternoon light.",
+  "sound": "One chime as the dot lands; theme resolves.",
+  "lines": [
+   30,
+   31
+  ],
+  "start": 122.1,
+  "end": 129.5
+ },
+ {
+  "id": 10,
+  "key": "psych",
+  "title": "Summary — the psychology",
+  "th": [
+   "ในโลกจริง เราไม่เห็นจุดแสง แต่เรารู้สึกถึงมันตลอด",
+   "นักจิตวิทยาเรียกมันว่า ปรากฏการณ์สปอตไลต์",
+   "เราคิดว่าคนอื่นสังเกตความพลาดของเรา มากกว่าที่เป็นจริง",
+   "เพราะทุกคนต่างก็อยู่ใต้สปอตไลต์ของตัวเอง"
+  ],
+  "en": [
+   "In real life we can't see the dots, but we feel them all the time.",
+   "Psychologists call it the spotlight effect.",
+   "We think others notice our mistakes far more than they really do,",
+   "because everyone is under their own spotlight."
+  ],
+  "visual": "Classroom card: one figure under a huge imagined spotlight vs a crowd each under their own small one. Title card 'ปรากฏการณ์สปอตไลต์ / The Spotlight Effect'.",
+  "action": "The huge spotlight shrinks to the size of everyone else's.",
+  "camera": "Colour-block wipes; dead still 2 s on the title.",
+  "look": "Oat card, ink, warm-white accent.",
+  "sound": "Warm summary music.",
+  "lines": [
+   32,
+   35
+  ],
+  "start": 129.5,
+  "end": 147.3
+ },
+ {
+  "id": 11,
+  "key": "tips",
+  "title": "Three things to do",
+  "th": [
+   "ครั้งหน้า ถ้าพลาดต่อหน้าคนอื่น ลองทำสามอย่าง",
+   "หนึ่ง เตือนตัวเองว่า ความร้อนนั้นคือความอายของเรา ไม่ใช่สายตาทุกคน",
+   "สอง อย่าซ้ำเติมความพลาดของใคร",
+   "สาม มองหาคนที่อยู่ข้างเรา ในวันที่แย่ที่สุด แล้วมองเขากลับบ้าง",
+   "คนที่มองเราจริงๆ มีน้อยกว่าที่คิด แต่สำคัญกว่าที่คิดเสมอ"
+  ],
+  "en": [
+   "Next time you slip up in front of others, try three things.",
+   "One: remind yourself the heat is your embarrassment, not everyone's eyes.",
+   "Two: don't pile on anyone else's mistake.",
+   "Three: find who stays by you on your worst day, and look back at them.",
+   "The people really looking at us are fewer than we think, and always matter more."
+  ],
+  "visual": "Three warm-white medallions stamp (same as the rules). 1: a thermometer with a heart, cooling. 2: two figures, one offers a hand instead of a 'ฮ่า' balloon. 3: two figures looking at each other, dots travelling both ways. Final frame: the narrator back on stage with her guitar, Ploy in the front row, one dot each way; iris-out on Ploy's dot.",
+  "action": "Stamps on the beat; final frame dead still 3 s.",
+  "camera": "Iris per medallion, dead still, iris-out.",
+  "look": "Oat card, warm-white medallions, warm stage light final.",
+  "sound": "Summary music resolves; a last chime on the iris.",
+  "lines": [
+   36,
+   40
+  ],
+  "start": 147.3,
+  "end": 171.3
+ }
+]

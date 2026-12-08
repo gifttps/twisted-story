@@ -1,0 +1,99 @@
+== aligning the film to narration.wav
+   (ALIGN=0: keeping lines.json)
+story lines 44
+sampler: ..\Desktop\Skills\twist-stories\05-unread-flowers\mix.py plays no sampled instrument
+✓ no sample library needed
+events 90 dur 188.71 → C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\events.json
+mix ok 188.71 s  music gain 0.124
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  6s
+w1 60/240  6s
+w1 120/240  12s
+w0 120/240  12s
+w1 180/240  16s
+w0 180/240  17s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part0.mp4 480 frames 25s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  5s
+w1 60/240  8s
+w0 120/240  10s
+w1 120/240  15s
+w0 180/240  15s
+w1 180/240  22s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part1.mp4 480 frames 29s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  7s
+w1 60/240  7s
+w0 120/240  14s
+w1 120/240  14s
+w0 180/240  20s
+w1 180/240  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part2.mp4 480 frames 28s
+w0 0/240  1s
+w1 0/240  1s
+w1 60/240  7s
+w0 60/240  7s
+w1 120/240  13s
+w0 120/240  15s
+w1 180/240  19s
+w0 180/240  22s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part3.mp4 480 frames 30s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  7s
+w1 60/240  7s
+w0 120/240  12s
+w1 120/240  13s
+w0 180/240  18s
+w1 180/240  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part4.mp4 480 frames 28s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  6s
+w0 60/240  8s
+w1 120/240  10s
+w0 120/240  14s
+w1 180/240  15s
+w0 180/240  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part5.mp4 480 frames 26s
+w0 0/240  1s
+w1 0/240  1s
+w1 60/240  6s
+w0 60/240  6s
+w1 120/240  11s
+w0 120/240  12s
+w1 180/240  17s
+w0 180/240  18s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part6.mp4 480 frames 24s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  5s
+w0 60/240  6s
+w1 120/240  10s
+w0 120/240  13s
+w1 180/240  15s
+w0 180/240  18s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part7.mp4 480 frames 22s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  5s
+w1 60/240  5s
+w0 120/240  9s
+w1 120/240  9s
+w0 180/240  13s
+w1 180/240  14s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part8.mp4 480 frames 19s
+w1 0/104  1s
+w0 0/105  1s
+w1 60/104  6s
+w0 60/105  6s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\05-unread-flowers\out\part9.mp4 209 frames 13s
+/c/Users/Administrator/Desktop/Skills/twist-stories/05-unread-flowers/unread-flowers.mp4
+    I:         -14.1 LUFS
+    LRA:         4.1 LU
+    Peak:       -1.5 dBFS
+subtitles: 44 cues x 3 files
+done: /c/Users/Administrator/Desktop/Skills/twist-stories/05-unread-flowers/unread-flowers.mp4

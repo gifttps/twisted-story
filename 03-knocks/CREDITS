@@ -1,0 +1,11 @@
+CREDITS — third-party material in this film
+
+Narration: the user's own recording, generated in Google AI Studio (Gemini TTS, voice "Bodi") and supplied by the user.
+Fonts: Prompt (Cadson Demak) and Mali (Cadson Demak), SIL Open Font License 1.1 — https://github.com/google/fonts (OFL-*.txt in fonts/).
+3D engine: three.js (MIT License) — https://threejs.org
+Render, sampler, foley and mux tools: Lemo-Opuscar core (github.com/lemomo-ai/lemo-opuscar); post-processing from core/three/post.js.
+Line timing: faster-whisper (MIT) with the Whisper 'small' model (MIT).
+
+Sampled instruments:
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+All characters, sets, textures, the score and the sound effects were made in code for this film; no stock footage, images or generated images.

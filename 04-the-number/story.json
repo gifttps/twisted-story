@@ -1,0 +1,262 @@
+[
+ {
+  "th": "ในเมืองนี้ ทุกคนมีตัวเลขลอยอยู่เหนือหัว",
+  "en": "In this town, everyone has a number floating above their head.",
+  "scene": 1
+ },
+ {
+  "th": "มันบอกว่าวันนี้ เขาเหลือแรงใจอยู่เท่าไหร่",
+  "en": "It tells you how much heart they have left today.",
+  "scene": 1
+ },
+ {
+  "th": "และลูกค้าที่หยาบคายที่สุดของผม มีเลขแค่สาม ตั้งแต่เจ็ดโมงเช้า",
+  "en": "And my rudest customer had only three. At seven in the morning.",
+  "scene": 1
+ },
+ {
+  "th": "กฎของเมืองนี้มีสี่ข้อ",
+  "en": "The town has four rules.",
+  "scene": 2
+ },
+ {
+  "th": "หนึ่ง เลขของทุกคนจะเต็มร้อย ทุกครั้งที่ตื่นนอน",
+  "en": "One: everyone's number is full, a hundred, every time they wake up.",
+  "scene": 2
+ },
+ {
+  "th": "สอง คำพูดร้ายหนึ่งประโยค ลบเลขคนฟังสิบแต้ม",
+  "en": "Two: one unkind sentence takes ten points from the listener.",
+  "scene": 2
+ },
+ {
+  "th": "แต่คำพูดดีหนึ่งประโยค เพิ่มแค่หนึ่งแต้ม จะพูดหรือเขียนก็ได้ ขอแค่อีกคนได้ฟังหรือได้อ่าน",
+  "en": "But one kind sentence adds only one. Spoken or written, as long as the other person hears it or reads it.",
+  "scene": 2
+ },
+ {
+  "th": "สาม เราเห็นเลขของทุกคน ยกเว้นเลขของตัวเอง",
+  "en": "Three: you can see everyone's number, except your own.",
+  "scene": 3
+ },
+ {
+  "th": "สี่ ถ้าเลขเหลือศูนย์ คนคนนั้นจะยิ้มไม่ออก จนกว่าจะมีใครให้แต้มเขาคืน",
+  "en": "Four: at zero, a person can't smile, until someone gives them a point back.",
+  "scene": 3
+ },
+ {
+  "th": "ผมทำงานกะเช้า ที่ร้านกาแฟเล็กๆ ตรงข้ามตึกสีขาว",
+  "en": "I work the morning shift at a small café across from the white building.",
+  "scene": 4
+ },
+ {
+  "th": "ทุกวัน เจ็ดโมงครึ่ง ลุงคนนั้นจะเดินเข้ามา",
+  "en": "Every day at seven thirty, that old man walks in.",
+  "scene": 4
+ },
+ {
+  "th": "ตาแดง ใส่เสื้อตัวเดิม",
+  "en": "Red eyes. The same shirt.",
+  "scene": 4
+ },
+ {
+  "th": "สั่งเหมือนเดิมทุกครั้ง กาแฟดำหนึ่งแก้ว กับโกโก้ร้อนหวานน้อยหนึ่งแก้ว ใส่หลอดงอ",
+  "en": "Same order every time: one black coffee, and one hot cocoa, less sugar, with a bendy straw.",
+  "scene": 5
+ },
+ {
+  "th": "แล้วพูดประโยคเดิม \"เร็วๆ หน่อย ไม่มีเวลา\"",
+  "en": "And the same line: \"Hurry up. I don't have time.\"",
+  "scene": 5
+ },
+ {
+  "th": "พี่ฝนที่ร้านบอกผมว่า \"ลุงคนนี้แหละ ดูดเลขคนอื่นไปทั้งเมือง อย่าไปยุ่ง\"",
+  "en": "Fon, who works with me, said: \"That one drains the whole town. Stay away from him.\"",
+  "scene": 6
+ },
+ {
+  "th": "ก่อนออกจากร้าน ลุงจะวางกระดาษทิชชูพับไว้หนึ่งแผ่นบนเคาน์เตอร์",
+  "en": "Before he leaves, he puts a folded napkin on the counter.",
+  "scene": 6
+ },
+ {
+  "th": "แล้วรีบเดินออกไป เจ็ดโมงสี่สิบ ตรงเป๊ะ ทุกวัน",
+  "en": "Then he rushes out. Seven forty, exactly, every day.",
+  "scene": 6
+ },
+ {
+  "th": "ผมโยนกระดาษพวกนั้นลงกล่องใต้เคาน์เตอร์ ไม่เคยเปิดอ่านสักแผ่น",
+  "en": "I tossed those napkins into a box under the counter. I never read a single one.",
+  "scene": 6
+ },
+ {
+  "th": "ผมคิดว่า คนบางคนก็เกิดมาใจร้ายแบบนี้แหละ",
+  "en": "I thought some people are just born mean.",
+  "scene": 7
+ },
+ {
+  "th": "เช้าวันหนึ่ง ผมเลยตั้งใจทำช้า ให้เขารอ",
+  "en": "So one morning, I made him wait. On purpose.",
+  "scene": 7
+ },
+ {
+  "th": "เลขบนหัวลุง หล่นจากสาม เหลือหนึ่ง",
+  "en": "The number above his head fell from three to one.",
+  "scene": 7
+ },
+ {
+  "th": "แต่ลุงไม่ได้ตะคอกผม",
+  "en": "But he didn't snap at me.",
+  "scene": 8
+ },
+ {
+  "th": "เขาแค่พูดเบาๆ ว่า \"ขอโทษนะหนู วันนี้ลุงรีบจริงๆ\"",
+  "en": "He just said, softly: \"I'm sorry, kid. I'm really in a hurry today.\"",
+  "scene": 8
+ },
+ {
+  "th": "แล้วเขาก็วิ่งข้ามถนน เข้าไปในตึกสีขาว",
+  "en": "Then he ran across the street, into the white building.",
+  "scene": 8
+ },
+ {
+  "th": "ตึกที่มีป้ายเล็กๆ เขียนว่า เวลาเยี่ยมไข้ เจ็ดโมงสี่สิบห้า",
+  "en": "The one with a small sign: Visiting hours, seven forty-five.",
+  "scene": 8
+ },
+ {
+  "th": "หลังจากวันนั้น ลุงไม่มาอีกเลย หนึ่งอาทิตย์เต็ม",
+  "en": "After that day, he didn't come back. A whole week.",
+  "scene": 9
+ },
+ {
+  "th": "ผมเปิดกล่องใต้เคาน์เตอร์ ข้างในมีกระดาษพับอยู่สี่สิบเจ็ดแผ่น",
+  "en": "I opened the box under the counter. Inside were forty-seven folded napkins.",
+  "scene": 9
+ },
+ {
+  "th": "ทุกแผ่นเขียนเหมือนกัน ด้วยลายมือสั่นๆ",
+  "en": "Every one said the same thing, in shaky handwriting:",
+  "scene": 9
+ },
+ {
+  "th": "\"ขอบใจที่ทำโกโก้ให้นะหนู ป้าเขาบอกว่าอร่อยกว่าที่ลุงทำ\"",
+  "en": "\"Thank you for the cocoa, kid. My wife says it's better than mine.\"",
+  "scene": 9
+ },
+ {
+  "th": "โกโก้หวานน้อย เพราะป้าเป็นเบาหวาน",
+  "en": "Less sugar, because she's diabetic.",
+  "scene": 10
+ },
+ {
+  "th": "หลอดงอ เพราะป้าลุกขึ้นนั่งเองไม่ไหวแล้ว",
+  "en": "A bendy straw, because she can't sit up anymore.",
+  "scene": 10
+ },
+ {
+  "th": "เลขสามตอนเจ็ดโมงเช้า เพราะลุงไม่ได้นอนเลย เขานั่งเฝ้าป้าทั้งคืน",
+  "en": "Three points at seven in the morning, because he never slept. He sat by her bed all night.",
+  "scene": 10
+ },
+ {
+  "th": "แรงใจที่เหลือทั้งหมด ลุงเก็บไว้ให้คนบนเตียงคนเดียว",
+  "en": "Every bit of heart he had left, he saved for the person in that bed.",
+  "scene": 10
+ },
+ {
+  "th": "สี่สิบเจ็ดแผ่น คือสี่สิบเจ็ดคำขอบคุณ ที่ผมไม่เคยอ่าน",
+  "en": "Forty-seven napkins. Forty-seven thank-yous I never read.",
+  "scene": 10
+ },
+ {
+  "th": "ผมมองไม่เห็นเลขของตัวเอง แต่วันนั้น ผมรู้สึกว่ามันเต็มจนล้น",
+  "en": "I can't see my own number. But that day, I felt it overflow.",
+  "scene": 10
+ },
+ {
+  "th": "เช้าวันจันทร์ ลุงกลับมา",
+  "en": "Monday morning, he came back.",
+  "scene": 11
+ },
+ {
+  "th": "สั่งกาแฟดำ แก้วเดียว",
+  "en": "He ordered a black coffee. Just one.",
+  "scene": 11
+ },
+ {
+  "th": "เลขบนหัวเขา คือศูนย์",
+  "en": "The number above his head was zero.",
+  "scene": 11
+ },
+ {
+  "th": "ผมยื่นแก้วให้ แล้วพูดว่า \"แก้วนี้ผมเลี้ยงครับลุง ขอบคุณสำหรับกระดาษทุกแผ่นนะครับ\"",
+  "en": "I handed him the cup and said: \"This one's on me. And thank you for every napkin.\"",
+  "scene": 11
+ },
+ {
+  "th": "เลขบนหัวลุง ขยับจากศูนย์ เป็นหนึ่ง",
+  "en": "His number moved from zero, to one.",
+  "scene": 12
+ },
+ {
+  "th": "และเป็นครั้งแรก ที่ผมเห็นลุงยิ้ม",
+  "en": "And for the first time, I saw him smile.",
+  "scene": 12
+ },
+ {
+  "th": "ลูกค้าที่ผมเคยคิดว่าหยาบคายที่สุด มีเลขแค่หนึ่ง และหนึ่งแต้มนั้น ผมเป็นคนให้เอง",
+  "en": "The customer I thought was the rudest had only one point. And that one point came from me.",
+  "scene": 12
+ },
+ {
+  "th": "ในโลกจริง เราไม่เห็นเลขบนหัวใคร",
+  "en": "In real life, we can't see the numbers above anyone's head.",
+  "scene": 13
+ },
+ {
+  "th": "นักจิตวิทยาเรียกสิ่งที่ผมทำว่า ความผิดพลาดในการตัดสินคนอื่น",
+  "en": "Psychologists call what I did the fundamental attribution error.",
+  "scene": 13
+ },
+ {
+  "th": "เวลาคนอื่นทำไม่ดี เราคิดว่า เขาเป็นคนแบบนั้น",
+  "en": "When others behave badly, we think: that's who they are.",
+  "scene": 13
+ },
+ {
+  "th": "แต่เวลาเราทำเอง เราบอกว่า วันนี้เราแค่เหนื่อย",
+  "en": "When we do it, we say: I'm just tired today.",
+  "scene": 13
+ },
+ {
+  "th": "และสมองเราจำคำร้ายได้แรงกว่าคำดีหลายเท่า",
+  "en": "And our brains feel an unkind word far more strongly than a kind one.",
+  "scene": 13
+ },
+ {
+  "th": "ครั้งหน้า ถ้ามีใครใจร้อนใส่คุณ ลองทำสามอย่างนี้",
+  "en": "So next time someone is short with you, try three things.",
+  "scene": 14
+ },
+ {
+  "th": "หนึ่ง ถามในใจว่า วันนี้เลขของเขาเหลือเท่าไหร่",
+  "en": "One: ask yourself, what's their number today?",
+  "scene": 14
+ },
+ {
+  "th": "สอง อย่าเพิ่งตอบกลับด้วยคำร้าย เพราะมันลบได้มากกว่าที่คุณคิด",
+  "en": "Two: don't answer with something unkind. It takes away more than you think.",
+  "scene": 14
+ },
+ {
+  "th": "สาม ให้คำดีสักหนึ่งประโยค เพราะสำหรับคนที่เหลือศูนย์ หนึ่งแต้มคือทั้งหมดที่เขามี",
+  "en": "Three: give one kind sentence. For someone at zero, one point is everything they have.",
+  "scene": 14
+ },
+ {
+  "th": "ทุกคนที่คุณเจอวันนี้ กำลังแบกบางอย่างที่คุณมองไม่เห็น",
+  "en": "Everyone you meet today is carrying something you can't see.",
+  "scene": 14
+ }
+]

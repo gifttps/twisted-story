@@ -1,0 +1,101 @@
+== aligning the film to narration.wav
+09-borrowed-smile placed 32 of 42 lines; guessed: [28, 29, 30, 31, 32, 33, 34, 35, 36, 37] last t1 186.99
+story lines 42
+sampler: ..\Desktop\Skills\twist-stories\09-borrowed-smile\mix.py plays no sampled instrument
+✓ no sample library needed
+events 83 dur 191.19 → C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\events.json
+mix ok 191.19 s  music gain 0.148
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  11s
+w0 60/240  12s
+w1 120/240  21s
+w0 120/240  23s
+w1 180/240  29s
+w0 180/240  35s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part0.mp4 480 frames 46s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  7s
+w1 60/240  9s
+w0 120/240  13s
+w1 120/240  18s
+w0 180/240  19s
+w1 180/240  27s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part1.mp4 480 frames 35s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  8s
+w0 60/240  10s
+w1 120/240  16s
+w0 120/240  19s
+w1 180/240  25s
+w0 180/240  26s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part2.mp4 480 frames 36s
+w0 0/240  1s
+w1 0/240  1s
+w1 60/240  10s
+w0 60/240  10s
+w1 120/240  18s
+w0 120/240  19s
+w1 180/240  25s
+w0 180/240  28s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part3.mp4 480 frames 37s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  8s
+w0 60/240  8s
+w0 120/240  15s
+w1 120/240  15s
+w0 180/240  22s
+w1 180/240  23s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part4.mp4 480 frames 31s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  7s
+w1 60/240  8s
+w0 120/240  13s
+w1 120/240  14s
+w0 180/240  20s
+w1 180/240  21s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part5.mp4 480 frames 29s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  10s
+w1 60/240  11s
+w1 120/240  19s
+w0 120/240  20s
+w1 180/240  27s
+w0 180/240  30s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part6.mp4 480 frames 40s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  6s
+w0 60/240  9s
+w1 120/240  12s
+w0 120/240  14s
+w1 180/240  18s
+w0 180/240  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part7.mp4 480 frames 27s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  7s
+w0 60/240  7s
+w0 120/240  12s
+w1 120/240  12s
+w0 180/240  18s
+w1 180/240  18s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part8.mp4 480 frames 25s
+w0 0/135  1s
+w1 0/134  1s
+w0 60/135  9s
+w1 60/134  11s
+w0 120/135  18s
+w1 120/134  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\09-borrowed-smile\out\part9.mp4 269 frames 23s
+/c/Users/Administrator/Desktop/Skills/twist-stories/09-borrowed-smile/borrowed-smile.mp4
+    I:         -14.5 LUFS
+    LRA:         3.7 LU
+    Peak:       -1.3 dBFS
+subtitles: 42 cues x 3 files
+done: /c/Users/Administrator/Desktop/Skills/twist-stories/09-borrowed-smile/borrowed-smile.mp4

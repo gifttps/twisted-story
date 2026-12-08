@@ -1,0 +1,222 @@
+[
+ {
+  "th": "ในโลกนี้ ทุกครั้งที่มีคนอ่านข้อความของเรา จะมีดอกไม้บานบนโต๊ะเราหนึ่งดอก",
+  "en": "In this world, every time someone reads your message, a flower blooms on your desk.",
+  "scene": 1
+ },
+ {
+  "th": "โต๊ะของฉันมีดอกไม้เต็มไปหมด",
+  "en": "My desk is full of flowers.",
+  "scene": 1
+ },
+ {
+  "th": "ยกเว้นกระถางของพ่อ ที่ไม่เคยบานเลย มาเป็นปีแล้ว",
+  "en": "Except Dad's pot. It hasn't bloomed once in a year.",
+  "scene": 1
+ },
+ {
+  "th": "กฎมีสามข้อ",
+  "en": "There are three rules.",
+  "scene": 2
+ },
+ {
+  "th": "หนึ่ง ดอกไม้จะบาน ก็ต่อเมื่อคนรับ อ่านด้วยตาของตัวเอง",
+  "en": "One: a flower only blooms when the person reads it with their own eyes.",
+  "scene": 2
+ },
+ {
+  "th": "สอง ถ้าคนอื่นอ่านแทน ดอกไม้จะไม่บาน",
+  "en": "Two: if someone else reads it for them, nothing blooms.",
+  "scene": 2
+ },
+ {
+  "th": "สาม ดอกไม้ทุกดอก จะเหี่ยวก่อนเช้า",
+  "en": "Three: every flower wilts before morning.",
+  "scene": 2
+ },
+ {
+  "th": "ปีที่แล้ว ฉันย้ายมาทำงานในเมือง",
+  "en": "Last year I moved to the city for work.",
+  "scene": 3
+ },
+ {
+  "th": "วันที่ฉันขึ้นรถทัวร์ พ่อพูดแค่ว่า \"ไปเลย ไม่ต้องกลับมาบ่อยด้วย\"",
+  "en": "The day I got on the bus, Dad only said: \"Go. And don't come back too often.\"",
+  "scene": 3
+ },
+ {
+  "th": "แล้วพ่อก็หันหลังเข้าบ้าน ไม่โบกมือ",
+  "en": "Then he turned and went inside. He didn't wave.",
+  "scene": 3
+ },
+ {
+  "th": "ทุกเช้า ฉันส่งข้อความหาพ่อ",
+  "en": "Every morning, I texted Dad.",
+  "scene": 4
+ },
+ {
+  "th": "\"กินข้าวหรือยัง\" \"วันนี้ฝนตกไหม\" \"หนูได้ขึ้นเงินเดือนแล้วนะ\"",
+  "en": "\"Have you eaten?\" \"Is it raining?\" \"I got a raise!\"",
+  "scene": 4
+ },
+ {
+  "th": "กระถางของพ่อ ก็ยังเงียบ",
+  "en": "Dad's pot stayed silent.",
+  "scene": 4
+ },
+ {
+  "th": "แต่ทุกคืนสองทุ่ม พ่อจะโทรมา",
+  "en": "But every night at eight, Dad called.",
+  "scene": 5
+ },
+ {
+  "th": "แล้วพูดเรื่องที่ฉันเขียนไว้ เกือบทุกคำ",
+  "en": "And he talked about what I'd written, almost word for word.",
+  "scene": 5
+ },
+ {
+  "th": "ข้างหลังพ่อ มีเสียงน้องต้น ลูกบ้านข้างๆ หัวเราะอยู่",
+  "en": "Behind him, I could hear Ton, the neighbour's boy, laughing.",
+  "scene": 5
+ },
+ {
+  "th": "พ่อบอกว่า \"ต้นมันมาขอใช้ไวไฟ\"",
+  "en": "Dad said, \"Ton comes over for the wifi.\"",
+  "scene": 5
+ },
+ {
+  "th": "ฉันเริ่มคิดว่า พ่อไม่เคยอ่านเลย",
+  "en": "I started to think Dad never read them at all.",
+  "scene": 6
+ },
+ {
+  "th": "พ่อคงยังโกรธที่ฉันทิ้งบ้าน",
+  "en": "He must still be angry that I left home.",
+  "scene": 6
+ },
+ {
+  "th": "แค่ให้ต้นสรุปให้ฟัง แล้วโทรมาทำทีเป็นสนใจ",
+  "en": "He just had Ton sum them up, then called to pretend he cared.",
+  "scene": 6
+ },
+ {
+  "th": "ฉันเลยเลิกส่งข้อความไปหนึ่งอาทิตย์",
+  "en": "So I stopped texting for a week.",
+  "scene": 6
+ },
+ {
+  "th": "พ่อโทรมาสามครั้ง ฉันไม่รับเลย",
+  "en": "Dad called three times. I didn't pick up.",
+  "scene": 6
+ },
+ {
+  "th": "วันศุกร์ ฉันกลับบ้านแบบไม่บอกใคร",
+  "en": "On Friday, I went home without telling anyone.",
+  "scene": 7
+ },
+ {
+  "th": "พ่อนั่งหลับตาอยู่ที่แคร่หน้าบ้าน",
+  "en": "Dad sat on the bench out front with his eyes closed.",
+  "scene": 7
+ },
+ {
+  "th": "ข้างๆ คือต้น ถือโทรศัพท์ของพ่อ อ่านออกเสียงช้าๆ",
+  "en": "Beside him, Ton held Dad's phone and read out loud, slowly.",
+  "scene": 7
+ },
+ {
+  "th": "\"วันนี้ฝนตกไหม หนูคิดถึงกลิ่นนาตอนฝนตก\"",
+  "en": "\"Is it raining today? I miss the smell of the fields in the rain.\"",
+  "scene": 7
+ },
+ {
+  "th": "พ่อลืมตาขึ้นมามองฉัน ตาพ่อขุ่นเป็นสีเทา",
+  "en": "Dad opened his eyes and looked at me. They were cloudy grey.",
+  "scene": 7
+ },
+ {
+  "th": "\"ลูกมาเหรอ พ่อมองไม่ค่อยชัดแล้ว ตาเป็นต้อ มาตั้งแต่ก่อนลูกไป\"",
+  "en": "\"Is that you? I can't see well anymore. Cataracts. Since before you left.\"",
+  "scene": 8
+ },
+ {
+  "th": "ไม่ต้องกลับมาบ่อย เพราะพ่อกลัวฉันทิ้งงาน กลับมาดูแลพ่อ",
+  "en": "\"Don't come back too often\": he was afraid I'd quit my job to look after him.",
+  "scene": 8
+ },
+ {
+  "th": "ไม่โบกมือ เพราะพ่อมองไม่เห็นรถแล้ว",
+  "en": "No wave, because he couldn't see the bus.",
+  "scene": 8
+ },
+ {
+  "th": "โทรตอนสองทุ่ม เพราะต้องรอต้นมาอ่านให้ฟังก่อน",
+  "en": "Calling at eight, because he had to wait for Ton to read to him.",
+  "scene": 8
+ },
+ {
+  "th": "ดอกไม้ไม่เคยบาน ไม่ใช่เพราะพ่อไม่อ่าน",
+  "en": "The flower never bloomed, not because he didn't read.",
+  "scene": 8
+ },
+ {
+  "th": "แต่เพราะพ่อ อ่านด้วยตาตัวเองไม่ได้อีกแล้ว",
+  "en": "But because he couldn't read with his own eyes anymore.",
+  "scene": 8
+ },
+ {
+  "th": "หลังพ่อผ่าตัดตา ฉันส่งข้อความไปคำเดียว \"รักพ่อ\"",
+  "en": "After Dad's eye surgery, I sent one message: \"Love you, Dad.\"",
+  "scene": 9
+ },
+ {
+  "th": "แล้วกระถางที่เงียบมาทั้งปี ก็บานเป็นครั้งแรก",
+  "en": "And the pot that had been silent all year bloomed for the first time.",
+  "scene": 9
+ },
+ {
+  "th": "ในโลกจริง ไม่มีดอกไม้บอกเรา",
+  "en": "In real life, there are no flowers.",
+  "scene": 10
+ },
+ {
+  "th": "มีแค่ความเงียบ หรืออ่านแล้วไม่ตอบ",
+  "en": "Just silence, or \"seen\" with no reply.",
+  "scene": 10
+ },
+ {
+  "th": "นักจิตวิทยาเรียกสิ่งที่ฉันทำว่า อคติตีความว่าเป็นเจตนาร้าย",
+  "en": "Psychologists call what I did the hostile attribution bias.",
+  "scene": 10
+ },
+ {
+  "th": "เวลาข้อมูลไม่ชัด สมองเรามักเติมช่องว่าง ด้วยเรื่องที่แย่ที่สุด",
+  "en": "When things are unclear, our brain fills the gap with the worst story.",
+  "scene": 10
+ },
+ {
+  "th": "ครั้งหน้า ถ้ามีใครเงียบไป ลองทำสามอย่าง",
+  "en": "Next time someone goes quiet, try three things.",
+  "scene": 11
+ },
+ {
+  "th": "หนึ่ง คิดเหตุผลอื่นอีกสามข้อ ก่อนเชื่อข้อที่แย่ที่สุด",
+  "en": "One: think of three other reasons before you believe the worst.",
+  "scene": 11
+ },
+ {
+  "th": "สอง ถามตรงๆ ด้วยความเป็นห่วง ไม่ใช่คำต่อว่า",
+  "en": "Two: ask directly, out of care, not blame.",
+  "scene": 11
+ },
+ {
+  "th": "สาม อย่าเงียบใส่เขากลับ",
+  "en": "Three: don't answer silence with silence.",
+  "scene": 11
+ },
+ {
+  "th": "ความเงียบของบางคน อาจเป็นความรัก ที่บอกออกมาไม่ได้",
+  "en": "Some people's silence may be love they can't put into words.",
+  "scene": 11
+ }
+]

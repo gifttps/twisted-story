@@ -1,0 +1,279 @@
+PRODUCTION HANDOFF — จุดแสงจุดเดียว · Just One Light
+
+FORMAT: vertical 1080x1920, 24 fps (Mid-century Cartoon style runs poses on twos = 12 fps, camera at 24), ~2:51.3 depending on the recorded voice. MP4 H.264 + AAC, -14 LUFS.
+BUILDER: Lemo-Opuscar library, style "midcentury-toon" (Mid-century Cartoon). Code-built picture only: no stock images, no generated images, no copyrighted characters.
+TYPE: story. No mascot, no presenter.
+VOICE: the user's own Thai recording made in Google AI Studio from the script below (narration.wav). Align subtitles and scene starts to the real waveform (faster-whisper word timing), not to the estimates.
+MUSIC: downloaded royalty-free tracks (see CREDITS) as the bed, ducked under the voice; music drops out at the marked silences. Foley/SFX synthesized in code.
+SUBTITLES: Thai on top (larger, primary) with English directly beneath (smaller) in one caption card (paper slab, thin ink border, bottom-centre, inside the platform safe zone). Export subtitles_th.srt, subtitles_en.srt, subtitles_bilingual.srt timed to the real audio.
+FONTS: Mitr (Thai), Jost and Alfa Slab One (Latin), all OFL.
+PSYCHOLOGY: **The spotlight effect**: we overestimate how much other people notice our mistakes and appearance, because each of us is the centre of our own attention.
+VIEWER PROMISE: "The whole school is staring at me" turns into "only one person was looking, and it was the one I never looked at", and the viewer leaves with three things to do after an embarrassing moment.
+MISDIRECTION: Everyone is staring at her, and Ploy is lying to comfort her and is ashamed to walk beside her.
+PLANTED DETAILS: Ploy always sits at the desk behind her · Ploy has almost no dots because nobody looks at her · the narrator loves being warm (looked at) · Ploy always walks behind her, never beside · Ploy keeps saying nobody is looking.
+FACT NOTES: The spotlight effect is a well-established finding in social psychology (people overestimate how much others notice them). No numbers, studies or quotes are cited. The dots are the story's own rule.
+
+FULL NARRATION (verbatim):
+ในโลกนี้ ทุกสายตาที่มองเรา จะทิ้งจุดแสงเล็กๆ ไว้บนตัวเรา
+หลังวันที่ฉันร้องเพลงเสียงหลงกลางหอประชุม
+ฉันรู้สึกเหมือนมีเป็นพันจุด ร้อนไปทั้งตัว
+แต่น้องชายฉันนับได้ แค่จุดเดียว
+
+กฎมีสามข้อ
+หนึ่ง ใครมองเราอย่างตั้งใจ จะมีจุดแสงติดตัวเรา จนพระอาทิตย์ตก
+สอง เราเห็นจุดบนตัวคนอื่น แต่ไม่เห็นของตัวเอง
+สาม จุดแสงอุ่นๆ ยิ่งมีมาก ก็ยิ่งร้อน
+
+พลอยเป็นเพื่อนสนิทฉัน ตั้งแต่อนุบาล
+เงียบ ตัวเล็ก ชอบนั่งโต๊ะหลังฉันเสมอ
+บนตัวพลอยแทบไม่มีจุดแสง เพราะไม่ค่อยมีใครมอง
+ส่วนฉันเป็นนักร้องนำวงโรงเรียน ตัวอุ่นทุกวัน และฉันชอบมัน
+
+จนวันงานโรงเรียน ท่อนสูงท่อนเดียว เสียงฉันแตก ไมค์หอน
+มีคนหัวเราะ
+ตัวฉันร้อนวูบ ร้อนไปทั้งวัน
+ฉันมั่นใจว่า ทั้งโรงเรียนจ้องฉันอยู่
+
+หลังจากนั้น ฉันใส่ฮู้ดคลุมหัว เดินก้มหน้า ลาออกจากวง
+พลอยบอกซ้ำๆ ว่า "ไม่มีใครมองแกหรอก จริงๆ นะ"
+ฉันคิดว่าพลอยโกหก และอายที่ต้องเดินกับฉัน
+เพราะพลอยไม่เคยเดินข้างฉัน ชอบเดินตามหลังตลอด
+
+เย็นหนึ่ง ฉันให้น้องภูมิ ช่วยนับจุดแสงบนตัว
+น้องเดินวนสองรอบ แล้วบอกว่า "พี่มีจุดเดียว อยู่ที่หลัง"
+ความร้อนทั้งเดือน ไม่ใช่สายตาใครเลย มันคือความอายของฉันเอง
+
+วันรุ่งขึ้น ฉันมองไปรอบๆ โรงอาหาร
+ทุกคนก้มหน้า กังวลเรื่องของตัวเอง
+ไม่มีใครจำเรื่องเสียงแตกของฉันได้ ยกเว้นคนเดียว
+
+จุดเดียวบนหลังฉัน มาจากคนที่เดินตามหลังฉันทุกวัน
+พลอยไม่ได้อาย พลอยแค่คอยดูว่าฉันจะไหวไหม มาตลอดเดือน
+แล้วฉันก็เพิ่งเห็นว่า บนตัวพลอย ไม่มีจุดแสงเลย
+สิบปีที่เป็นเพื่อนกัน ฉันไม่เคยมองพลอยจริงๆ เลย
+
+วันนั้น ฉันหันไปมองพลอย นานๆ
+และเป็นครั้งแรก ที่มีจุดแสงบนตัวพลอย ที่มาจากฉัน
+
+ในโลกจริง เราไม่เห็นจุดแสง แต่เรารู้สึกถึงมันตลอด
+นักจิตวิทยาเรียกมันว่า ปรากฏการณ์สปอตไลต์
+เราคิดว่าคนอื่นสังเกตความพลาดของเรา มากกว่าที่เป็นจริง
+เพราะทุกคนต่างก็อยู่ใต้สปอตไลต์ของตัวเอง
+
+ครั้งหน้า ถ้าพลาดต่อหน้าคนอื่น ลองทำสามอย่าง
+หนึ่ง เตือนตัวเองว่า ความร้อนนั้นคือความอายของเรา ไม่ใช่สายตาทุกคน
+สอง อย่าซ้ำเติมความพลาดของใคร
+สาม มองหาคนที่อยู่ข้างเรา ในวันที่แย่ที่สุด แล้วมองเขากลับบ้าง
+คนที่มองเราจริงๆ มีน้อยกว่าที่คิด แต่สำคัญกว่าที่คิดเสมอ
+
+VOICE DIRECTION:
+Thai, female, 15-17. Persona: a teenage girl telling her friend about the worst month of her life and what it taught her, close to the mic, a little self-mocking.
+Hook: curious; quick on "เป็นพันจุด ร้อนไปทั้งตัว", then a pause before "แค่จุดเดียว".
+Rules: clear and a little brisk.
+Ploy: affectionate, a little careless (she didn't notice Ploy back then); proud on "และฉันชอบมัน".
+The crack: build excitement, then short and sharp on "เสียงฉันแตก"; a beat of silence before "มีคนหัวเราะ"; breathless on the burning.
+Hiding: small and closed; Ploy's line gentle and sincere; the suspicion line bitter.
+The count: slow; Phum's line childlike and matter-of-fact; "จุดเดียว" whispered.
+The canteen and the flip: slower, wondering; voice catching on "มาตลอดเดือน" and on "ไม่เคยมองพลอยจริงๆ เลย".
+Echo: warm, a breath before "ที่มาจากฉัน".
+Summary: calm, kind older-sister tone to the viewer; numbers clear; last line slow.
+Natural breathing, not a news-reader tone, keep the overall pace brisk.
+Pronounce clearly: "ปรากฏการณ์สปอตไลต์", "หอประชุม", "โรงอาหาร".
+
+CHARACTERS AND PROPS:
+- ฉัน — narrator: Girl of 15, heart-shaped head, shoulder-length black hair with a side fringe, white school blouse, navy skirt, a guitar sticker on her bag. From scene 5 to 6: a grey hoodie, hood up. Heat halo: red-orange outline when she feels watched.
+- พลอย — Ploy: Girl of 15, small, round glasses, one long plait, an oversized dusty-lilac #B7A6C9 cardigan. Almost no dots on her until the last scene.
+- ภูมิ — Phum: Boy of 7, round head, missing front tooth, green dinosaur T-shirt, counts on his fingers.
+- Dots: The film's one constant colour: small warm-white #FFF1C9 dots with a soft gold glow, landing where a look lands.
+- Places: Night-blue #2F3B66 corridor; sky-blue #9EC7E0 classroom; deep-blue school hall with a cream spotlight; mustard-and-blue canteen where each student sits under a small cone of light; peach sunset at home; oat cards for rules and summary. Paper #F2E4C8, ink #2A211C.
+
+SCENES:
+SCENE 1 — Hook — a thousand lights, or one? (0:00.4–0:16.9)
+  Narration: ในโลกนี้ ทุกสายตาที่มองเรา จะทิ้งจุดแสงเล็กๆ ไว้บนตัวเรา หลังวันที่ฉันร้องเพลงเสียงหลงกลางหอประชุม ฉันรู้สึกเหมือนมีเป็นพันจุด ร้อนไปทั้งตัว แต่น้องชายฉันนับได้ แค่จุดเดียว
+  Subtitles:
+    TH: ในโลกนี้ ทุกสายตาที่มองเรา จะทิ้งจุดแสงเล็กๆ ไว้บนตัวเรา
+    EN: In this world, every look someone gives you leaves a little dot of light on you.
+    TH: หลังวันที่ฉันร้องเพลงเสียงหลงกลางหอประชุม
+    EN: After my voice cracked in front of the whole school,
+    TH: ฉันรู้สึกเหมือนมีเป็นพันจุด ร้อนไปทั้งตัว
+    EN: I felt like I had a thousand. Burning all over.
+    TH: แต่น้องชายฉันนับได้ แค่จุดเดียว
+    EN: But my little brother counted just one.
+  Visual: Night-blue school corridor plane. Students walk by; where they glance at each other, small warm-white dots land on sleeves and shoulders. The narrator (15) in a hoodie, hood up, glowing hot red-orange at the edges as if covered in dots. Hard cut: her little brother (7) pointing one finger: '1'.
+  Action: Dots land with a twinkle on twos. The narrator pulls the hood tighter. The brother's finger goes up.
+  Camera: Lateral slide down the corridor; push on the narrator; snap cut to the brother's finger.
+  Look: Night blue #2F3B66 plane, warm white #FFF1C9 dots (the film's one constant), heat as a red-orange #E8663A halo.
+  Sound: Muted trumpet and brushes; a tiny chime per dot; silence on 'แค่จุดเดียว' and one clear chime.
+
+SCENE 2 — The three rules (0:16.9–0:31.7)
+  Narration: กฎมีสามข้อ หนึ่ง ใครมองเราอย่างตั้งใจ จะมีจุดแสงติดตัวเรา จนพระอาทิตย์ตก สอง เราเห็นจุดบนตัวคนอื่น แต่ไม่เห็นของตัวเอง สาม จุดแสงอุ่นๆ ยิ่งมีมาก ก็ยิ่งร้อน
+  Subtitles:
+    TH: กฎมีสามข้อ
+    EN: There are three rules.
+    TH: หนึ่ง ใครมองเราอย่างตั้งใจ จะมีจุดแสงติดตัวเรา จนพระอาทิตย์ตก
+    EN: One: when someone really looks at you, a dot sticks to you until sunset.
+    TH: สอง เราเห็นจุดบนตัวคนอื่น แต่ไม่เห็นของตัวเอง
+    EN: Two: you can see other people's dots, never your own.
+    TH: สาม จุดแสงอุ่นๆ ยิ่งมีมาก ก็ยิ่งร้อน
+    EN: Three: dots are warm. The more you have, the hotter you feel.
+  Visual: Oat card 'กฎ 3 ข้อ / THREE RULES', star-white medallions stamp. 1: an eye beams a dot onto a figure; a sunset wipes it away. 2: a figure at a mirror: the reflection shows no dots while a friend beside her is dotted. 3: a thermometer rising as dots pile on.
+  Action: Stamps; icons animate on twos.
+  Camera: Iris through each medallion.
+  Look: Oat card, ink, warm-white medallions with a gold rim.
+  Sound: Stamp thumps; a soft rising whistle for the thermometer.
+
+SCENE 3 — Ploy, always behind me (0:31.7–0:48.3)
+  Narration: พลอยเป็นเพื่อนสนิทฉัน ตั้งแต่อนุบาล เงียบ ตัวเล็ก ชอบนั่งโต๊ะหลังฉันเสมอ บนตัวพลอยแทบไม่มีจุดแสง เพราะไม่ค่อยมีใครมอง ส่วนฉันเป็นนักร้องนำวงโรงเรียน ตัวอุ่นทุกวัน และฉันชอบมัน
+  Subtitles:
+    TH: พลอยเป็นเพื่อนสนิทฉัน ตั้งแต่อนุบาล
+    EN: Ploy has been my best friend since kindergarten.
+    TH: เงียบ ตัวเล็ก ชอบนั่งโต๊ะหลังฉันเสมอ
+    EN: Quiet, small, always at the desk behind mine.
+    TH: บนตัวพลอยแทบไม่มีจุดแสง เพราะไม่ค่อยมีใครมอง
+    EN: Ploy hardly ever has dots, because hardly anyone looks at her.
+    TH: ส่วนฉันเป็นนักร้องนำวงโรงเรียน ตัวอุ่นทุกวัน และฉันชอบมัน
+    EN: Me, I'm the band's lead singer. Warm every day, and I love it.
+  Visual: Classroom in sky blue: two desks, the narrator in front with a guitar sticker on her bag, sprinkled with dots; Ploy behind her (small, glasses, a long plait, oversized cardigan), no dots at all. Flash: the narrator on a small stage with a mic, covered in dots, smiling.
+  Action: Ploy watches the back of the narrator's head and smiles to herself. The narrator laughs with others, back to Ploy.
+  Camera: Two-shot from the side; call-out on Ploy's dotless sleeve; quick iris to the stage.
+  Look: Sky blue #9EC7E0 classroom, warm-white dots, Ploy in dusty lilac #B7A6C9.
+  Sound: Band riff snippet on the stage flash.
+
+SCENE 4 — The crack (0:48.3–1:01.3)
+  Narration: จนวันงานโรงเรียน ท่อนสูงท่อนเดียว เสียงฉันแตก ไมค์หอน มีคนหัวเราะ ตัวฉันร้อนวูบ ร้อนไปทั้งวัน ฉันมั่นใจว่า ทั้งโรงเรียนจ้องฉันอยู่
+  Subtitles:
+    TH: จนวันงานโรงเรียน ท่อนสูงท่อนเดียว เสียงฉันแตก ไมค์หอน
+    EN: Then, on school day, one high note. My voice cracked. The mic screeched.
+    TH: มีคนหัวเราะ
+    EN: Someone laughed.
+    TH: ตัวฉันร้อนวูบ ร้อนไปทั้งวัน
+    EN: I burned all over, all day.
+    TH: ฉันมั่นใจว่า ทั้งโรงเรียนจ้องฉันอยู่
+    EN: I was sure the whole school was staring at me.
+  Visual: Big hall in deep blue, rows of round heads, a spotlight cone on the narrator. On the high note: a jagged crack line across the frame, a mic feedback zigzag. One small 'ฮ่า' balloon from the crowd. The narrator's red-orange heat halo explodes outward; in her imagination every head in the hall turns to her, hundreds of eyes.
+  Action: Her mouth freezes open; her hands clutch the mic stand. Imagined eyes pop open row by row.
+  Camera: Wide on the hall; snap close on her face; crash zoom out to the imagined staring hall.
+  Look: Deep blue hall, cream spotlight, heat red-orange flooding the frame.
+  Sound: Music stops dead on the crack; a feedback squeal; one small laugh; then a hot rushing hum.
+
+SCENE 5 — Misdirection — hiding, and Ploy behind (1:01.3–1:18.3)
+  Narration: หลังจากนั้น ฉันใส่ฮู้ดคลุมหัว เดินก้มหน้า ลาออกจากวง พลอยบอกซ้ำๆ ว่า "ไม่มีใครมองแกหรอก จริงๆ นะ" ฉันคิดว่าพลอยโกหก และอายที่ต้องเดินกับฉัน เพราะพลอยไม่เคยเดินข้างฉัน ชอบเดินตามหลังตลอด
+  Subtitles:
+    TH: หลังจากนั้น ฉันใส่ฮู้ดคลุมหัว เดินก้มหน้า ลาออกจากวง
+    EN: After that I wore my hood up, kept my head down, and quit the band.
+    TH: พลอยบอกซ้ำๆ ว่า "ไม่มีใครมองแกหรอก จริงๆ นะ"
+    EN: Ploy kept saying, "Nobody's looking at you. Really."
+    TH: ฉันคิดว่าพลอยโกหก และอายที่ต้องเดินกับฉัน
+    EN: I thought she was lying, and ashamed to be seen with me.
+    TH: เพราะพลอยไม่เคยเดินข้างฉัน ชอบเดินตามหลังตลอด
+    EN: She never walked beside me. Always behind.
+  Visual: Montage held on the corridor: the narrator in the hood, head down; a guitar case left by the band-room door; eating alone on a stairwell. Ploy two steps behind her in every shot. Ploy's small round balloon with her line. The narrator's thought cloud: Ploy turning away, hand over face.
+  Action: The narrator glances back; Ploy stops and smiles; the narrator turns away hurt.
+  Camera: Lateral tracking walk; over-the-shoulder looking back at Ploy; dead still on the thought cloud.
+  Look: Cold blue-grey corridor; the narrator's halo dull orange; Ploy in lilac.
+  Sound: Thin lonely trumpet; footsteps doubled (hers and Ploy's).
+
+SCENE 6 — The count — just one (1:18.3–1:32.7)
+  Narration: เย็นหนึ่ง ฉันให้น้องภูมิ ช่วยนับจุดแสงบนตัว น้องเดินวนสองรอบ แล้วบอกว่า "พี่มีจุดเดียว อยู่ที่หลัง" ความร้อนทั้งเดือน ไม่ใช่สายตาใครเลย มันคือความอายของฉันเอง
+  Subtitles:
+    TH: เย็นหนึ่ง ฉันให้น้องภูมิ ช่วยนับจุดแสงบนตัว
+    EN: One evening I asked my little brother Phum to count my dots.
+    TH: น้องเดินวนสองรอบ แล้วบอกว่า "พี่มีจุดเดียว อยู่ที่หลัง"
+    EN: He walked around me twice and said, "You've got one. On your back."
+    TH: ความร้อนทั้งเดือน ไม่ใช่สายตาใครเลย มันคือความอายของฉันเอง
+    EN: A month of heat wasn't anyone's eyes. It was my own embarrassment.
+  Visual: Home at sunset, peach light. Phum (7, round head, missing front tooth, dinosaur T-shirt) circles her with a finger counting. Close on the narrator's back: one warm dot between her shoulder blades. Then the red-orange halo around her fades to nothing.
+  Action: Phum walks round twice, frowning hard, then shows one finger. The narrator slowly lowers her hood.
+  Camera: Circle around her with Phum; call-out on the single dot; dead still as the halo fades.
+  Look: Peach #F2B98F sunset, warm-white dot, the halo dissolving.
+  Sound: Music out; Phum's footsteps; one clear chime on 'จุดเดียว'.
+
+SCENE 7 — Everyone under their own spotlight (1:32.7–1:43.8)
+  Narration: วันรุ่งขึ้น ฉันมองไปรอบๆ โรงอาหาร ทุกคนก้มหน้า กังวลเรื่องของตัวเอง ไม่มีใครจำเรื่องเสียงแตกของฉันได้ ยกเว้นคนเดียว
+  Subtitles:
+    TH: วันรุ่งขึ้น ฉันมองไปรอบๆ โรงอาหาร
+    EN: The next day, I looked around the canteen.
+    TH: ทุกคนก้มหน้า กังวลเรื่องของตัวเอง
+    EN: Everyone had their head down, worrying about their own things.
+    TH: ไม่มีใครจำเรื่องเสียงแตกของฉันได้ ยกเว้นคนเดียว
+    EN: No one remembered my voice cracking. Except one person.
+  Visual: Canteen in mustard and blue: every student sits under their own small spotlight cone with a worry icon above (a pimple, a test paper with D, a speech bubble with a crack). Nobody looks up. The narrator, hood down, looks around. The camera finds Ploy at the end of the row, looking only at her.
+  Action: Students poke at food, absorbed. Ploy gives a small wave.
+  Camera: Slow lateral slide along the tables; stop on Ploy.
+  Look: Each student lit in their own cone; the room around dim.
+  Sound: Canteen murmur, cutlery; music gently returns on 'ยกเว้นคนเดียว'.
+
+SCENE 8 — The flip — one dot, from behind (1:43.8–2:02.1)
+  Narration: จุดเดียวบนหลังฉัน มาจากคนที่เดินตามหลังฉันทุกวัน พลอยไม่ได้อาย พลอยแค่คอยดูว่าฉันจะไหวไหม มาตลอดเดือน แล้วฉันก็เพิ่งเห็นว่า บนตัวพลอย ไม่มีจุดแสงเลย สิบปีที่เป็นเพื่อนกัน ฉันไม่เคยมองพลอยจริงๆ เลย
+  Subtitles:
+    TH: จุดเดียวบนหลังฉัน มาจากคนที่เดินตามหลังฉันทุกวัน
+    EN: The one dot on my back came from the person who walked behind me every day.
+    TH: พลอยไม่ได้อาย พลอยแค่คอยดูว่าฉันจะไหวไหม มาตลอดเดือน
+    EN: Ploy wasn't ashamed. She was watching to see if I was okay. All month.
+    TH: แล้วฉันก็เพิ่งเห็นว่า บนตัวพลอย ไม่มีจุดแสงเลย
+    EN: And only then did I see Ploy didn't have a single dot.
+    TH: สิบปีที่เป็นเพื่อนกัน ฉันไม่เคยมองพลอยจริงๆ เลย
+    EN: Ten years of friendship, and I had never really looked at her.
+  Visual: Flip cards replaying the walking montage from Ploy's side: in every shot a thin warm beam runs from Ploy's eyes to the narrator's back. Then Ploy alone: lilac, dotless, smiling shyly.
+  Action: Cards flip on the beat; the beam lights up in each.
+  Camera: Colour-block wipes; slow push on dotless Ploy.
+  Look: Lilac and warm white; the beams gold.
+  Sound: Reveal theme (piano, flute).
+
+SCENE 9 — Echo — her first dot from me (2:02.1–2:09.5)
+  Narration: วันนั้น ฉันหันไปมองพลอย นานๆ และเป็นครั้งแรก ที่มีจุดแสงบนตัวพลอย ที่มาจากฉัน
+  Subtitles:
+    TH: วันนั้น ฉันหันไปมองพลอย นานๆ
+    EN: That day, I turned and looked at Ploy. For a long time.
+    TH: และเป็นครั้งแรก ที่มีจุดแสงบนตัวพลอย ที่มาจากฉัน
+    EN: And for the first time, there was a dot on Ploy that came from me.
+  Visual: The two girls side by side on the stairs. The narrator turns and looks; a warm dot travels from her eyes and lands on Ploy's cheek, glowing. Ploy touches it, surprised.
+  Action: Ploy laughs; the narrator laughs too, for the first time in the film.
+  Camera: Two-shot, slow push; dead still on the dot.
+  Look: Golden afternoon light.
+  Sound: One chime as the dot lands; theme resolves.
+
+SCENE 10 — Summary — the psychology (2:09.5–2:27.3)
+  Narration: ในโลกจริง เราไม่เห็นจุดแสง แต่เรารู้สึกถึงมันตลอด นักจิตวิทยาเรียกมันว่า ปรากฏการณ์สปอตไลต์ เราคิดว่าคนอื่นสังเกตความพลาดของเรา มากกว่าที่เป็นจริง เพราะทุกคนต่างก็อยู่ใต้สปอตไลต์ของตัวเอง
+  Subtitles:
+    TH: ในโลกจริง เราไม่เห็นจุดแสง แต่เรารู้สึกถึงมันตลอด
+    EN: In real life we can't see the dots, but we feel them all the time.
+    TH: นักจิตวิทยาเรียกมันว่า ปรากฏการณ์สปอตไลต์
+    EN: Psychologists call it the spotlight effect.
+    TH: เราคิดว่าคนอื่นสังเกตความพลาดของเรา มากกว่าที่เป็นจริง
+    EN: We think others notice our mistakes far more than they really do,
+    TH: เพราะทุกคนต่างก็อยู่ใต้สปอตไลต์ของตัวเอง
+    EN: because everyone is under their own spotlight.
+  Visual: Classroom card: one figure under a huge imagined spotlight vs a crowd each under their own small one. Title card 'ปรากฏการณ์สปอตไลต์ / The Spotlight Effect'.
+  Action: The huge spotlight shrinks to the size of everyone else's.
+  Camera: Colour-block wipes; dead still 2 s on the title.
+  Look: Oat card, ink, warm-white accent.
+  Sound: Warm summary music.
+
+SCENE 11 — Three things to do (2:27.3–2:51.3)
+  Narration: ครั้งหน้า ถ้าพลาดต่อหน้าคนอื่น ลองทำสามอย่าง หนึ่ง เตือนตัวเองว่า ความร้อนนั้นคือความอายของเรา ไม่ใช่สายตาทุกคน สอง อย่าซ้ำเติมความพลาดของใคร สาม มองหาคนที่อยู่ข้างเรา ในวันที่แย่ที่สุด แล้วมองเขากลับบ้าง คนที่มองเราจริงๆ มีน้อยกว่าที่คิด แต่สำคัญกว่าที่คิดเสมอ
+  Subtitles:
+    TH: ครั้งหน้า ถ้าพลาดต่อหน้าคนอื่น ลองทำสามอย่าง
+    EN: Next time you slip up in front of others, try three things.
+    TH: หนึ่ง เตือนตัวเองว่า ความร้อนนั้นคือความอายของเรา ไม่ใช่สายตาทุกคน
+    EN: One: remind yourself the heat is your embarrassment, not everyone's eyes.
+    TH: สอง อย่าซ้ำเติมความพลาดของใคร
+    EN: Two: don't pile on anyone else's mistake.
+    TH: สาม มองหาคนที่อยู่ข้างเรา ในวันที่แย่ที่สุด แล้วมองเขากลับบ้าง
+    EN: Three: find who stays by you on your worst day, and look back at them.
+    TH: คนที่มองเราจริงๆ มีน้อยกว่าที่คิด แต่สำคัญกว่าที่คิดเสมอ
+    EN: The people really looking at us are fewer than we think, and always matter more.
+  Visual: Three warm-white medallions stamp (same as the rules). 1: a thermometer with a heart, cooling. 2: two figures, one offers a hand instead of a 'ฮ่า' balloon. 3: two figures looking at each other, dots travelling both ways. Final frame: the narrator back on stage with her guitar, Ploy in the front row, one dot each way; iris-out on Ploy's dot.
+  Action: Stamps on the beat; final frame dead still 3 s.
+  Camera: Iris per medallion, dead still, iris-out.
+  Look: Oat card, warm-white medallions, warm stage light final.
+  Sound: Summary music resolves; a last chime on the iris.
+
+POST CAPTIONS:
+TH: หลังเสียงแตกกลางหอประชุม ฉันคิดว่าทั้งโรงเรียนจ้องฉันอยู่… แต่น้องชายนับจุดแสงบนตัวฉันได้แค่จุดเดียว 🥹 แล้วจุดนั้นมาจากใคร?
+EN: After my voice cracked in front of the whole school, I thought everyone was staring… but my little brother counted just one light on me. 🥹 And it came from…
+Shorts title: Everyone was staring at me. Or was it just one person?
+Description: A story about the spotlight effect, and the friend who stays behind you.
+Comment prompt: เคยพลาดต่อหน้าคนเยอะๆ ไหม แล้วตอนนี้ยังมีใครจำได้อยู่หรือเปล่า?
+Hashtags: #เล่าเรื่อง #จิตวิทยา #ข้อคิดดีๆ #เพื่อนสนิท #story #psychology #fyp #ฟีดดดシ
+Note: the story is fiction; the psychology concept is real. Don't caption it as a true event.

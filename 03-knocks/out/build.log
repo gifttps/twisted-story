@@ -1,0 +1,19 @@
+sampler: ..\Desktop\Skills\twist-stories\03-knocks\mix.py plays contrabass, cellos, hand_chimes, harp, violas, violins_trem, violins, horn, timpani, glockenspiel
+✓ sample libraries ready: vcsl, vsco2ce
+events 63 dur 118.98 → C:\Users\Administrator\Desktop\Skills\twist-stories\03-knocks\events.json
+mix ok 118.98 s  music gain 0.151
+w0 0/300  6s
+w1 0/300  11s
+w0 60/300  111s
+w1 60/300  136s
+w0 120/300  220s
+w1 120/300  241s
+w0 180/300  297s
+w1 180/300  317s
+w0 240/300  368s
+w1 240/300  394s
+[in#0 @ 000001e0ce89e280] Impossible to open 'seg_0.mp4'
+[in#0 @ 000001e0ce89e040] Error opening input: No such file or directory
+Error opening input file segs.txt.
+Error opening input files: No such file or directory
+ffmpeg could not join the segments (its message is above)

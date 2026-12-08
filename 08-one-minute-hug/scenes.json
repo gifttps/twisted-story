@@ -1,0 +1,284 @@
+[
+ {
+  "id": 1,
+  "key": "hook",
+  "title": "Hook — Mom turned grey",
+  "th": [
+   "ในโลกนี้ อารมณ์ของทุกคนมีสี และมันติดต่อกันได้ เหมือนไข้หวัด",
+   "แม่ผมเคยเป็นสีเหลืองสดที่สุดในซอย",
+   "แต่ช่วงหลัง แม่กลายเป็นสีเทา และผมคิดว่า เป็นเพราะผม"
+  ],
+  "en": [
+   "In this world, every mood has a colour, and it spreads, like a cold.",
+   "My mom used to be the brightest yellow on our street.",
+   "But lately she's turned grey. And I think it's because of me."
+  ],
+  "visual": "A soi (lane) of row houses in cream and terracotta. People walk with soft colour mist around them: pink, green, blue; when two stop to chat, their mists blend. At a food stall, Mom in sunflower-yellow mist laughing with neighbours. Match cut: the same Mom at the same stall, now in grey mist, not smiling. The boy (15) watches from a doorway.",
+  "action": "Colour mists drift and blend on twos. The boy looks down at his own hands.",
+  "camera": "Lateral slide down the soi; match cut yellow → grey; push on the boy.",
+  "look": "Cream and terracotta soi; sunflower #F2C12E for Mom's yellow; slate #8A8F98 grey; the mists are the film's moving colour.",
+  "sound": "Bright swing with clarinet; it goes flat and quiet on the match cut to grey.",
+  "lines": [
+   0,
+   2
+  ],
+  "start": 0.4,
+  "end": 14.1
+ },
+ {
+  "id": 2,
+  "key": "rules",
+  "title": "The three rules",
+  "th": [
+   "กฎมีสามข้อ",
+   "หนึ่ง สีของเราลอยรอบตัวเหมือนหมอกบางๆ ทุกคนเห็น",
+   "สอง อยู่ใกล้กันนานพอ สีจะซึมเข้าหากัน",
+   "สาม ถ้ากอดกันครบหนึ่งนาที สีของสองคนจะสลับกัน"
+  ],
+  "en": [
+   "There are three rules.",
+   "One: your colour floats around you like a thin mist. Everyone can see it.",
+   "Two: stay close long enough, and colours seep into each other.",
+   "Three: hug for one full minute, and your colours swap."
+  ],
+  "visual": "Oat card 'กฎ 3 ข้อ / THREE RULES', sunflower medallions stamp. 1: a figure in a pink mist. 2: two figures on a bench, pink and blue mists merging to lilac. 3: two figures hug; a 60-second clock dial fills; the mists swap places.",
+  "action": "Stamps; mists animate on twos; the dial sweeps.",
+  "camera": "Iris through each medallion.",
+  "look": "Oat card, ink, sunflower medallions.",
+  "sound": "Stamp thumps; a soft tick-sweep for the minute dial.",
+  "lines": [
+   3,
+   6
+  ],
+  "start": 14.1,
+  "end": 28.0
+ },
+ {
+  "id": 3,
+  "key": "school",
+  "title": "The new school, and the door at 4:30",
+  "th": [
+   "ปีนี้ผมย้ายมาโรงเรียนใหม่",
+   "มีรุ่นพี่กลุ่มหนึ่ง แย่งกระเป๋าผมไปโยนเล่นทุกวัน",
+   "ผมกลับบ้าน ตัวเป็นสีเทาเข้ม เกือบดำ",
+   "แต่ทุกวันสี่โมงครึ่ง แม่จะยืนรออยู่หน้าประตู"
+  ],
+  "en": [
+   "This year I moved to a new school.",
+   "Some older boys grabbed my bag and tossed it around every day.",
+   "I came home dark grey. Almost black.",
+   "But every day at four thirty, Mom was waiting at the door."
+  ],
+  "visual": "School gate in olive green: three older boys tossing a blue backpack over the boy's head, jagged 'ฮ่าๆ' balloons. The boy walking home along the soi trailing a dark charcoal mist. The house door: a wall clock 16:30, Mom in yellow mist standing in the doorway, apron on.",
+  "action": "The boy jumps for the bag and misses. Walking home, he kicks a can. Mom straightens her apron when she sees him.",
+  "camera": "Wide on the gate; lateral follow along the soi; call-out on the clock 16:30.",
+  "look": "Olive school, charcoal #3B3B44 mist on the boy, sunflower at the door.",
+  "sound": "Mocking laughs, a bag thump; music turns minor; a door creak.",
+  "lines": [
+   7,
+   10
+  ],
+  "start": 28.0,
+  "end": 43.1
+ },
+ {
+  "id": 4,
+  "key": "hug",
+  "title": "The one-minute hug",
+  "th": [
+   "แม่กอดผมแน่นๆ แล้วกระซิบนับ \"หนึ่ง สอง สาม\"",
+   "ผมรำคาญ แต่แม่ไม่ยอมปล่อย จนกว่าจะนับถึงหกสิบ",
+   "พอแม่ปล่อย ผมรู้สึกเบาตัวแปลกๆ",
+   "ส่วนแม่ รีบเข้าห้องน้ำ เปิดน้ำทิ้งไว้นานๆ"
+  ],
+  "en": [
+   "She'd hug me tight and whisper-count, \"one, two, three.\"",
+   "It annoyed me. But she never let go until sixty.",
+   "Afterwards I always felt strangely light.",
+   "And Mom would hurry into the bathroom and leave the tap running a long time."
+  ],
+  "visual": "The doorway, held two-shot: Mom hugs the stiff boy; tiny numbers float up from her lips 1, 2, 3… The boy rolls his eyes over her shoulder. A 60-second dial in the corner. When they part: the boy's mist is noticeably paler; Mom's yellow has a grey edge. She turns quickly into a bathroom; the tap runs; a door closes.",
+  "action": "The boy's arms hang at his sides, then pat her back once, impatient. Mom's hand trembles on the bathroom handle.",
+  "camera": "Static two-shot; call-out on the dial reaching 60; tilt to the bathroom door.",
+  "look": "Warm doorway light; the mists shown subtly, not yet explained.",
+  "sound": "Mom's whispered counting implied; a running tap that keeps going under the next lines.",
+  "lines": [
+   11,
+   14
+  ],
+  "start": 43.1,
+  "end": 58.2
+ },
+ {
+  "id": 5,
+  "key": "grey",
+  "title": "Misdirection — Mom changes",
+  "th": [
+   "ช่วงนั้นแม่เปลี่ยนไป ใจร้อน ทำกับข้าวไหม้ ตะคอกใส่พ่อ",
+   "ป้าข้างบ้านบอกว่า \"แม่แกเครียดเรื่องค่าเทอมแก\"",
+   "ผมเลยคิดว่า ผมเป็นภาระของแม่",
+   "ผมเริ่มกลับบ้านดึก หลบหน้าแม่"
+  ],
+  "en": [
+   "Mom changed. Short-tempered, burning the food, snapping at Dad.",
+   "The aunty next door said, \"She's stressed about your school fees.\"",
+   "So I thought I was a burden to her.",
+   "I started coming home late, avoiding her."
+  ],
+  "visual": "Kitchen: smoke from a burnt pan, Mom in grey mist with a jagged balloon at Dad (moustache, polo shirt). Over the fence, the neighbour aunty (curlers, floral blouse) whispers behind her hand. The boy's thought cloud: a heavy bag labelled ค่าเทอม / FEES on Mom's back. Night: the boy sitting at a bus stop alone, the clock 19:30.",
+  "action": "Dad raises his hands, baffled. The boy slips past the kitchen door.",
+  "camera": "Wide kitchen; two-shot over the fence; dead still at the bus stop.",
+  "look": "Grey invades the yellow kitchen; the bus stop in cold blue.",
+  "sound": "Sizzle and a smoke alarm chirp; music drains.",
+  "lines": [
+   15,
+   18
+  ],
+  "start": 58.2,
+  "end": 73.4
+ },
+ {
+  "id": 6,
+  "key": "night",
+  "title": "The night without the hug",
+  "th": [
+   "คืนแรกที่ผมไม่ให้แม่กอด ผมเทาจนดำ นอนไม่หลับทั้งคืน",
+   "เช้าวันต่อมา แม่กลับมาเป็นสีเหลือง ครั้งแรกในรอบหลายเดือน"
+  ],
+  "en": [
+   "The first night I didn't let her hug me, I went grey to black and couldn't sleep.",
+   "The next morning, Mom was yellow again. For the first time in months."
+  ],
+  "visual": "The boy's bedroom at night: he lies awake, his charcoal mist filling the room like smoke, fists clenched. Morning: through his door, Mom in the kitchen, sunflower-yellow, humming at the stove.",
+  "action": "He punches his pillow once. Morning: he stops in the doorway, staring at her colour.",
+  "camera": "Top-down on the bed, slow push; cut to his POV through the door.",
+  "look": "Charcoal night; bright yellow morning.",
+  "sound": "Silence and a ticking clock at night; birdsong and humming in the morning.",
+  "lines": [
+   19,
+   20
+  ],
+  "start": 73.4,
+  "end": 83.4
+ },
+ {
+  "id": 7,
+  "key": "flip",
+  "title": "The clues flip",
+  "th": [
+   "ผมนึกถึงกฎข้อสาม กอดครบหนึ่งนาที สีจะสลับกัน",
+   "ทุกวันสี่โมงครึ่ง แม่ไม่ได้แค่กอดผม",
+   "แม่ดึงสีเทาทั้งหมดออกจากตัวผม ไปไว้ที่ตัวเอง",
+   "นับถึงหกสิบ เพราะต้องให้ครบหนึ่งนาที",
+   "เปิดน้ำ เพราะไม่อยากให้ผมได้ยินเสียงแม่ร้องไห้",
+   "แม่ไม่ได้เทาเพราะผมเป็นภาระ แม่เลือกเป็นสีเทาแทนผม ทุกวัน"
+  ],
+  "en": [
+   "I remembered rule three. One full minute, and the colours swap.",
+   "Every day at four thirty, Mom wasn't just hugging me.",
+   "She was taking all my grey into herself.",
+   "Counting to sixty, because it had to be a full minute.",
+   "Running the tap, so I wouldn't hear her cry.",
+   "She wasn't grey because I was a burden. She chose to be grey instead of me. Every day."
+  ],
+  "visual": "The rule-3 medallion card returns over the breakfast table. Then flip cards of earlier scenes: the doorway hug replayed with the mists visibly flowing (the boy's charcoal drains into Mom, her yellow pours into him); the 60-second dial; the bathroom: Mom sitting on the edge of the tub, crying silently under the running tap; the burnt pan with the boy's grey around her.",
+  "action": "Cards flip on the beat. On the last line, the boy's hand covers his mouth.",
+  "camera": "Iris through the rule-3 medallion; colour-block wipes; slow push on the boy.",
+  "look": "Warm yellow memories; the bathroom in soft blue.",
+  "sound": "Reveal theme (piano, flute); the tap faintly under the bathroom card.",
+  "lines": [
+   21,
+   26
+  ],
+  "start": 83.4,
+  "end": 108.8
+ },
+ {
+  "id": 8,
+  "key": "echo",
+  "title": "Echo — sixty seconds",
+  "th": [
+   "เย็นนั้น ผมเล่าเรื่องรุ่นพี่ให้แม่ฟังทั้งหมด",
+   "แม่กับครูช่วยกันจัดการ จนมันจบ",
+   "ตอนแม่กลับจากตลาด ผมยืนรอที่ประตู",
+   "กอดแม่ แล้วนับถึงหกสิบ",
+   "หกสิบวินาทีที่แม่ให้ผมทุกวัน ผมเพิ่งรู้ว่ามันหนักแค่ไหน"
+  ],
+  "en": [
+   "That evening, I told Mom everything about the older boys.",
+   "She and my teacher sorted it out, until it stopped.",
+   "When Mom came home from the market, I was waiting at the door.",
+   "I hugged her and counted to sixty.",
+   "Sixty seconds she gave me every day. Only now did I know how heavy they were."
+  ],
+  "visual": "Brief: the boy, Mom and a teacher (kind face, cardigan, ID badge) at a school office table; the older boys looking at their shoes. Then the doorway at 16:30 again, roles reversed: the boy waiting, Mom arriving with market bags in pale grey. He hugs her; numbers float up from his lips; the dial fills; the grey flows from her into him and yellow into her. He staggers a little under it, and smiles.",
+  "action": "Mom drops the bags in surprise, then hugs back.",
+  "camera": "Quick wide in the office; the doorway two-shot mirrored from scene 4; call-out on the dial reaching 60.",
+  "look": "Golden late-afternoon light; the swap shown clearly.",
+  "sound": "Theme resolves; a soft tick-sweep as the dial completes.",
+  "lines": [
+   27,
+   31
+  ],
+  "start": 108.8,
+  "end": 127.2
+ },
+ {
+  "id": 9,
+  "key": "psych",
+  "title": "Summary — the psychology",
+  "th": [
+   "ในโลกจริง อารมณ์ไม่มีสี แต่มันติดต่อกันได้จริงๆ",
+   "นักจิตวิทยาเรียกมันว่า การแพร่กระจายทางอารมณ์",
+   "เราเลียนแบบสีหน้า น้ำเสียง ท่าทางของคนใกล้ตัว โดยไม่รู้ตัว",
+   "แล้วอารมณ์ของเขาก็ซึมเข้ามาในตัวเรา"
+  ],
+  "en": [
+   "In real life, moods have no colour. But they really are contagious.",
+   "Psychologists call it emotional contagion.",
+   "Without noticing, we mirror the faces, voices and posture of people near us,",
+   "and their mood seeps into us."
+  ],
+  "visual": "Classroom card: two faces side by side, one frowns and the other copies it; a mood wave passes between them. Title card 'การแพร่กระจายทางอารมณ์ / Emotional Contagion'.",
+  "action": "The frown copies across a row of faces like dominoes.",
+  "camera": "Colour-block wipes; dead still 2 s on the title.",
+  "look": "Oat card, ink, sunflower accent.",
+  "sound": "Warm summary music.",
+  "lines": [
+   32,
+   35
+  ],
+  "start": 127.2,
+  "end": 144.9
+ },
+ {
+  "id": 10,
+  "key": "tips",
+  "title": "Three things to do",
+  "th": [
+   "ครั้งหน้า ถ้าคนในบ้านหงุดหงิดไม่มีเหตุผล ลองทำสามอย่าง",
+   "หนึ่ง ถามว่าเขารับอารมณ์ของใครมา บางทีอาจเป็นของเรา",
+   "สอง ก่อนเข้าบ้าน หายใจลึกๆ สักนาที อย่าเอาสีเข้มไปใส่คนที่รัก",
+   "สาม มีเรื่องหนัก ให้พูดออกมา ให้เขาช่วยแบกด้วยกัน",
+   "คนที่หงุดหงิดที่สุดในบ้าน อาจกำลังแบกอารมณ์ของคนที่เขารักอยู่"
+  ],
+  "en": [
+   "Next time someone at home is irritable for no reason, try three things.",
+   "One: ask whose mood they picked up. Maybe yours.",
+   "Two: breathe for a minute before you walk in. Don't bring your dark colour to the people you love.",
+   "Three: if something's heavy, say it. Let them carry it with you.",
+   "The most irritable person at home may be carrying the mood of someone they love."
+  ],
+  "visual": "Three sunflower medallions stamp (same as the rules). 1: a question mark over a grey mist with a little arrow back to 'you'. 2: a figure pausing at a door, breathing, mist lightening. 3: two figures carrying one heavy bag together. Final frame: Mom and the boy on the doorstep, both a soft half-yellow, iris-out on the door.",
+  "action": "Stamps on the beat; final frame dead still 3 s.",
+  "camera": "Iris per medallion, dead still, iris-out.",
+  "look": "Oat card, sunflower medallions, golden doorstep final.",
+  "sound": "Summary music resolves; a soft final chord on the iris.",
+  "lines": [
+   36,
+   40
+  ],
+  "start": 144.9,
+  "end": 170.4
+ }
+]

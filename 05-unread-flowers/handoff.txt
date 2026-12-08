@@ -1,0 +1,290 @@
+PRODUCTION HANDOFF — ดอกไม้ที่ไม่เคยบาน · The Flower That Never Bloomed
+
+FORMAT: vertical 1080x1920, 24 fps (Mid-century Cartoon style runs poses on twos = 12 fps, camera at 24), ~2:51.3 depending on the recorded voice. MP4 H.264 + AAC, -14 LUFS.
+BUILDER: Lemo-Opuscar library, style "midcentury-toon" (Mid-century Cartoon). Code-built picture only: no stock images, no generated images, no copyrighted characters.
+TYPE: story. No mascot, no presenter.
+VOICE: the user's own Thai recording made in Google AI Studio from the script below (narration.wav). Align subtitles and scene starts to the real waveform (faster-whisper word timing), not to the estimates.
+MUSIC: downloaded royalty-free tracks (see CREDITS) as the bed, ducked under the voice; music drops out at the marked silences. Foley/SFX synthesized in code.
+SUBTITLES: Thai on top (larger, primary) with English directly beneath (smaller) in one caption card (paper slab, thin ink border, bottom-centre, inside the platform safe zone). Export subtitles_th.srt, subtitles_en.srt, subtitles_bilingual.srt timed to the real audio.
+FONTS: Mitr (Thai), Jost and Alfa Slab One (Latin), all OFL.
+PSYCHOLOGY: **Hostile attribution bias**: when someone's behaviour is ambiguous (silence, a late reply, 'seen' with no answer), we tend to read hostility or rejection into it.
+VIEWER PROMISE: "Why won't Dad read my messages?" turns into "I filled his silence with the worst story", and the viewer leaves with three things to do the next time someone goes quiet.
+MISDIRECTION: Dad is still angry she left; he has Ton summarise her messages and only pretends to care.
+PLANTED DETAILS: Dad's line at the bus: "don't come back too often" · he doesn't wave, and feels the doorframe as he goes in · thick round glasses · he always calls at exactly 8 p.m. · he repeats her messages almost word for word · Ton 'comes for the wifi' every evening.
+FACT NOTES: Hostile attribution bias is a well-established concept in social psychology (first studied in children's aggression, now applied broadly). No numbers, studies or quotes are cited. Cataracts are named only as the reason he can't read; surgery is shown as one simple step with no medical detail. The flowers are the story's own rule.
+
+FULL NARRATION (verbatim):
+ในโลกนี้ ทุกครั้งที่มีคนอ่านข้อความของเรา จะมีดอกไม้บานบนโต๊ะเราหนึ่งดอก
+โต๊ะของฉันมีดอกไม้เต็มไปหมด
+ยกเว้นกระถางของพ่อ ที่ไม่เคยบานเลย มาเป็นปีแล้ว
+
+กฎมีสามข้อ
+หนึ่ง ดอกไม้จะบาน ก็ต่อเมื่อคนรับ อ่านด้วยตาของตัวเอง
+สอง ถ้าคนอื่นอ่านแทน ดอกไม้จะไม่บาน
+สาม ดอกไม้ทุกดอก จะเหี่ยวก่อนเช้า
+
+ปีที่แล้ว ฉันย้ายมาทำงานในเมือง
+วันที่ฉันขึ้นรถทัวร์ พ่อพูดแค่ว่า "ไปเลย ไม่ต้องกลับมาบ่อยด้วย"
+แล้วพ่อก็หันหลังเข้าบ้าน ไม่โบกมือ
+
+ทุกเช้า ฉันส่งข้อความหาพ่อ
+"กินข้าวหรือยัง" "วันนี้ฝนตกไหม" "หนูได้ขึ้นเงินเดือนแล้วนะ"
+กระถางของพ่อ ก็ยังเงียบ
+
+แต่ทุกคืนสองทุ่ม พ่อจะโทรมา
+แล้วพูดเรื่องที่ฉันเขียนไว้ เกือบทุกคำ
+ข้างหลังพ่อ มีเสียงน้องต้น ลูกบ้านข้างๆ หัวเราะอยู่
+พ่อบอกว่า "ต้นมันมาขอใช้ไวไฟ"
+
+ฉันเริ่มคิดว่า พ่อไม่เคยอ่านเลย
+พ่อคงยังโกรธที่ฉันทิ้งบ้าน
+แค่ให้ต้นสรุปให้ฟัง แล้วโทรมาทำทีเป็นสนใจ
+ฉันเลยเลิกส่งข้อความไปหนึ่งอาทิตย์
+พ่อโทรมาสามครั้ง ฉันไม่รับเลย
+
+วันศุกร์ ฉันกลับบ้านแบบไม่บอกใคร
+พ่อนั่งหลับตาอยู่ที่แคร่หน้าบ้าน
+ข้างๆ คือต้น ถือโทรศัพท์ของพ่อ อ่านออกเสียงช้าๆ
+"วันนี้ฝนตกไหม หนูคิดถึงกลิ่นนาตอนฝนตก"
+พ่อลืมตาขึ้นมามองฉัน ตาพ่อขุ่นเป็นสีเทา
+
+"ลูกมาเหรอ พ่อมองไม่ค่อยชัดแล้ว ตาเป็นต้อ มาตั้งแต่ก่อนลูกไป"
+ไม่ต้องกลับมาบ่อย เพราะพ่อกลัวฉันทิ้งงาน กลับมาดูแลพ่อ
+ไม่โบกมือ เพราะพ่อมองไม่เห็นรถแล้ว
+โทรตอนสองทุ่ม เพราะต้องรอต้นมาอ่านให้ฟังก่อน
+ดอกไม้ไม่เคยบาน ไม่ใช่เพราะพ่อไม่อ่าน
+แต่เพราะพ่อ อ่านด้วยตาตัวเองไม่ได้อีกแล้ว
+
+หลังพ่อผ่าตัดตา ฉันส่งข้อความไปคำเดียว "รักพ่อ"
+แล้วกระถางที่เงียบมาทั้งปี ก็บานเป็นครั้งแรก
+
+ในโลกจริง ไม่มีดอกไม้บอกเรา
+มีแค่ความเงียบ หรืออ่านแล้วไม่ตอบ
+นักจิตวิทยาเรียกสิ่งที่ฉันทำว่า อคติตีความว่าเป็นเจตนาร้าย
+เวลาข้อมูลไม่ชัด สมองเรามักเติมช่องว่าง ด้วยเรื่องที่แย่ที่สุด
+
+ครั้งหน้า ถ้ามีใครเงียบไป ลองทำสามอย่าง
+หนึ่ง คิดเหตุผลอื่นอีกสามข้อ ก่อนเชื่อข้อที่แย่ที่สุด
+สอง ถามตรงๆ ด้วยความเป็นห่วง ไม่ใช่คำต่อว่า
+สาม อย่าเงียบใส่เขากลับ
+ความเงียบของบางคน อาจเป็นความรัก ที่บอกออกมาไม่ได้
+
+VOICE DIRECTION:
+Thai, female, mid-20s. Persona: a warm, slightly guilty young woman telling a friend about her dad, close to the mic.
+Hook: soft and curious; a small pause before "กระถางของพ่อ".
+Rules: clear and a little brisk, like reading a card.
+The bus: plain and quiet; read Dad's line flat and gruff, an older man hiding feeling.
+Morning messages: light and hopeful, then a small sigh on "เงียบ".
+8 p.m. calls: puzzled; Dad's "ต้นมันมาขอใช้ไวไฟ" casual and offhand.
+Misdirection: hurt turning cold; slower on "ฉันไม่รับเลย".
+Going home: hushed, slower; Ton's reading of the message childlike and slow.
+Dad's line "ลูกมาเหรอ": soft, old, a little embarrassed.
+The four 'เพราะ' lines: build gently, voice catching on "อ่านด้วยตาตัวเองไม่ได้อีกแล้ว".
+Echo: quiet joy, a breath before "ก็บานเป็นครั้งแรก".
+Summary: calm, kind teacher speaking to the viewer; "หนึ่ง", "สอง", "สาม" clear; last line slow.
+Natural breathing, never a news-reader tone, keep the overall pace brisk.
+Pronounce clearly: "อคติตีความว่าเป็นเจตนาร้าย", "ต้อ", "ผ่าตัดตา".
+
+CHARACTERS AND PROPS:
+- ฉัน — narrator: Young woman, oval head, black bob as one flat shape, mustard cardigan over a white blouse, office lanyard. Her desk: rows of small clay pots.
+- พ่อ — Dad: Rice farmer, square head, short grey hair, sun-dark skin, thick round glasses, faded indigo #3D4F7C farmer's shirt, straw hat on the porch nail. Eyes: soft grey clouded irises (seen close only in scenes 7–8); one eye patch in scene 9.
+- น้องต้น — Ton: Neighbour boy, 12, buzz cut, red football shirt with number 7, school bag. Always holding Dad's phone in the evening.
+- Flowers: The film's one constant colour: tangerine #E8833A five-petal flower in a terracotta pot. Dad's pot: a closed grey-green bud until scene 9.
+- Places: Teal #3E8E8A city office; tiny city apartment at night (cool blue); ochre #D9A441 rice fields, wooden stilt house with a bamboo bench (แคร่) under a bare bulb; small clinic. Paper #F2E4C8, ink #2A211C.
+
+SCENES:
+SCENE 1 — Hook — the pot that never blooms (0:00.4–0:14.3)
+  Narration: ในโลกนี้ ทุกครั้งที่มีคนอ่านข้อความของเรา จะมีดอกไม้บานบนโต๊ะเราหนึ่งดอก โต๊ะของฉันมีดอกไม้เต็มไปหมด ยกเว้นกระถางของพ่อ ที่ไม่เคยบานเลย มาเป็นปีแล้ว
+  Subtitles:
+    TH: ในโลกนี้ ทุกครั้งที่มีคนอ่านข้อความของเรา จะมีดอกไม้บานบนโต๊ะเราหนึ่งดอก
+    EN: In this world, every time someone reads your message, a flower blooms on your desk.
+    TH: โต๊ะของฉันมีดอกไม้เต็มไปหมด
+    EN: My desk is full of flowers.
+    TH: ยกเว้นกระถางของพ่อ ที่ไม่เคยบานเลย มาเป็นปีแล้ว
+    EN: Except Dad's pot. It hasn't bloomed once in a year.
+  Visual: Teal office colour plane, a long desk band. A phone buzzes, a speech bubble flies off it; on the desk a tangerine flower pops open in a little pot. Pull back: rows of pots, all blooming. At the end of the row, one clay pot labelled พ่อ / DAD: bare green stem, a closed bud.
+  Action: Flowers open on twos with a squash-and-stretch. The narrator's hand hovers by Dad's pot, then pulls back.
+  Camera: Insert on one bloom, then lateral slide along the row; stop and slow push on Dad's bud. Round call-out on the label.
+  Look: Teal #3E8E8A office, cream desk, tangerine #E8833A flowers (the film's one constant colour). Off-register cels, paper grain.
+  Sound: Soft vibraphone and brushes; each bloom a tiny pop. On 'กระถางของพ่อ' the music drops to one low note.
+
+SCENE 2 — The three rules (0:14.3–0:27.5)
+  Narration: กฎมีสามข้อ หนึ่ง ดอกไม้จะบาน ก็ต่อเมื่อคนรับ อ่านด้วยตาของตัวเอง สอง ถ้าคนอื่นอ่านแทน ดอกไม้จะไม่บาน สาม ดอกไม้ทุกดอก จะเหี่ยวก่อนเช้า
+  Subtitles:
+    TH: กฎมีสามข้อ
+    EN: There are three rules.
+    TH: หนึ่ง ดอกไม้จะบาน ก็ต่อเมื่อคนรับ อ่านด้วยตาของตัวเอง
+    EN: One: a flower only blooms when the person reads it with their own eyes.
+    TH: สอง ถ้าคนอื่นอ่านแทน ดอกไม้จะไม่บาน
+    EN: Two: if someone else reads it for them, nothing blooms.
+    TH: สาม ดอกไม้ทุกดอก จะเหี่ยวก่อนเช้า
+    EN: Three: every flower wilts before morning.
+  Visual: Oat card with header 'กฎ 3 ข้อ / THREE RULES'. Numbered medallions stamp in one by one. 1: an eye icon over a phone, a flower blooms. 2: a second figure reading the phone aloud to the first; the pot stays shut, a small grey X. 3: a moon rises over a pot, the bloom droops and petals fall.
+  Action: Medallions stamp with a thump; each icon animates on twos.
+  Camera: Iris through each medallion; held medium.
+  Look: Oat #E9DCC2 card, ink #2A211C, tangerine medallions, dusk blue for rule 3.
+  Sound: Rubber-stamp thump on each number; brushes keep time.
+
+SCENE 3 — The bus — 'Don't come back too often' (0:27.5–0:39.7)
+  Narration: ปีที่แล้ว ฉันย้ายมาทำงานในเมือง วันที่ฉันขึ้นรถทัวร์ พ่อพูดแค่ว่า "ไปเลย ไม่ต้องกลับมาบ่อยด้วย" แล้วพ่อก็หันหลังเข้าบ้าน ไม่โบกมือ
+  Subtitles:
+    TH: ปีที่แล้ว ฉันย้ายมาทำงานในเมือง
+    EN: Last year I moved to the city for work.
+    TH: วันที่ฉันขึ้นรถทัวร์ พ่อพูดแค่ว่า "ไปเลย ไม่ต้องกลับมาบ่อยด้วย"
+    EN: The day I got on the bus, Dad only said: "Go. And don't come back too often."
+    TH: แล้วพ่อก็หันหลังเข้าบ้าน ไม่โบกมือ
+    EN: Then he turned and went inside. He didn't wave.
+  Visual: Village dusk: ochre rice-field band, a wooden stilt house, a blue long-distance bus. Dad in a faded indigo farmer's shirt and straw hat, thick round glasses. The narrator with a suitcase at the bus door. Dad's jagged balloon with the line. He turns his back; the bus pulls away; the narrator's face in the bus window.
+  Action: Dad's hands stay at his sides. He turns slowly, one hand touching the doorframe as he goes in (plant: he feels his way). The narrator waves; nobody waves back.
+  Camera: Wide, static; then a slow lateral slide with the bus; call-out on Dad's hand on the doorframe.
+  Look: Ochre #D9A441 fields, dusk mauve sky, indigo #3D4F7C shirt.
+  Sound: Bus engine, cicadas; music thins to a lone flute.
+
+SCENE 4 — Every morning a message (0:39.7–0:50.0)
+  Narration: ทุกเช้า ฉันส่งข้อความหาพ่อ "กินข้าวหรือยัง" "วันนี้ฝนตกไหม" "หนูได้ขึ้นเงินเดือนแล้วนะ" กระถางของพ่อ ก็ยังเงียบ
+  Subtitles:
+    TH: ทุกเช้า ฉันส่งข้อความหาพ่อ
+    EN: Every morning, I texted Dad.
+    TH: "กินข้าวหรือยัง" "วันนี้ฝนตกไหม" "หนูได้ขึ้นเงินเดือนแล้วนะ"
+    EN: "Have you eaten?" "Is it raining?" "I got a raise!"
+    TH: กระถางของพ่อ ก็ยังเงียบ
+    EN: Dad's pot stayed silent.
+  Visual: The narrator at her desk, phone in both hands. Message bubbles float up one by one. Split frame: left, a friend's pot blooming; right, Dad's pot, the bud still shut.
+  Action: She taps send, glances at the pot, waits. Her face falls a little more each time.
+  Camera: Medium; snap to split frame; slow push on the bud.
+  Look: Teal office, cream bubbles, tangerine blooms left, grey-green bud right.
+  Sound: A soft 'send' whoosh per message; a bloom pop on the left, nothing on the right.
+
+SCENE 5 — 8 p.m. — he repeats every word (0:50.0–1:04.2)
+  Narration: แต่ทุกคืนสองทุ่ม พ่อจะโทรมา แล้วพูดเรื่องที่ฉันเขียนไว้ เกือบทุกคำ ข้างหลังพ่อ มีเสียงน้องต้น ลูกบ้านข้างๆ หัวเราะอยู่ พ่อบอกว่า "ต้นมันมาขอใช้ไวไฟ"
+  Subtitles:
+    TH: แต่ทุกคืนสองทุ่ม พ่อจะโทรมา
+    EN: But every night at eight, Dad called.
+    TH: แล้วพูดเรื่องที่ฉันเขียนไว้ เกือบทุกคำ
+    EN: And he talked about what I'd written, almost word for word.
+    TH: ข้างหลังพ่อ มีเสียงน้องต้น ลูกบ้านข้างๆ หัวเราะอยู่
+    EN: Behind him, I could hear Ton, the neighbour's boy, laughing.
+    TH: พ่อบอกว่า "ต้นมันมาขอใช้ไวไฟ"
+    EN: Dad said, "Ton comes over for the wifi."
+  Visual: Split frame, night: left, the narrator's tiny apartment, phone at her ear; right, the stilt-house porch under a bare bulb, Dad on a bamboo bench with the phone, Ton (12, buzz cut, red football shirt) sitting beside him holding a second phone. A wall clock: 20:00.
+  Action: Dad speaks with his eyes almost closed. Ton grins and mouths words along. The narrator frowns, suspicious.
+  Camera: Split frame static; call-out on the clock; call-out on Ton holding a phone.
+  Look: Night indigo, warm bulb yellow on the porch, cool blue in the city.
+  Sound: Phone ring, crickets on the village side, traffic hum on the city side; Ton's small laugh.
+
+SCENE 6 — Misdirection — 'He never reads them' (1:04.2–1:20.9)
+  Narration: ฉันเริ่มคิดว่า พ่อไม่เคยอ่านเลย พ่อคงยังโกรธที่ฉันทิ้งบ้าน แค่ให้ต้นสรุปให้ฟัง แล้วโทรมาทำทีเป็นสนใจ ฉันเลยเลิกส่งข้อความไปหนึ่งอาทิตย์ พ่อโทรมาสามครั้ง ฉันไม่รับเลย
+  Subtitles:
+    TH: ฉันเริ่มคิดว่า พ่อไม่เคยอ่านเลย
+    EN: I started to think Dad never read them at all.
+    TH: พ่อคงยังโกรธที่ฉันทิ้งบ้าน
+    EN: He must still be angry that I left home.
+    TH: แค่ให้ต้นสรุปให้ฟัง แล้วโทรมาทำทีเป็นสนใจ
+    EN: He just had Ton sum them up, then called to pretend he cared.
+    TH: ฉันเลยเลิกส่งข้อความไปหนึ่งอาทิตย์
+    EN: So I stopped texting for a week.
+    TH: พ่อโทรมาสามครั้ง ฉันไม่รับเลย
+    EN: Dad called three times. I didn't pick up.
+  Visual: The narrator alone with Dad's pot under a desk lamp. A thought bubble shows Dad with his back turned, arms crossed. The bud's shadow stretches. Day cards flip; the message list stays empty. Phone on the table lights up 'พ่อ' three times.
+  Action: She turns the pot to face the wall. On the calls, she watches the phone and does not move.
+  Camera: Slow push on her face; dead still on the ringing phone; three call-outs '1', '2', '3'.
+  Look: Teal goes cold blue-grey; the lamp the only warm colour.
+  Sound: Music drains; three phone buzzes in silence.
+
+SCENE 7 — Going home — Ton reads aloud (1:20.9–1:39.5)
+  Narration: วันศุกร์ ฉันกลับบ้านแบบไม่บอกใคร พ่อนั่งหลับตาอยู่ที่แคร่หน้าบ้าน ข้างๆ คือต้น ถือโทรศัพท์ของพ่อ อ่านออกเสียงช้าๆ "วันนี้ฝนตกไหม หนูคิดถึงกลิ่นนาตอนฝนตก" พ่อลืมตาขึ้นมามองฉัน ตาพ่อขุ่นเป็นสีเทา
+  Subtitles:
+    TH: วันศุกร์ ฉันกลับบ้านแบบไม่บอกใคร
+    EN: On Friday, I went home without telling anyone.
+    TH: พ่อนั่งหลับตาอยู่ที่แคร่หน้าบ้าน
+    EN: Dad sat on the bench out front with his eyes closed.
+    TH: ข้างๆ คือต้น ถือโทรศัพท์ของพ่อ อ่านออกเสียงช้าๆ
+    EN: Beside him, Ton held Dad's phone and read out loud, slowly.
+    TH: "วันนี้ฝนตกไหม หนูคิดถึงกลิ่นนาตอนฝนตก"
+    EN: "Is it raining today? I miss the smell of the fields in the rain."
+    TH: พ่อลืมตาขึ้นมามองฉัน ตาพ่อขุ่นเป็นสีเทา
+    EN: Dad opened his eyes and looked at me. They were cloudy grey.
+  Visual: Late-afternoon village, the narrator with her suitcase at the gate. Porch: Dad eyes closed, smiling; Ton scrolling up and reading. Ton's speech bubble holds her message. Scroll bar on the phone shows a year of messages. Close on Dad's eyes opening: pale grey clouded irises behind thick glasses.
+  Action: Ton scrolls back to the top and starts again. Dad mouths the words with him. The narrator's suitcase slips from her hand.
+  Camera: Wide from the gate, slow push to the porch; call-out on the phone scroll; dead still close on Dad's eyes.
+  Look: Warm ochre light, long shadows; Dad's eyes in soft grey #B9B6AE.
+  Sound: Music out. Only cicadas and Ton's slow reading voice (implied); a suitcase thud.
+
+SCENE 8 — The clues flip (1:39.5–2:05.3)
+  Narration: "ลูกมาเหรอ พ่อมองไม่ค่อยชัดแล้ว ตาเป็นต้อ มาตั้งแต่ก่อนลูกไป" ไม่ต้องกลับมาบ่อย เพราะพ่อกลัวฉันทิ้งงาน กลับมาดูแลพ่อ ไม่โบกมือ เพราะพ่อมองไม่เห็นรถแล้ว โทรตอนสองทุ่ม เพราะต้องรอต้นมาอ่านให้ฟังก่อน ดอกไม้ไม่เคยบาน ไม่ใช่เพราะพ่อไม่อ่าน แต่เพราะพ่อ อ่านด้วยตาตัวเองไม่ได้อีกแล้ว
+  Subtitles:
+    TH: "ลูกมาเหรอ พ่อมองไม่ค่อยชัดแล้ว ตาเป็นต้อ มาตั้งแต่ก่อนลูกไป"
+    EN: "Is that you? I can't see well anymore. Cataracts. Since before you left."
+    TH: ไม่ต้องกลับมาบ่อย เพราะพ่อกลัวฉันทิ้งงาน กลับมาดูแลพ่อ
+    EN: "Don't come back too often": he was afraid I'd quit my job to look after him.
+    TH: ไม่โบกมือ เพราะพ่อมองไม่เห็นรถแล้ว
+    EN: No wave, because he couldn't see the bus.
+    TH: โทรตอนสองทุ่ม เพราะต้องรอต้นมาอ่านให้ฟังก่อน
+    EN: Calling at eight, because he had to wait for Ton to read to him.
+    TH: ดอกไม้ไม่เคยบาน ไม่ใช่เพราะพ่อไม่อ่าน
+    EN: The flower never bloomed, not because he didn't read.
+    TH: แต่เพราะพ่อ อ่านด้วยตาตัวเองไม่ได้อีกแล้ว
+    EN: But because he couldn't read with his own eyes anymore.
+  Visual: Dad's soft round balloon with his line. Then the clue montage, each a card that flips from the earlier scene to its truth: the bus scene blurred as Dad would see it; Dad's hand feeling the doorframe; clock 20:00 next to Ton's school bag; Dad's pot with the rule-1 eye icon crossed by a cloud.
+  Action: Each card flips on the beat. Dad reaches out, finds her sleeve by touch.
+  Camera: Colour-block wipes between cards; the last card slow push.
+  Look: Warm ochre for Dad, the flipped scenes desaturated as if seen through clouded glass.
+  Sound: The reveal theme enters (piano and flute), gentle.
+
+SCENE 9 — Echo — the first bloom (2:05.3–2:13.9)
+  Narration: หลังพ่อผ่าตัดตา ฉันส่งข้อความไปคำเดียว "รักพ่อ" แล้วกระถางที่เงียบมาทั้งปี ก็บานเป็นครั้งแรก
+  Subtitles:
+    TH: หลังพ่อผ่าตัดตา ฉันส่งข้อความไปคำเดียว "รักพ่อ"
+    EN: After Dad's eye surgery, I sent one message: "Love you, Dad."
+    TH: แล้วกระถางที่เงียบมาทั้งปี ก็บานเป็นครั้งแรก
+    EN: And the pot that had been silent all year bloomed for the first time.
+  Visual: A small clinic window, Dad with one eye patch, the narrator holding his hand. Cut to her desk at dawn: she sends a bubble 'รักพ่อ'. Dad's pot: the bud trembles and opens into the biggest tangerine flower of the film. Split: Dad on the porch, phone close to his face, reading by himself, smiling.
+  Action: The bloom opens slowly, petal by petal; she covers her mouth.
+  Camera: Dead still on the bud, then a slow crane up as it opens; split frame to Dad.
+  Look: Dawn peach light; the tangerine flower glowing.
+  Sound: One held note, then the bloom pop and the theme resolves.
+
+SCENE 10 — Summary — the psychology (2:13.9–2:31.3)
+  Narration: ในโลกจริง ไม่มีดอกไม้บอกเรา มีแค่ความเงียบ หรืออ่านแล้วไม่ตอบ นักจิตวิทยาเรียกสิ่งที่ฉันทำว่า อคติตีความว่าเป็นเจตนาร้าย เวลาข้อมูลไม่ชัด สมองเรามักเติมช่องว่าง ด้วยเรื่องที่แย่ที่สุด
+  Subtitles:
+    TH: ในโลกจริง ไม่มีดอกไม้บอกเรา
+    EN: In real life, there are no flowers.
+    TH: มีแค่ความเงียบ หรืออ่านแล้วไม่ตอบ
+    EN: Just silence, or "seen" with no reply.
+    TH: นักจิตวิทยาเรียกสิ่งที่ฉันทำว่า อคติตีความว่าเป็นเจตนาร้าย
+    EN: Psychologists call what I did the hostile attribution bias.
+    TH: เวลาข้อมูลไม่ชัด สมองเรามักเติมช่องว่าง ด้วยเรื่องที่แย่ที่สุด
+    EN: When things are unclear, our brain fills the gap with the worst story.
+  Visual: Classroom card: a real chat screen with 'อ่านแล้ว / Seen' and no reply. Title card 'อคติตีความว่าเป็นเจตนาร้าย / Hostile Attribution Bias'. A gap in a sentence filled by a grumpy thought cloud.
+  Action: A pointing glove taps the gap; the cloud swells.
+  Camera: Colour-block wipes; dead still 2 s on the title.
+  Look: Oat card, ink, one tangerine accent.
+  Sound: Warm summary music, brushes.
+
+SCENE 11 — Three things to do (2:31.3–2:51.3)
+  Narration: ครั้งหน้า ถ้ามีใครเงียบไป ลองทำสามอย่าง หนึ่ง คิดเหตุผลอื่นอีกสามข้อ ก่อนเชื่อข้อที่แย่ที่สุด สอง ถามตรงๆ ด้วยความเป็นห่วง ไม่ใช่คำต่อว่า สาม อย่าเงียบใส่เขากลับ ความเงียบของบางคน อาจเป็นความรัก ที่บอกออกมาไม่ได้
+  Subtitles:
+    TH: ครั้งหน้า ถ้ามีใครเงียบไป ลองทำสามอย่าง
+    EN: Next time someone goes quiet, try three things.
+    TH: หนึ่ง คิดเหตุผลอื่นอีกสามข้อ ก่อนเชื่อข้อที่แย่ที่สุด
+    EN: One: think of three other reasons before you believe the worst.
+    TH: สอง ถามตรงๆ ด้วยความเป็นห่วง ไม่ใช่คำต่อว่า
+    EN: Two: ask directly, out of care, not blame.
+    TH: สาม อย่าเงียบใส่เขากลับ
+    EN: Three: don't answer silence with silence.
+    TH: ความเงียบของบางคน อาจเป็นความรัก ที่บอกออกมาไม่ได้
+    EN: Some people's silence may be love they can't put into words.
+  Visual: Three tangerine medallions stamp (same as the rules). 1: three small thought clouds (busy, phone broken, tired) beside one grumpy cloud. 2: a speech bubble with a heart. 3: two phones, one reaching out. Final frame: Dad's pot in full bloom on the desk, iris-out on the flower.
+  Action: Stamps on the beat; final frame dead still 3 s.
+  Camera: Iris per medallion, dead still, iris-out.
+  Look: Oat card, tangerine medallions, dawn peach final frame.
+  Sound: Summary music resolves; a last soft bloom pop on the iris.
+
+POST CAPTIONS:
+TH: พ่อไม่เคยอ่านข้อความของฉันเลยสักข้อความ… จนวันที่ฉันกลับบ้านไปเห็นความจริง 🥲 ครั้งหน้าถ้าใครเงียบไป ลองคิดเหตุผลอื่นก่อนเชื่อเรื่องที่แย่ที่สุด
+EN: Dad never read a single one of my messages… until I went home and saw why. 🥲 Next time someone goes quiet, think of other reasons before believing the worst.
+Shorts title: Dad never read my messages. Then I went home.
+Description: A story about hostile attribution bias: how we fill silence with the worst story.
+Comment prompt: ถ้ามีคนอ่านแล้วไม่ตอบ คุณมักคิดเหตุผลอะไรเป็นอย่างแรก?
+Hashtags: #เล่าเรื่อง #จิตวิทยา #ข้อคิดดีๆ #พ่อ #story #psychology #fyp #ฟีดดดシ
+Note: the story is fiction; the psychology concept is real. Don't caption it as a true event.

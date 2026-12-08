@@ -1,0 +1,97 @@
+== aligning the film to narration.wav
+   (ALIGN=0: keeping lines.json)
+story lines 45
+sampler: ..\Desktop\Skills\twist-stories\06-the-label\mix.py plays no sampled instrument
+✓ no sample library needed
+events 107 dur 183.53 → C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\events.json
+mix ok 183.53 s  music gain 0.115
+w0 0/240  1s
+w1 0/240  1s
+w1 60/240  6s
+w0 60/240  7s
+w1 120/240  11s
+w0 120/240  14s
+w1 180/240  15s
+w0 180/240  20s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part0.mp4 480 frames 25s
+w1 0/240  1s
+w0 0/240  1s
+w0 60/240  5s
+w1 60/240  5s
+w0 120/240  9s
+w1 120/240  10s
+w0 180/240  14s
+w1 180/240  16s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part1.mp4 480 frames 22s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  5s
+w1 60/240  6s
+w0 120/240  10s
+w1 120/240  13s
+w0 180/240  15s
+w1 180/240  19s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part2.mp4 480 frames 24s
+w1 0/240  1s
+w0 0/240  1s
+w0 60/240  6s
+w1 60/240  7s
+w0 120/240  11s
+w1 120/240  12s
+w0 180/240  17s
+w1 180/240  18s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part3.mp4 480 frames 26s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  6s
+w0 60/240  8s
+w1 120/240  12s
+w0 120/240  16s
+w1 180/240  18s
+w0 180/240  23s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part4.mp4 480 frames 30s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  6s
+w1 60/240  10s
+w0 120/240  11s
+w0 180/240  18s
+w1 120/240  19s
+w1 180/240  27s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part5.mp4 480 frames 32s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  6s
+w1 60/240  6s
+w0 120/240  11s
+w1 120/240  11s
+w0 180/240  17s
+w1 180/240  17s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part6.mp4 480 frames 24s
+w1 0/240  1s
+w0 0/240  1s
+w1 60/240  5s
+w0 60/240  7s
+w1 120/240  9s
+w0 120/240  11s
+w1 180/240  14s
+w0 180/240  15s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part7.mp4 480 frames 21s
+w0 0/240  1s
+w1 0/240  1s
+w0 60/240  5s
+w1 60/240  6s
+w0 120/240  9s
+w1 120/240  10s
+w0 180/240  13s
+w1 180/240  17s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part8.mp4 480 frames 23s
+w1 0/42  1s
+w0 0/43  1s
+done C:\Users\Administrator\Desktop\Skills\twist-stories\06-the-label\out\part9.mp4 85 frames 7s
+/c/Users/Administrator/Desktop/Skills/twist-stories/06-the-label/the-label.mp4
+    I:         -14.5 LUFS
+    LRA:         6.0 LU
+    Peak:       -1.4 dBFS
+subtitles: 45 cues x 3 files
+done: /c/Users/Administrator/Desktop/Skills/twist-stories/06-the-label/the-label.mp4
